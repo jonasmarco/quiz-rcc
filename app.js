@@ -46,6 +46,7 @@
       resultado: $("tela-resultado"),
       progresso: $("tela-progresso")
     },
+    linkInicio: $("link-inicio"),
     btnProgresso: $("btn-progresso"),
     retomar: $("retomar"),
     retomarTexto: $("retomar-texto"),
@@ -522,6 +523,19 @@
     atualizarRetomar();
     renderTrilhas();
     mostrarToast("Quiz em andamento descartado.");
+  }
+
+  function irParaInicio() {
+    if (estado.tela === "grupo") {
+      sairGrupo();
+      return;
+    }
+    if (estado.tela === "quiz") salvarSessao();
+    if (estado.tela === "inicio") {
+      window.scrollTo(0, 0);
+      return;
+    }
+    voltarInicio();
   }
 
   function voltarInicio() {
@@ -1560,6 +1574,14 @@
       atualizarFiltros(contarResultado());
       renderRevisao();
     });
+
+    if (el.linkInicio) {
+      el.linkInicio.addEventListener("click", (e) => {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        irParaInicio();
+      });
+    }
 
     el.btnProgresso.addEventListener("click", abrirProgresso);
     el.btnProgressoVoltar.addEventListener("click", voltarInicio);

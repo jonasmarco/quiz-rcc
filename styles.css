@@ -137,6 +137,14 @@ kbd {
   display: flex;
   align-items: center;
   gap: 14px;
+  color: inherit;
+  text-decoration: none;
+  border-radius: 16px;
+}
+
+a.marca:hover .marca-icone {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
 }
 
 .marca-icone {
@@ -149,6 +157,7 @@ kbd {
   color: #fff7e6;
   background: linear-gradient(140deg, #f97316, #b91c1c);
   box-shadow: 0 8px 20px rgba(185, 28, 28, 0.28);
+  transition: transform 0.15s ease, filter 0.15s ease;
 }
 
 .marca-sobretitulo {
