@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/apostilas/README.md",
+      "destination": "/apostilas/",
+      "permanent": true
+    }
+  ]
+}

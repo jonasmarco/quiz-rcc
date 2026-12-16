@@ -2,6 +2,8 @@
 
 Esta pasta reúne **resumos de estudo originais**, escritos para servirem de base ao banco de perguntas do quiz, organizados segundo o Caminho Formativo da Renovação Carismática Católica do Brasil (RCC Brasil).
 
+> Para ler no formato de site, abra [`index.html`](index.html) — a Biblioteca de estudos. As páginas HTML de cada nota são geradas a partir destes arquivos Markdown com `node scripts/gerar-apostilas.mjs`.
+
 ## Por que não há aqui os PDFs oficiais das apostilas?
 
 As apostilas oficiais do Módulo Básico e da Formação Humana são publicações comerciais da **Editora RCC Brasil**. Elas não são distribuídas gratuitamente, e copiá-las integralmente não seria correto. Por isso:

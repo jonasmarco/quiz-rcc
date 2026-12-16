@@ -62,8 +62,26 @@ quiz-rcc/
 ├── styles.css                 # visual (paleta quente de Pentecostes, responsivo)
 ├── perguntas.js               # MODULOS, TRILHAS e BANCO_PERGUNTAS (238 questões)
 ├── app.js                     # lógica: trilhas, ciclos de perguntas, navegação, correção
+├── vercel.json                # redireciona /apostilas/README.md para a biblioteca
 ├── README.md                  # este arquivo
+├── scripts/
+│   └── gerar-apostilas.mjs    # gera as páginas HTML da biblioteca a partir dos .md
 └── apostilas/                 # notas de estudo originais e fontes
+    ├── README.md              # apresentação e links das apostilas oficiais
+    ├── 00-visao-geral.md … 09-encontros-formacao-humana.md   # fontes em Markdown
+    ├── notas.css              # visual das páginas da biblioteca
+    ├── index.html             # capa da Biblioteca de estudos
+    └── 00-visao-geral.html … 09-encontros-formacao-humana.html  # páginas geradas
+```
+
+## Biblioteca de estudos
+
+O link "Biblioteca de estudos e fontes" no rodapé do quiz abre `apostilas/index.html`, uma página no mesmo visual do quiz que apresenta as notas por trilha e leva a uma página formatada para cada nota (com sumário lateral, tempo de leitura e navegação anterior/próxima).
+
+Os arquivos `.md` em `apostilas/` continuam sendo a fonte do conteúdo. Depois de editar qualquer um deles, regenere as páginas HTML com:
+
+```bash
+node scripts/gerar-apostilas.mjs
 ```
 
 ## Como adicionar ou editar perguntas
