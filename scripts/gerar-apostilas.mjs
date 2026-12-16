@@ -374,7 +374,7 @@ function rodapeHtml(linkDiretorio) {
     '      </p>\n' +
     '      <p class="rodape-contato">\n' +
     '        Sugestões, correções ou problemas?\n' +
-    '        <a href="mailto:quiz@jonastolentino.dev.br?subject=Biblioteca%20Quiz%20RCC">quiz@jonastolentino.dev.br</a>\n' +
+    '        <a href="mailto:quizrcc@duck.com?subject=Biblioteca%20Quiz%20RCC">quizrcc@duck.com</a>\n' +
     '      </p>\n' +
     '    </div>\n' +
     '    <p class="rodape-links"><a href="' + linkDiretorio + 'apostilas/index.html">Biblioteca de estudos</a></p>\n' +

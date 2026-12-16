@@ -135,7 +135,7 @@ node --check app.js
 
 ## Contato
 
-Sugestões, correções ou problemas: **quiz@jonastolentino.dev.br** (alias que encaminha as mensagens para a caixa de entrada do mantenedor, sem expor o e-mail pessoal). O endereço é um alias de recebimento do Cloudflare Email Routing; para responder usando o alias como remetente é necessário configurar um "send as" no provedor de e-mail.
+Sugestões, correções ou problemas: **quizrcc@duck.com** — endereço neutro criado com o DuckDuckGo Email Protection, que encaminha as mensagens para a caixa de entrada do mantenedor sem expor o e-mail pessoal no site. O alias é de recebimento/encaminhamento: respostas enviadas diretamente do Gmail saem com o endereço pessoal, salvo configuração de envio próprio no provedor.
 
 ## Fontes e observação sobre as apostilas
 

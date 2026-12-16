@@ -51,4 +51,4 @@ Além desses, a RCC Brasil trabalha formações específicas por ministério (m�
 
 As páginas geradas em HTML incluem o widget de acessibilidade (tamanho do texto, alto contraste, leitura facilitada e redução de animações) e o service worker do quiz, permitindo ler as notas já visitadas mesmo sem conexão.
 
-Sugestões, correções ou problemas na biblioteca: **quiz@jonastolentino.dev.br**.
+Sugestões, correções ou problemas na biblioteca: **quizrcc@duck.com**.
