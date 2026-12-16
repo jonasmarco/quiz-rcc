@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Quiz interativo de formação para servos da Renovação Carismática Católica: Módulo Básico, Formação Humana e Encontros. Correção e revisão ao final.">
+  <title>Quiz RCC — Formação para Servos</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23b91c1c'/%3E%3Cpath d='M16 5c3 5 8 7 8 13a8 8 0 1 1-16 0c0-3 2-5 4-7 0 3 1 4 2 4 0-4 0-7 2-10z' fill='%23fbbf24'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="pular-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="cabecalho">
+    <div class="container cabecalho-interno">
+      <div class="marca">
+        <span class="marca-icone" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="30" height="30" focusable="false">
+            <path d="M24 5c4 7 13 11 13 22a13 13 0 0 1-26 0c0-4 2-7 5-10 0 4 1 6 3 7 0-7 1-13 5-19z" fill="currentColor"/>
+            <path d="M24 22c2 3 6 5 6 10a6 6 0 0 1-12 0c0-2 1-4 2-5 0 2 1 3 2 3 0-3 0-5 2-8z" fill="#fff7e6" opacity=".85"/>
+          </svg>
+        </span>
+        <div>
+          <p class="marca-sobretitulo">Renovação Carismática Católica</p>
+          <h1>Quiz de Formação para Servos</h1>
+        </div>
+      </div>
+      <p class="cabecalho-nota">Módulo Básico &bull; Formação Humana &bull; Encontros</p>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container" tabindex="-1">
+
+    <!-- ===================== TELA INÍCIO ===================== -->
+    <section id="tela-inicio" class="tela" aria-labelledby="titulo-inicio">
+      <div class="hero">
+        <div class="hero-conteudo">
+          <p class="selo">Formação para servos</p>
+          <h2 id="titulo-inicio">Prepare-se para servir com verdade e fogo</h2>
+          <p class="hero-texto">
+            Teste e aprofunde seus conhecimentos nas apostilas do Módulo Básico, da Formação Humana
+            e dos Encontros da RCC. Comece pelos <strong>temas essenciais para quem serve</strong> e
+            avance pelos módulos conforme sua caminhada.
+          </p>
+          <ul class="regras-resumo">
+            <li>
+              <span class="regra-icone" aria-hidden="true">&#10003;</span>
+              <div><strong>Gabarito só no final.</strong> Durante o quiz nenhuma resposta é revelada: nem acertos, nem erros.</div>
+            </li>
+            <li>
+              <span class="regra-icone" aria-hidden="true">&#8596;</span>
+              <div><strong>Navegue como quiser.</strong> Volte, pule perguntas ou deixe algumas em branco antes de finalizar.</div>
+            </li>
+            <li>
+              <span class="regra-icone" aria-hidden="true">&#9000;</span>
+              <div><strong>Atalhos de teclado:</strong> <kbd>1</kbd>&ndash;<kbd>4</kbd> ou <kbd>A</kbd>&ndash;<kbd>D</kbd> para responder; <kbd>&larr;</kbd> e <kbd>&rarr;</kbd> para navegar.</div>
+            </li>
+          </ul>
+        </div>
+        <div class="hero-chama" aria-hidden="true">
+          <svg viewBox="0 0 220 220" width="230" height="230" focusable="false">
+            <defs>
+              <radialGradient id="brilho" cx="50%" cy="45%" r="55%">
+                <stop offset="0%" stop-color="#fde68a"/>
+                <stop offset="55%" stop-color="#fb923c"/>
+                <stop offset="100%" stop-color="#b91c1c"/>
+              </radialGradient>
+              <linearGradient id="chamaExterna" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#f97316"/>
+                <stop offset="100%" stop-color="#b91c1c"/>
+              </linearGradient>
+              <linearGradient id="chamaInterna" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#fef3c7"/>
+                <stop offset="100%" stop-color="#fbbf24"/>
+              </linearGradient>
+            </defs>
+            <circle cx="110" cy="110" r="104" fill="url(#brilho)" opacity=".22"/>
+            <circle cx="110" cy="110" r="84" fill="none" stroke="#ea580c" stroke-opacity=".28" stroke-width="2" stroke-dasharray="4 8"/>
+            <path d="M110 26c14 26 48 42 48 84 0 32-22 56-48 56s-48-24-48-56c0-16 7-29 18-40 1 12 5 19 11 23 2-25 6-48 19-67z" fill="url(#chamaExterna)"/>
+            <path d="M110 92c8 13 24 21 24 40 0 17-11 29-24 29s-24-12-24-29c0-10 5-18 10-23 1 6 3 10 6 12 1-11 3-21 8-29z" fill="url(#chamaInterna)"/>
+            <path d="M63 58l-10-12M157 58l10-12M47 104H31M189 104h-16" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+
+      <form id="form-inicio" class="painel-inicio" novalidate>
+        <fieldset class="trilhas-fieldset">
+          <legend>1. Escolha a trilha</legend>
+          <p class="ajuda-campo">Comece pelos temas indispensáveis para quem serve ou aprofunde um módulo específico.</p>
+          <div id="lista-trilhas" class="grade-trilhas"></div>
+        </fieldset>
+        <div class="inicio-rodape">
+          <label class="opcao-embaralhar">
+            <input type="checkbox" id="checkbox-embaralhar" checked>
+            <span>
+              <strong>Embaralhar as alternativas</strong> de cada pergunta
+              <small>Recomendado: evita decorar a posição da resposta. O gabarito é ajustado automaticamente.</small>
+            </span>
+          </label>
+          <button type="submit" class="botao botao-primario botao-grande" id="btn-comecar">
+            Começar quiz <span aria-hidden="true">&rarr;</span>
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <!-- ===================== TELA QUIZ ===================== -->
+    <section id="tela-quiz" class="tela" aria-labelledby="enunciado" hidden>
+      <div class="barra-quiz">
+        <div class="barra-quiz-info">
+          <span id="badge-trilha" class="chip chip-trilha"></span>
+          <span id="status-quiz" class="status-quiz"></span>
+        </div>
+        <button type="button" id="btn-sair" class="botao botao-fantasma">Sair</button>
+      </div>
+      <div class="progresso" aria-hidden="true"><div id="progresso-barra" class="progresso-barra"></div></div>
+
+      <div class="quiz-layout">
+        <div class="quiz-principal">
+          <article class="cartao-pergunta" id="cartao-pergunta">
+            <div class="meta-pergunta">
+              <span id="chip-modulo" class="chip chip-mod"></span>
+              <span id="chip-tema" class="chip chip-suave"></span>
+              <span id="chip-essencial" class="chip chip-essencial" hidden>&#9733; Essencial</span>
+            </div>
+            <p class="numero-pergunta" id="numero-pergunta"></p>
+            <h2 class="enunciado" id="enunciado" tabindex="-1"></h2>
+            <div class="opcoes" id="opcoes" role="group" aria-labelledby="enunciado"></div>
+            <p class="dica-teclado">
+              Selecione uma alternativa. Você pode trocar ou desmarcar sua escolha à vontade &mdash;
+              a correção só aparece ao finalizar.
+            </p>
+          </article>
+
+          <div class="nav-perguntas">
+            <button type="button" id="btn-anterior" class="botao botao-secundario">&larr; Anterior</button>
+            <button type="button" id="btn-finalizar" class="botao botao-destaque">Finalizar quiz</button>
+            <button type="button" id="btn-proxima" class="botao botao-primario">Pr&oacute;xima &rarr;</button>
+          </div>
+        </div>
+
+        <aside class="quiz-lateral" aria-label="Navega&ccedil;&atilde;o de perguntas">
+          <h3>Perguntas</h3>
+          <p class="legenda-lateral">
+            <span class="legenda-item respondida"></span> Respondida
+            <span class="legenda-item em-branco"></span> Em branco
+          </p>
+          <div id="navegador" class="navegador" role="group" aria-label="Ir para pergunta"></div>
+          <p class="status-lateral" id="status-lateral"></p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== TELA RESULTADO ===================== -->
+    <section id="tela-resultado" class="tela" aria-labelledby="titulo-resultado" hidden>
+      <div class="resultado-topo">
+        <p class="selo" id="resultado-trilha"></p>
+        <h2 id="titulo-resultado" tabindex="-1">Resultado do quiz</h2>
+        <p class="resultado-frase" id="resultado-frase"></p>
+      </div>
+
+      <div class="placar" role="group" aria-label="Placar final">
+        <div class="placar-item acertos">
+          <span class="placar-num" id="res-acertos">0</span>
+          <span class="placar-rotulo">Acertos</span>
+        </div>
+        <div class="placar-item erros">
+          <span class="placar-num" id="res-erros">0</span>
+          <span class="placar-rotulo">Erros</span>
+        </div>
+        <div class="placar-item brancos">
+          <span class="placar-num" id="res-brancos">0</span>
+          <span class="placar-rotulo">Em branco</span>
+        </div>
+        <div class="placar-item aproveitamento">
+          <span class="placar-num" id="res-aproveitamento">0%</span>
+          <span class="placar-rotulo">Aproveitamento</span>
+          <small id="res-total"></small>
+        </div>
+      </div>
+
+      <div class="resultado-acoes">
+        <button type="button" id="btn-refazer" class="botao botao-primario">Refazer esta trilha</button>
+        <button type="button" id="btn-outra" class="botao botao-secundario">Escolher outra trilha</button>
+      </div>
+
+      <div class="revisao-cabecalho">
+        <h3>Revis&atilde;o das perguntas</h3>
+        <div id="filtros" class="filtros" role="group" aria-label="Filtrar revis&atilde;o">
+          <button type="button" class="filtro ativo" data-filtro="todas" aria-pressed="true">Todas <span class="contagem"></span></button>
+          <button type="button" class="filtro" data-filtro="erradas" aria-pressed="false">Erradas <span class="contagem"></span></button>
+          <button type="button" class="filtro" data-filtro="brancos" aria-pressed="false">Em branco <span class="contagem"></span></button>
+          <button type="button" class="filtro" data-filtro="acertos" aria-pressed="false">Acertos <span class="contagem"></span></button>
+        </div>
+      </div>
+
+      <div id="lista-revisao" class="lista-revisao"></div>
+      <p id="revisao-vazia" class="revisao-vazia" hidden>Nenhuma pergunta neste filtro.</p>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-interno">
+      <p>
+        <strong>Quiz autoral</strong> baseado em fontes p&uacute;blicas da RCC Brasil e na doutrina cat&oacute;lica.
+        As apostilas oficiais s&atilde;o comercializadas pela Editora RCC Brasil e n&atilde;o s&atilde;o redistribu&iacute;das aqui.
+      </p>
+      <p><a href="apostilas/README.md">Notas de estudo e fontes</a></p>
+    </div>
+  </footer>
+
+  <!-- ===================== MODAL DE CONFIRMAÇÃO ===================== -->
+  <div id="modal" class="modal-overlay" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-titulo" aria-describedby="modal-texto">
+      <h2 id="modal-titulo"></h2>
+      <p id="modal-texto"></p>
+      <div class="modal-acoes">
+        <button type="button" id="modal-cancelar" class="botao botao-secundario"></button>
+        <button type="button" id="modal-confirmar" class="botao botao-primario"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="perguntas.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
