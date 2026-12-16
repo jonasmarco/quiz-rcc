@@ -7,7 +7,7 @@
 - A comunidade primitiva é modelo: assíduos à doutrina dos apóstolos, à comunhão, à fração do pão e às orações; "a multidão dos fiéis era um só coração e uma só alma" (At 2,42-47; 4,32-35).
 - A vida fraterna exige:
   - **conhecer e deixar-se conhecer** (comunhão de vida);
-  - **perdoar** de coração (mt 18,21-22; Ef 4,32);
+  - **perdoar** de coração (Mt 18,21-22; Ef 4,32);
   - **servir** e partilhar os bens (At 4,34);
   - **corrigir com amor** e deixar-se corrigir;
   - **acolher** as diferenças e os limites do outro.

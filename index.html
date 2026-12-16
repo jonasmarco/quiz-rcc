@@ -3,10 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Quiz interativo de formação para servos da Renovação Carismática Católica: Módulo Básico, Formação Humana e Encontros. Correção e revisão ao final.">
+  <meta name="description" content="Quiz interativo de formação para servos da Renovação Carismática Católica: Módulo Básico, Formação Humana e Encontros. Correção e revisão ao final, caderno de erros e biblioteca de estudos.">
+  <meta name="theme-color" content="#b91c1c">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Quiz RCC">
   <title>Quiz RCC — Formação para Servos</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23b91c1c'/%3E%3Cpath d='M16 5c3 5 8 7 8 13a8 8 0 1 1-16 0c0-3 2-5 4-7 0 3 1 4 2 4 0-4 0-7 2-10z' fill='%23fbbf24'/%3E%3C/svg%3E">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icones/apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="acessibilidade.css">
 </head>
 <body>
   <a class="pular-link" href="#conteudo">Pular para o conteúdo</a>
@@ -25,9 +33,15 @@
           <h1>Quiz de Formação para Servos</h1>
         </div>
       </div>
-      <p class="cabecalho-nota">Módulo Básico &bull; Formação Humana &bull; Encontros</p>
+      <div class="cabecalho-acoes">
+        <p class="cabecalho-nota">Módulo Básico &bull; Formação Humana &bull; Encontros</p>
+        <button type="button" id="btn-instalar" class="botao botao-secundario botao-pequeno" hidden>Instalar app</button>
+        <button type="button" id="btn-progresso" class="botao botao-secundario botao-pequeno">Meu progresso</button>
+      </div>
     </div>
   </header>
+
+  <p id="aviso-offline" class="aviso-offline container" role="status" hidden>Você está offline. O quiz e as notas já carregadas continuam funcionando neste dispositivo.</p>
 
   <main id="conteudo" class="container" tabindex="-1">
 
@@ -54,6 +68,10 @@
             <li>
               <span class="regra-icone" aria-hidden="true">&#9000;</span>
               <div><strong>Atalhos de teclado:</strong> <kbd>1</kbd>&ndash;<kbd>4</kbd> ou <kbd>A</kbd>&ndash;<kbd>D</kbd> para responder; <kbd>&larr;</kbd> e <kbd>&rarr;</kbd> para navegar.</div>
+            </li>
+            <li>
+              <span class="regra-icone" aria-hidden="true">&#8635;</span>
+              <div><strong>Seu progresso fica salvo aqui.</strong> Histórico, caderno de erros e quiz em andamento ficam apenas neste navegador.</div>
             </li>
           </ul>
         </div>
@@ -83,6 +101,17 @@
         </div>
       </div>
 
+      <div id="retomar" class="retomar" hidden>
+        <div class="retomar-texto">
+          <strong>Quiz em andamento</strong>
+          <p id="retomar-texto"></p>
+        </div>
+        <div class="retomar-acoes">
+          <button type="button" id="btn-retomar" class="botao botao-primario">Continuar</button>
+          <button type="button" id="btn-descartar" class="botao botao-fantasma">Descartar</button>
+        </div>
+      </div>
+
       <form id="form-inicio" class="painel-inicio" novalidate>
         <fieldset class="trilhas-fieldset">
           <legend>1. Escolha a trilha</legend>
@@ -97,10 +126,19 @@
               <small>Recomendado: evita decorar a posição da resposta. O gabarito é ajustado automaticamente.</small>
             </span>
           </label>
-          <button type="submit" class="botao botao-primario botao-grande" id="btn-comecar">
-            Começar quiz <span aria-hidden="true">&rarr;</span>
-          </button>
+          <div class="inicio-botoes">
+            <button type="submit" class="botao botao-primario botao-grande" id="btn-comecar">
+              Começar quiz <span aria-hidden="true">&rarr;</span>
+            </button>
+            <button type="button" class="botao botao-secundario botao-grande" id="btn-apresentar">
+              Apresentar em grupo
+            </button>
+          </div>
         </div>
+        <p class="ajuda-modo">
+          O <strong>modo apresentação</strong> usa a trilha escolhida em encontros de formação: pergunta em destaque,
+          cronômetro para a partilha do grupo e botão para revelar a resposta, sem pontuação.
+        </p>
       </form>
     </section>
 
@@ -151,8 +189,69 @@
       </div>
     </section>
 
+    <!-- ===================== TELA MODO APRESENTAÇÃO ===================== -->
+    <section id="tela-grupo" class="tela" aria-labelledby="grupo-enunciado" hidden>
+      <div class="barra-quiz grupo-barra">
+        <div class="barra-quiz-info">
+          <span class="chip chip-trilha">Modo apresentação</span>
+          <span id="grupo-badge-trilha" class="chip chip-suave"></span>
+          <span id="grupo-status" class="status-quiz"></span>
+        </div>
+        <div class="grupo-controles-topo">
+          <div class="cronometro" role="group" aria-label="Tempo para discussão">
+            <label class="sr-only" for="grupo-tempo-preset">Duração do tempo de discussão</label>
+            <select id="grupo-tempo-preset" class="seletor-tempo">
+              <option value="60">1 min</option>
+              <option value="120" selected>2 min</option>
+              <option value="180">3 min</option>
+              <option value="300">5 min</option>
+            </select>
+            <span id="grupo-tempo" class="cronometro-tempo" role="timer" aria-label="Tempo restante">02:00</span>
+            <button type="button" id="btn-tempo" class="botao botao-secundario botao-pequeno">Iniciar</button>
+            <button type="button" id="btn-tempo-reset" class="botao botao-fantasma botao-pequeno">Zerar</button>
+          </div>
+          <button type="button" id="btn-grupo-sair" class="botao botao-fantasma">Encerrar</button>
+        </div>
+      </div>
+      <div class="progresso" aria-hidden="true"><div id="grupo-progresso" class="progresso-barra"></div></div>
+
+      <article class="cartao-pergunta cartao-grupo" id="cartao-grupo">
+        <div class="meta-pergunta">
+          <span id="grupo-chip-modulo" class="chip chip-mod"></span>
+          <span id="grupo-chip-tema" class="chip chip-suave"></span>
+          <span id="grupo-chip-essencial" class="chip chip-essencial" hidden>&#9733; Essencial</span>
+        </div>
+        <p class="numero-pergunta" id="grupo-numero"></p>
+        <h2 class="enunciado enunciado-grupo" id="grupo-enunciado" tabindex="-1"></h2>
+        <ol id="grupo-opcoes" class="opcoes-grupo"></ol>
+        <div id="grupo-revelacao" class="grupo-revelacao" hidden>
+          <p class="grupo-resposta"><strong>Resposta correta:</strong> <span id="grupo-resposta-texto"></span></p>
+          <div class="revisao-explicacao">
+            <p><strong>Por quê?</strong> <span id="grupo-explicacao"></span></p>
+            <p class="revisao-ref"><strong>Refer&ecirc;ncia:</strong> <span id="grupo-referencia"></span></p>
+          </div>
+        </div>
+        <p id="grupo-anuncio" class="sr-only" aria-live="polite"></p>
+      </article>
+
+      <div class="nav-perguntas grupo-nav">
+        <button type="button" id="btn-grupo-anterior" class="botao botao-secundario">&larr; Anterior</button>
+        <button type="button" id="btn-grupo-revelar" class="botao botao-destaque">Mostrar resposta</button>
+        <button type="button" id="btn-grupo-proxima" class="botao botao-primario">Pr&oacute;xima &rarr;</button>
+      </div>
+      <p class="grupo-dica">
+        Para conduzir: leia a pergunta em voz alta, use o cronômetro para a partilha do grupo e só depois
+        revele a resposta. Atalhos: <kbd>&larr;</kbd> <kbd>&rarr;</kbd> navegam e <kbd>R</kbd> revela a resposta.
+      </p>
+    </section>
+
     <!-- ===================== TELA RESULTADO ===================== -->
     <section id="tela-resultado" class="tela" aria-labelledby="titulo-resultado" hidden>
+      <div class="somente-impressao impressao-topo">
+        <p class="impressao-marca">Quiz RCC — Formação para Servos</p>
+        <p id="impressao-info"></p>
+      </div>
+
       <div class="resultado-topo">
         <p class="selo" id="resultado-trilha"></p>
         <h2 id="titulo-resultado" tabindex="-1">Resultado do quiz</h2>
@@ -182,7 +281,15 @@
       <div class="resultado-acoes">
         <button type="button" id="btn-refazer" class="botao botao-primario">Refazer esta trilha</button>
         <button type="button" id="btn-outra" class="botao botao-secundario">Escolher outra trilha</button>
+        <button type="button" id="btn-imprimir" class="botao botao-secundario">Imprimir / salvar PDF</button>
+        <button type="button" id="btn-compartilhar" class="botao botao-secundario">Compartilhar resultado</button>
+        <button type="button" id="btn-resultado-progresso" class="botao botao-fantasma">Ver meu progresso</button>
       </div>
+
+      <section id="bloco-desempenho" class="desempenho bloco-resultado" aria-labelledby="titulo-desempenho" hidden>
+        <h3 id="titulo-desempenho">Desempenho por módulo nesta tentativa</h3>
+        <div id="desempenho-lista" class="desempenho-lista"></div>
+      </section>
 
       <div class="revisao-cabecalho">
         <h3>Revis&atilde;o das perguntas</h3>
@@ -196,16 +303,77 @@
 
       <div id="lista-revisao" class="lista-revisao"></div>
       <p id="revisao-vazia" class="revisao-vazia" hidden>Nenhuma pergunta neste filtro.</p>
+      <p class="somente-impressao impressao-rodape">Gerado em quiz-rcc.vercel.app · Instrumento de estudo e revisão</p>
+    </section>
+
+    <!-- ===================== TELA MEU PROGRESSO ===================== -->
+    <section id="tela-progresso" class="tela" aria-labelledby="titulo-progresso" hidden>
+      <div class="progresso-topo">
+        <div>
+          <p class="selo">Seu percurso</p>
+          <h2 id="titulo-progresso" tabindex="-1">Meu progresso</h2>
+          <p class="ajuda-campo">Tudo fica salvo apenas neste navegador, sem cadastro nem envio de dados.</p>
+        </div>
+        <button type="button" id="btn-progresso-voltar" class="botao botao-secundario">&larr; Voltar ao in&iacute;cio</button>
+      </div>
+
+      <div id="progresso-resumo" class="resumo-grade"></div>
+
+      <section class="painel-progresso" aria-labelledby="titulo-caderno">
+        <div class="painel-progresso-cabecalho">
+          <div>
+            <h3 id="titulo-caderno">Caderno de erros</h3>
+            <p id="caderno-desc" class="ajuda-campo"></p>
+          </div>
+          <div class="painel-progresso-acoes">
+            <button type="button" id="btn-treinar-erros" class="botao botao-primario">Treinar meus erros</button>
+            <button type="button" id="btn-limpar-caderno" class="botao botao-fantasma">Limpar caderno</button>
+          </div>
+        </div>
+        <div id="caderno-lista" class="caderno-lista"></div>
+        <p id="caderno-vazio" class="revisao-vazia" hidden>Nenhuma pergunta no caderno de erros. As perguntas que voc&ecirc; errar aparecem aqui at&eacute; voc&ecirc; acert&aacute;-las depois.</p>
+      </section>
+
+      <section class="painel-progresso" aria-labelledby="titulo-desempenho-geral">
+        <div class="painel-progresso-cabecalho">
+          <div>
+            <h3 id="titulo-desempenho-geral">Desempenho por m&oacute;dulo</h3>
+            <p class="ajuda-campo">Calculado a partir das perguntas que voc&ecirc; j&aacute; respondeu em todos os quizzes.</p>
+          </div>
+        </div>
+        <div id="progresso-modulos" class="desempenho-lista"></div>
+        <p id="progresso-modulos-vazio" class="revisao-vazia" hidden>Responda algumas perguntas para ver seu desempenho por m&oacute;dulo.</p>
+      </section>
+
+      <section class="painel-progresso" aria-labelledby="titulo-historico">
+        <div class="painel-progresso-cabecalho">
+          <div>
+            <h3 id="titulo-historico">Hist&oacute;rico de quizzes</h3>
+            <p class="ajuda-campo">Os &uacute;ltimos 30 quizzes finalizados neste navegador.</p>
+          </div>
+          <div class="painel-progresso-acoes">
+            <button type="button" id="btn-apagar-historico" class="botao botao-fantasma">Apagar hist&oacute;rico e desempenho</button>
+          </div>
+        </div>
+        <ul id="historico-lista" class="historico-lista"></ul>
+        <p id="historico-vazio" class="revisao-vazia" hidden>Voc&ecirc; ainda n&atilde;o finalizou nenhum quiz.</p>
+      </section>
     </section>
   </main>
 
   <footer class="rodape">
     <div class="container rodape-interno">
-      <p>
-        <strong>Quiz autoral</strong> baseado em fontes p&uacute;blicas da RCC Brasil e na doutrina cat&oacute;lica.
-        As apostilas oficiais s&atilde;o comercializadas pela Editora RCC Brasil e n&atilde;o s&atilde;o redistribu&iacute;das aqui.
-      </p>
-      <p><a href="apostilas/index.html">Biblioteca de estudos e fontes</a></p>
+      <div class="rodape-textos">
+        <p>
+          <strong>Quiz autoral</strong> baseado em fontes p&uacute;blicas da RCC Brasil e na doutrina cat&oacute;lica.
+          As apostilas oficiais s&atilde;o comercializadas pela Editora RCC Brasil e n&atilde;o s&atilde;o redistribu&iacute;das aqui.
+        </p>
+        <p class="rodape-contato">
+          Sugest&otilde;es, corre&ccedil;&otilde;es ou problemas?
+          <a href="mailto:quiz@jonastolentino.dev.br?subject=Quiz%20RCC">quiz@jonastolentino.dev.br</a>
+        </p>
+      </div>
+      <p class="rodape-links"><a href="apostilas/index.html">Biblioteca de estudos e fontes</a></p>
     </div>
   </footer>
 
@@ -221,7 +389,11 @@
     </div>
   </div>
 
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
   <script src="perguntas.js"></script>
   <script src="app.js"></script>
+  <script src="acessibilidade.js"></script>
+  <script src="pwa.js"></script>
 </body>
 </html>

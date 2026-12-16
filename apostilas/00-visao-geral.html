@@ -4,9 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Panorama do processo formativo na RCC, do querigma às formações específicas, com os termos-chave da caminhada.">
+  <meta name="theme-color" content="#b91c1c">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Quiz RCC">
   <title>Visão geral do processo formativo — Quiz RCC</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23b91c1c'/%3E%3Cpath d='M16 5c3 5 8 7 8 13a8 8 0 1 1-16 0c0-3 2-5 4-7 0 3 1 4 2 4 0-4 0-7 2-10z' fill='%23fbbf24'/%3E%3C/svg%3E">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../icones/apple-touch-icon.png">
   <link rel="stylesheet" href="notas.css">
+  <link rel="stylesheet" href="../acessibilidade.css">
 </head>
 <body>
   <a class="pular-link" href="#conteudo">Pular para o conteúdo</a>
@@ -103,12 +110,20 @@
 
 <footer class="rodape">
   <div class="container rodape-interno">
-    <p>
-      <strong>Notas de estudo autorais</strong> baseadas em fontes públicas da RCC Brasil e na doutrina católica.
-      As apostilas oficiais são comercializadas pela Editora RCC Brasil e não são redistribuídas aqui.
-    </p>
-    <p><a href="../apostilas/index.html">Biblioteca de estudos</a></p>
+    <div>
+      <p>
+        <strong>Notas de estudo autorais</strong> baseadas em fontes públicas da RCC Brasil e na doutrina católica.
+        As apostilas oficiais são comercializadas pela Editora RCC Brasil e não são redistribuídas aqui.
+      </p>
+      <p class="rodape-contato">
+        Sugestões, correções ou problemas?
+        <a href="mailto:quiz@jonastolentino.dev.br?subject=Biblioteca%20Quiz%20RCC">quiz@jonastolentino.dev.br</a>
+      </p>
+    </div>
+    <p class="rodape-links"><a href="../apostilas/index.html">Biblioteca de estudos</a></p>
   </div>
 </footer>
+  <script src="../acessibilidade.js"></script>
+  <script src="../pwa.js"></script>
 </body>
 </html>

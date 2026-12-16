@@ -1,6 +1,7 @@
 /* ==========================================================================
    Quiz RCC — Formação para Servos
-   Lógica da aplicação: trilhas, montagem do baralho de perguntas, correção final.
+   Lógica da aplicação: trilhas, baralho de perguntas, correção final,
+   caderno de erros, histórico, retomada de sessão e modo apresentação.
    ========================================================================== */
 
 (function () {
@@ -10,6 +11,30 @@
   const BANCO = Array.isArray(window.BANCO_PERGUNTAS) ? window.BANCO_PERGUNTAS : [];
   const TRILHAS = Array.isArray(window.TRILHAS) ? window.TRILHAS : [];
   const MODULOS = window.MODULOS || {};
+  const IDS_BANCO = new Set(BANCO.map((q) => q.id));
+
+  const CHAVE_DADOS = "quiz-rcc:dados:v1";
+  const MAX_HISTORICO = 30;
+
+  const NOTA_POR_MODULO = {
+    identidade: "apostilas/01-identidade-rcc.html",
+    jesus: "apostilas/02-jesus-senhor-e-mestre.html",
+    grupo: "apostilas/03-grupo-de-oracao.html",
+    oracao: "apostilas/04-vida-de-oracao.html",
+    carismas: "apostilas/05-carismas.html",
+    igreja: "apostilas/06-igreja.html",
+    fh1: "apostilas/07-formacao-humana-1.html",
+    fh2: "apostilas/08-formacao-humana-2.html",
+    retiros: "apostilas/09-encontros-formacao-humana.html"
+  };
+
+  const TRILHA_ERROS = {
+    id: "erros",
+    tipo: "erros",
+    sigla: "✎",
+    nome: "Treinar meus erros",
+    descricao: "Somente as perguntas que você errou e ainda não acertou depois."
+  };
 
   const $ = (id) => document.getElementById(id);
 
@@ -17,11 +42,20 @@
     telas: {
       inicio: $("tela-inicio"),
       quiz: $("tela-quiz"),
-      resultado: $("tela-resultado")
+      grupo: $("tela-grupo"),
+      resultado: $("tela-resultado"),
+      progresso: $("tela-progresso")
     },
+    btnProgresso: $("btn-progresso"),
+    retomar: $("retomar"),
+    retomarTexto: $("retomar-texto"),
+    btnRetomar: $("btn-retomar"),
+    btnDescartar: $("btn-descartar"),
     formInicio: $("form-inicio"),
     listaTrilhas: $("lista-trilhas"),
     checkEmbaralhar: $("checkbox-embaralhar"),
+    btnApresentar: $("btn-apresentar"),
+
     badgeTrilha: $("badge-trilha"),
     statusQuiz: $("status-quiz"),
     btnSair: $("btn-sair"),
@@ -38,6 +72,32 @@
     btnFinalizar: $("btn-finalizar"),
     navegador: $("navegador"),
     statusLateral: $("status-lateral"),
+
+    grupoBadgeTrilha: $("grupo-badge-trilha"),
+    grupoStatus: $("grupo-status"),
+    grupoTempoPreset: $("grupo-tempo-preset"),
+    grupoTempo: $("grupo-tempo"),
+    btnTempo: $("btn-tempo"),
+    btnTempoReset: $("btn-tempo-reset"),
+    btnGrupoSair: $("btn-grupo-sair"),
+    grupoProgresso: $("grupo-progresso"),
+    cartaoGrupo: $("cartao-grupo"),
+    grupoChipModulo: $("grupo-chip-modulo"),
+    grupoChipTema: $("grupo-chip-tema"),
+    grupoChipEssencial: $("grupo-chip-essencial"),
+    grupoNumero: $("grupo-numero"),
+    grupoEnunciado: $("grupo-enunciado"),
+    grupoOpcoes: $("grupo-opcoes"),
+    grupoRevelacao: $("grupo-revelacao"),
+    grupoRespostaTexto: $("grupo-resposta-texto"),
+    grupoExplicacao: $("grupo-explicacao"),
+    grupoReferencia: $("grupo-referencia"),
+    grupoAnuncio: $("grupo-anuncio"),
+    btnGrupoAnterior: $("btn-grupo-anterior"),
+    btnGrupoRevelar: $("btn-grupo-revelar"),
+    btnGrupoProxima: $("btn-grupo-proxima"),
+
+    impressaoInfo: $("impressao-info"),
     resultadoTrilha: $("resultado-trilha"),
     resultadoFrase: $("resultado-frase"),
     resAcertos: $("res-acertos"),
@@ -47,14 +107,35 @@
     resTotal: $("res-total"),
     btnRefazer: $("btn-refazer"),
     btnOutra: $("btn-outra"),
+    btnImprimir: $("btn-imprimir"),
+    btnCompartilhar: $("btn-compartilhar"),
+    btnResultadoProgresso: $("btn-resultado-progresso"),
+    blocoDesempenho: $("bloco-desempenho"),
+    desempenhoLista: $("desempenho-lista"),
     filtros: $("filtros"),
     listaRevisao: $("lista-revisao"),
     revisaoVazia: $("revisao-vazia"),
+
+    tituloProgresso: $("titulo-progresso"),
+    btnProgressoVoltar: $("btn-progresso-voltar"),
+    progressoResumo: $("progresso-resumo"),
+    cadernoDesc: $("caderno-desc"),
+    btnTreinarErros: $("btn-treinar-erros"),
+    btnLimparCaderno: $("btn-limpar-caderno"),
+    cadernoLista: $("caderno-lista"),
+    cadernoVazio: $("caderno-vazio"),
+    progressoModulos: $("progresso-modulos"),
+    progressoModulosVazio: $("progresso-modulos-vazio"),
+    historicoLista: $("historico-lista"),
+    historicoVazio: $("historico-vazio"),
+    btnApagarHistorico: $("btn-apagar-historico"),
+
     modal: $("modal"),
     modalTitulo: $("modal-titulo"),
     modalTexto: $("modal-texto"),
     modalCancelar: $("modal-cancelar"),
-    modalConfirmar: $("modal-confirmar")
+    modalConfirmar: $("modal-confirmar"),
+    toast: $("toast")
   };
 
   const estado = {
@@ -67,8 +148,26 @@
     atual: 0,
     maxVisitado: 0,
     embaralhar: true,
-    filtro: "todas"
+    filtro: "todas",
+    dados: null
   };
+
+  const grupo = {
+    trilha: null,
+    deck: [],
+    atual: 0,
+    revelado: false
+  };
+
+  const timerGrupo = {
+    total: 120,
+    restante: 120,
+    rodando: false,
+    fimEm: 0,
+    intervalo: null
+  };
+
+  let ultimoResultado = null;
 
   /* ------------------------------ utilidades ------------------------------ */
 
@@ -81,6 +180,10 @@
       .replace(/'/g, "&#39;");
   }
 
+  function num(valor) {
+    return typeof valor === "number" && isFinite(valor) ? valor : 0;
+  }
+
   function embaralharArray(lista) {
     const copia = lista.slice();
     for (let i = copia.length - 1; i > 0; i--) {
@@ -90,15 +193,32 @@
     return copia;
   }
 
-  function perguntasDaTrilha(trilha) {
-    if (!trilha) return [];
-    if (trilha.tipo === "essenciais") return BANCO.filter((q) => q.essencial);
-    if (trilha.tipo === "todos") return BANCO.slice();
-    return BANCO.filter((q) => q.modulo === trilha.moduloId);
+  function ordemPadrao(n) {
+    const ordem = [];
+    for (let i = 0; i < n; i++) ordem.push(i);
+    return ordem;
   }
 
-  function perguntaPreparada(original, embaralharAlternativas) {
-    const base = {
+  function ordemValida(ordem, n) {
+    if (!Array.isArray(ordem) || ordem.length !== n) return false;
+    const vistos = new Set();
+    for (const valor of ordem) {
+      if (!Number.isInteger(valor) || valor < 0 || valor >= n || vistos.has(valor)) return false;
+      vistos.add(valor);
+    }
+    return true;
+  }
+
+  function perguntaPreparada(original, embaralharAlternativas, ordemFixa) {
+    let ordem;
+    if (ordemValida(ordemFixa, original.opcoes.length)) {
+      ordem = ordemFixa.slice();
+    } else if (embaralharAlternativas) {
+      ordem = embaralharArray(ordemPadrao(original.opcoes.length));
+    } else {
+      ordem = ordemPadrao(original.opcoes.length);
+    }
+    return {
       id: original.id,
       modulo: original.modulo,
       tema: original.tema,
@@ -106,44 +226,139 @@
       pergunta: original.pergunta,
       explicacao: original.explicacao,
       referencia: original.referencia,
-      opcoes: original.opcoes.slice(),
-      resposta: original.resposta
+      opcoes: ordem.map((i) => original.opcoes[i]),
+      resposta: ordem.indexOf(original.resposta),
+      ordem: ordem
     };
-    if (embaralharAlternativas) {
-      const ordem = embaralharArray(base.opcoes.map((_, i) => i));
-      base.opcoes = ordem.map((i) => original.opcoes[i]);
-      base.resposta = ordem.indexOf(original.resposta);
-    }
-    return base;
   }
 
-  function adicionarCiclo() {
-    if (!estado.pool.length) return;
-    const sorteadas = embaralharArray(estado.pool);
-    const ultima = estado.deck[estado.deck.length - 1];
-    if (ultima && sorteadas.length > 1 && sorteadas[0].id === ultima.id) {
-      const j = sorteadas.findIndex((q) => q.id !== ultima.id);
-      if (j > 0) {
-        [sorteadas[0], sorteadas[j]] = [sorteadas[j], sorteadas[0]];
-      }
+  function acharTrilha(id) {
+    if (id === "erros") return TRILHA_ERROS;
+    return TRILHAS.find((t) => t.id === id) || null;
+  }
+
+  function trilhasDisponiveis() {
+    const lista = TRILHAS.slice();
+    if (perguntasDoCaderno().length) {
+      const pos = lista.findIndex((t) => t.id === "todos");
+      lista.splice(pos === -1 ? 1 : pos + 1, 0, TRILHA_ERROS);
     }
-    sorteadas.forEach((q) => {
-      estado.deck.push(perguntaPreparada(q, estado.embaralhar));
-      estado.respostas.push(null);
+    return lista;
+  }
+
+  function perguntasDaTrilha(trilha) {
+    if (!trilha) return [];
+    if (trilha.tipo === "essenciais") return BANCO.filter((q) => q.essencial);
+    if (trilha.tipo === "todos") return BANCO.slice();
+    if (trilha.tipo === "erros") return perguntasDoCaderno();
+    return BANCO.filter((q) => q.modulo === trilha.moduloId);
+  }
+
+  function perguntasDoCaderno() {
+    const stats = (estado.dados && estado.dados.estatisticas) || {};
+    const lista = BANCO.filter((q) => {
+      const s = stats[q.id];
+      return s && typeof s === "object" && num(s.ultimaFalha) > num(s.ultimoAcerto);
     });
-  }
-
-  // Total de perguntas efetivamente apresentadas até a pergunta mais distante
-  // a que o usuário chegou. Perguntas que ele nunca viu não entram no
-  // resultado como "em branco".
-  function totalApresentadas() {
-    return estado.deck.length ? Math.min(estado.deck.length, estado.maxVisitado + 1) : 0;
+    lista.sort((a, b) => num(stats[b.id].ultimaFalha) - num(stats[a.id].ultimaFalha));
+    return lista;
   }
 
   function rotuloModulo(moduloId) {
     const mod = MODULOS[moduloId];
     return mod ? mod.sigla + " · " + mod.nome : moduloId;
   }
+
+  function formatarData(ms) {
+    const d = new Date(num(ms));
+    if (isNaN(d.getTime())) return "";
+    try {
+      return d.toLocaleString("pt-BR", {
+        day: "2-digit",
+        month: "2-digit",
+        year: "numeric",
+        hour: "2-digit",
+        minute: "2-digit"
+      });
+    } catch (err) {
+      return d.toLocaleString("pt-BR");
+    }
+  }
+
+  function htmlLinkEstudo(moduloId) {
+    const url = NOTA_POR_MODULO[moduloId] || "apostilas/index.html";
+    return (
+      '<p class="revisao-estudo">' +
+        '<a class="link-estudo" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' +
+          'Estudar este tema na biblioteca &rarr;' +
+        '</a>' +
+      '</p>'
+    );
+  }
+
+  /* ------------------------------ armazenamento local ------------------------------ */
+
+  function dadosPadrao() {
+    return { historico: [], estatisticas: {}, sessao: null, preferencias: {} };
+  }
+
+  function carregarDados() {
+    let salvo = null;
+    try {
+      salvo = JSON.parse(window.localStorage.getItem(CHAVE_DADOS) || "null");
+    } catch (err) {
+      salvo = null;
+    }
+    const dados = dadosPadrao();
+    if (salvo && typeof salvo === "object") {
+      if (Array.isArray(salvo.historico)) dados.historico = salvo.historico.slice(0, MAX_HISTORICO);
+      if (salvo.estatisticas && typeof salvo.estatisticas === "object" && !Array.isArray(salvo.estatisticas)) {
+        dados.estatisticas = salvo.estatisticas;
+      }
+      if (salvo.sessao && typeof salvo.sessao === "object") dados.sessao = salvo.sessao;
+      if (salvo.preferencias && typeof salvo.preferencias === "object") dados.preferencias = salvo.preferencias;
+    }
+    return dados;
+  }
+
+  function salvarDados() {
+    try {
+      window.localStorage.setItem(CHAVE_DADOS, JSON.stringify(estado.dados));
+    } catch (err) {
+      /* armazenamento indisponível (modo privado etc.) */
+    }
+  }
+
+  function salvarSessao() {
+    if (estado.tela !== "quiz" || !estado.trilha || !estado.deck.length) return;
+    estado.dados.sessao = {
+      trilhaId: estado.trilha.id,
+      embaralhar: !!estado.embaralhar,
+      deck: estado.deck.map((q) => ({ id: q.id, ordem: q.ordem.slice() })),
+      respostas: estado.respostas.slice(),
+      atual: estado.atual,
+      maxVisitado: estado.maxVisitado
+    };
+    salvarDados();
+  }
+
+  /* ------------------------------ toast ------------------------------ */
+
+  let toastTimer = null;
+
+  function mostrarToast(mensagem) {
+    if (!el.toast) return;
+    el.toast.textContent = mensagem;
+    el.toast.hidden = false;
+    el.toast.classList.add("visivel");
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(function () {
+      el.toast.classList.remove("visivel");
+      el.toast.hidden = true;
+    }, 3600);
+  }
+
+  /* ------------------------------ navegação entre telas ------------------------------ */
 
   function trocarTela(nome) {
     estado.tela = nome;
@@ -153,22 +368,22 @@
     window.scrollTo(0, 0);
   }
 
-  /*
-   * NOTA DE SEGURANÇA DO QUIZ:
-   * a correção (acertos, erros e gabarito) é calculada e exibida somente na
-   * função mostrarResultado(). Nenhuma informação de acerto é pintada ou
-   * anunciada durante a tela de quiz.
-   */
-
   /* ------------------------------ tela inicial ------------------------------ */
 
   function renderTrilhas() {
-    el.listaTrilhas.innerHTML = TRILHAS.map((t) => {
+    const trilhas = trilhasDisponiveis();
+    if (!trilhas.some((t) => t.id === estado.trilhaSelecionadaId)) {
+      estado.trilhaSelecionadaId = "essenciais";
+    }
+
+    el.listaTrilhas.innerHTML = trilhas.map((t) => {
       const perguntas = perguntasDaTrilha(t);
       const total = perguntas.length;
       const essenciais = perguntas.filter((q) => q.essencial).length;
       let detalhe = total + " perguntas no banco";
-      if (t.tipo === "modulo" && essenciais > 0 && essenciais < total) {
+      if (t.tipo === "erros") {
+        detalhe = total + (total === 1 ? " pergunta no caderno" : " perguntas no caderno");
+      } else if (t.tipo === "modulo" && essenciais > 0 && essenciais < total) {
         detalhe = total + " perguntas no banco · " + essenciais + " essenciais";
       }
       const selecionada = t.id === estado.trilhaSelecionadaId;
@@ -196,10 +411,47 @@
     });
   }
 
+  function atualizarRetomar() {
+    if (!el.retomar) return;
+    const sessao = estado.dados ? estado.dados.sessao : null;
+    let valida = !!sessao && typeof sessao === "object";
+    if (valida) {
+      const trilha = acharTrilha(sessao.trilhaId);
+      valida = !!trilha &&
+        Array.isArray(sessao.deck) &&
+        sessao.deck.length > 0 &&
+        sessao.deck.every((item) => item && typeof item.id === "string" && IDS_BANCO.has(item.id));
+      if (valida) {
+        const total = sessao.deck.length;
+        const atual = Math.min(Math.max(0, Number.isInteger(sessao.atual) ? sessao.atual : 0), total - 1);
+        const respondidas = Array.isArray(sessao.respostas)
+          ? sessao.respostas.filter((r) => r !== null && r !== undefined).length
+          : 0;
+        el.retomarTexto.textContent =
+          "Trilha: " + trilha.nome + " · pergunta " + (atual + 1) + " de " + total + " · " +
+          respondidas + (respondidas === 1 ? " respondida" : " respondidas");
+        el.retomar.hidden = false;
+        return;
+      }
+    }
+    if (sessao) {
+      estado.dados.sessao = null;
+      salvarDados();
+    }
+    el.retomar.hidden = true;
+  }
+
   function iniciarQuiz(trilha) {
     if (!trilha) return;
+    const pool = perguntasDaTrilha(trilha);
+    if (!pool.length) {
+      mostrarToast(trilha.tipo === "erros"
+        ? "Seu caderno de erros está vazio."
+        : "Não há perguntas disponíveis para esta trilha.");
+      return;
+    }
     estado.trilha = trilha;
-    estado.pool = perguntasDaTrilha(trilha);
+    estado.pool = pool;
     estado.deck = [];
     estado.respostas = [];
     estado.atual = 0;
@@ -212,13 +464,77 @@
     renderPergunta();
   }
 
+  function restaurarSessao() {
+    const sessao = estado.dados ? estado.dados.sessao : null;
+    if (!sessao || typeof sessao !== "object") return false;
+    const trilha = acharTrilha(sessao.trilhaId);
+    if (!trilha || !Array.isArray(sessao.deck) || !sessao.deck.length) return false;
+
+    const deck = [];
+    for (const item of sessao.deck) {
+      if (!item || typeof item.id !== "string") return false;
+      const original = BANCO.find((q) => q.id === item.id);
+      if (!original) return false;
+      deck.push(perguntaPreparada(original, false, item.ordem));
+    }
+
+    const respostas = [];
+    for (let i = 0; i < deck.length; i++) {
+      const r = Array.isArray(sessao.respostas) ? sessao.respostas[i] : null;
+      respostas.push(Number.isInteger(r) && r >= 0 && r < deck[i].opcoes.length ? r : null);
+    }
+
+    let atual = Number.isInteger(sessao.atual) ? sessao.atual : 0;
+    atual = Math.min(Math.max(0, atual), deck.length - 1);
+    let maxVisitado = Number.isInteger(sessao.maxVisitado) ? sessao.maxVisitado : atual;
+    maxVisitado = Math.min(Math.max(maxVisitado, atual), deck.length - 1);
+
+    estado.trilha = trilha;
+    estado.pool = perguntasDaTrilha(trilha);
+    if (!estado.pool.length) {
+      const vistos = new Set();
+      estado.pool = deck
+        .map((q) => q.id)
+        .filter((id) => {
+          if (vistos.has(id)) return false;
+          vistos.add(id);
+          return true;
+        })
+        .map((id) => BANCO.find((q) => q.id === id))
+        .filter(Boolean);
+    }
+    estado.deck = deck;
+    estado.respostas = respostas;
+    estado.atual = atual;
+    estado.maxVisitado = maxVisitado;
+    estado.filtro = "todas";
+    estado.embaralhar = sessao.embaralhar !== false;
+    if (el.checkEmbaralhar) el.checkEmbaralhar.checked = estado.embaralhar;
+    estado.trilhaSelecionadaId = trilha.id;
+    trocarTela("quiz");
+    renderPergunta();
+    return true;
+  }
+
+  function descartarSessao() {
+    estado.dados.sessao = null;
+    salvarDados();
+    atualizarRetomar();
+    renderTrilhas();
+    mostrarToast("Quiz em andamento descartado.");
+  }
+
   function voltarInicio() {
+    estado.trilha = null;
+    estado.pool = [];
     estado.deck = [];
     estado.respostas = [];
     estado.atual = 0;
     estado.maxVisitado = 0;
+    estado.filtro = "todas";
     trocarTela("inicio");
     renderTrilhas();
+    atualizarRetomar();
     const titulo = $("titulo-inicio");
     if (titulo) {
       titulo.setAttribute("tabindex", "-1");
@@ -227,6 +543,29 @@
   }
 
   /* ------------------------------ tela do quiz ------------------------------ */
+
+  function adicionarCiclo() {
+    if (!estado.pool.length) return;
+    const sorteadas = embaralharArray(estado.pool);
+    const ultima = estado.deck[estado.deck.length - 1];
+    if (ultima && sorteadas.length > 1 && sorteadas[0].id === ultima.id) {
+      const j = sorteadas.findIndex((q) => q.id !== ultima.id);
+      if (j > 0) {
+        [sorteadas[0], sorteadas[j]] = [sorteadas[j], sorteadas[0]];
+      }
+    }
+    sorteadas.forEach((q) => {
+      estado.deck.push(perguntaPreparada(q, estado.embaralhar));
+      estado.respostas.push(null);
+    });
+  }
+
+  // Total de perguntas efetivamente apresentadas até a pergunta mais distante
+  // a que o usuário chegou. Perguntas que ele nunca viu não entram no
+  // resultado como "em branco".
+  function totalApresentadas() {
+    return estado.deck.length ? Math.min(estado.deck.length, estado.maxVisitado + 1) : 0;
+  }
 
   function renderPergunta() {
     const q = estado.deck[estado.atual];
@@ -260,6 +599,7 @@
     el.btnAnterior.disabled = estado.atual === 0;
     renderNavegador();
     atualizarStatus();
+    salvarSessao();
 
     if (el.cartaoPergunta) {
       el.cartaoPergunta.classList.remove("entrando");
@@ -287,6 +627,7 @@
 
     atualizarNavItem(estado.atual);
     atualizarStatus();
+    salvarSessao();
   }
 
   function renderNavegador() {
@@ -361,6 +702,7 @@
     if (estado.atual === estado.deck.length - 1) {
       adicionarCiclo();
     }
+    if (estado.atual + 1 >= estado.deck.length) return;
     estado.atual += 1;
     renderPergunta();
   }
@@ -372,6 +714,13 @@
   }
 
   /* ------------------------------ resultado final ------------------------------ */
+
+  /*
+   * NOTA DE SEGURANÇA DO QUIZ:
+   * a correção (acertos, erros e gabarito) é calculada e exibida somente nas
+   * funções de resultado abaixo. Nenhuma informação de acerto é pintada ou
+   * anunciada durante a tela de quiz.
+   */
 
   function contarResultado() {
     const total = estado.deck.length;
@@ -389,7 +738,7 @@
   }
 
   function fraseResultado(r) {
-    if (r.total === 0) return "Nenhuma pergunta respondeu. Refaça o quiz quando quiser.";
+    if (r.total === 0) return "Nenhuma pergunta respondida. Refaça o quiz quando quiser.";
     if (r.brancos === r.total) return "Você não respondeu nenhuma pergunta desta vez. Refaça o quiz quando quiser.";
     if (r.pct >= 90) return "Excelente! Seu conhecimento está firme para servir com fidelidade.";
     if (r.pct >= 75) return "Muito bom! Revise os pontos errados e você estará ainda mais preparado.";
@@ -475,10 +824,92 @@
           '<div class="revisao-explicacao">' +
             '<p><strong>Por quê?</strong> ' + esc(q.explicacao) + '</p>' +
             '<p class="revisao-ref"><strong>Refer&ecirc;ncia:</strong> ' + esc(q.referencia) + '</p>' +
+            htmlLinkEstudo(q.modulo) +
           '</div>' +
         '</article>'
       );
     }).join("");
+  }
+
+  function htmlDesempenho(itens) {
+    return itens.map((it) => (
+      '<div class="desempenho-item">' +
+        '<div class="desempenho-topo">' +
+          '<span class="desempenho-nome">' + esc(it.nome) + '</span>' +
+          '<span class="desempenho-pct">' + it.pct + '%</span>' +
+        '</div>' +
+        '<div class="desempenho-barra" role="progressbar" aria-label="Aproveitamento em ' + esc(it.nome) + '" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + it.pct + '">' +
+          '<span style="width:' + it.pct + '%"></span>' +
+        '</div>' +
+        '<p class="desempenho-detalhe">' + esc(it.detalhe) + '</p>' +
+      '</div>'
+    )).join("");
+  }
+
+  function renderDesempenhoResultado() {
+    if (!el.blocoDesempenho || !el.desempenhoLista) return;
+    const mods = {};
+    estado.deck.forEach((q, i) => {
+      const m = mods[q.modulo] || (mods[q.modulo] = { total: 0, acertos: 0, erros: 0, brancos: 0 });
+      m.total += 1;
+      const r = estado.respostas[i];
+      if (r === null || r === undefined) m.brancos += 1;
+      else if (r === q.resposta) m.acertos += 1;
+      else m.erros += 1;
+    });
+    const chaves = Object.keys(MODULOS).filter((k) => mods[k]);
+    if (chaves.length <= 1) {
+      el.blocoDesempenho.hidden = true;
+      el.desempenhoLista.innerHTML = "";
+      return;
+    }
+    const itens = chaves.map((k) => {
+      const m = mods[k];
+      const pct = m.total ? Math.round((m.acertos / m.total) * 100) : 0;
+      let detalhe = m.acertos + " de " + m.total + (m.total === 1 ? " pergunta" : " perguntas");
+      if (m.brancos) detalhe += " · " + m.brancos + " em branco";
+      if (m.erros) detalhe += " · " + m.erros + (m.erros === 1 ? " erro" : " erros");
+      return { nome: rotuloModulo(k), pct: pct, detalhe: detalhe };
+    });
+    el.desempenhoLista.innerHTML = htmlDesempenho(itens);
+    el.blocoDesempenho.hidden = false;
+  }
+
+  function registrarResultado(r, agora) {
+    const stats = estado.dados.estatisticas || (estado.dados.estatisticas = {});
+    estado.deck.forEach((q, i) => {
+      const resposta = estado.respostas[i];
+      if (resposta === null || resposta === undefined) return;
+      let s = stats[q.id];
+      if (!s || typeof s !== "object") {
+        s = { acertos: 0, erros: 0, ultimaFalha: null, ultimoAcerto: null };
+        stats[q.id] = s;
+      }
+      s.acertos = num(s.acertos);
+      s.erros = num(s.erros);
+      if (resposta === q.resposta) {
+        s.acertos += 1;
+        s.ultimoAcerto = Math.max(agora, num(s.ultimaFalha) + 1);
+      } else {
+        s.erros += 1;
+        s.ultimaFalha = Math.max(agora, num(s.ultimoAcerto) + 1);
+      }
+    });
+    estado.dados.historico.unshift({
+      data: agora,
+      trilhaId: estado.trilha.id,
+      trilhaNome: estado.trilha.nome,
+      total: r.total,
+      acertos: r.acertos,
+      erros: r.erros,
+      brancos: r.brancos,
+      pct: r.pct
+    });
+    if (estado.dados.historico.length > MAX_HISTORICO) {
+      estado.dados.historico.length = MAX_HISTORICO;
+    }
+    estado.dados.sessao = null;
+    salvarDados();
   }
 
   function mostrarResultado() {
@@ -488,7 +919,18 @@
     estado.deck.length = apresentadas;
     estado.respostas.length = apresentadas;
     const r = contarResultado();
+    const agora = Date.now();
+    registrarResultado(r, agora);
     estado.filtro = "todas";
+    ultimoResultado = {
+      trilhaNome: estado.trilha.nome,
+      total: r.total,
+      acertos: r.acertos,
+      erros: r.erros,
+      brancos: r.brancos,
+      pct: r.pct,
+      data: agora
+    };
 
     el.resultadoTrilha.textContent = "Trilha: " + estado.trilha.nome;
     el.resultadoFrase.textContent = fraseResultado(r);
@@ -497,7 +939,13 @@
     el.resBrancos.textContent = r.brancos;
     el.resAproveitamento.textContent = r.pct + "%";
     el.resTotal.textContent = r.acertos + " de " + r.total + " perguntas";
+    if (el.impressaoInfo) {
+      el.impressaoInfo.textContent =
+        "Trilha: " + estado.trilha.nome + " · " + r.acertos + " de " + r.total +
+        " acertos (" + r.pct + "%) · " + formatarData(agora);
+    }
 
+    renderDesempenhoResultado();
     atualizarFiltros(r);
     renderRevisao();
     trocarTela("resultado");
@@ -505,6 +953,414 @@
     if (el.listaRevisao) el.listaRevisao.scrollTop = 0;
     const titulo = $("titulo-resultado");
     if (titulo) titulo.focus({ preventScroll: true });
+  }
+
+  function textoResultado(r) {
+    const erros = r.erros === 1 ? "1 erro" : r.erros + " erros";
+    const brancos = r.brancos === 1 ? "1 em branco" : r.brancos + " em branco";
+    return "Quiz RCC — " + r.trilhaNome + ": " + r.acertos + " de " + r.total +
+      " acertos (" + r.pct + "%) · " + erros + " · " + brancos +
+      ". Teste você também: https://quiz-rcc.vercel.app/";
+  }
+
+  function copiarLegado(texto) {
+    try {
+      const area = document.createElement("textarea");
+      area.value = texto;
+      area.setAttribute("readonly", "");
+      area.style.position = "fixed";
+      area.style.left = "-9999px";
+      document.body.appendChild(area);
+      area.select();
+      const ok = document.execCommand("copy");
+      document.body.removeChild(area);
+      return ok;
+    } catch (err) {
+      return false;
+    }
+  }
+
+  function copiarTexto(texto) {
+    const finalizar = (ok) => {
+      mostrarToast(ok
+        ? "Resultado copiado para a área de transferência."
+        : "Não foi possível copiar o resultado neste navegador.");
+    };
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+      navigator.clipboard.writeText(texto)
+        .then(() => finalizar(true))
+        .catch(() => finalizar(copiarLegado(texto)));
+    } else {
+      finalizar(copiarLegado(texto));
+    }
+  }
+
+  function compartilharResultado() {
+    if (!ultimoResultado) return;
+    const texto = textoResultado(ultimoResultado);
+    if (typeof navigator.share === "function") {
+      navigator.share({ title: "Meu resultado no Quiz RCC", text: texto })
+        .then(() => mostrarToast("Resultado compartilhado."))
+        .catch((err) => {
+          if (err && err.name === "AbortError") return;
+          copiarTexto(texto);
+        });
+    } else {
+      copiarTexto(texto);
+    }
+  }
+
+  /* ------------------------------ tela meu progresso ------------------------------ */
+
+  function renderResumoProgresso(stats) {
+    const hist = estado.dados.historico;
+    const quizzes = hist.length;
+    const media = quizzes
+      ? Math.round(hist.reduce((soma, h) => soma + num(h.pct), 0) / quizzes)
+      : null;
+    const caderno = perguntasDoCaderno().length;
+    const praticadas = BANCO.filter((q) => {
+      const s = stats[q.id];
+      return s && typeof s === "object" && (num(s.acertos) + num(s.erros)) > 0;
+    }).length;
+    const cards = [
+      { valor: String(quizzes), rotulo: quizzes === 1 ? "Quiz finalizado" : "Quizzes finalizados" },
+      { valor: media === null ? "—" : media + "%", rotulo: "Aproveitamento médio" },
+      { valor: String(caderno), rotulo: caderno === 1 ? "Pergunta no caderno de erros" : "Perguntas no caderno de erros" },
+      { valor: String(praticadas), rotulo: praticadas === 1 ? "Pergunta praticada" : "Perguntas praticadas" }
+    ];
+    el.progressoResumo.innerHTML = cards.map((c) => (
+      '<div class="resumo-card">' +
+        '<span class="resumo-valor">' + esc(c.valor) + '</span>' +
+        '<span class="resumo-rotulo">' + esc(c.rotulo) + '</span>' +
+      '</div>'
+    )).join("");
+  }
+
+  function renderModulosProgresso(stats) {
+    const acumulado = {};
+    BANCO.forEach((q) => {
+      const s = stats[q.id];
+      if (!s || typeof s !== "object") return;
+      const a = num(s.acertos);
+      const e = num(s.erros);
+      if (a + e <= 0) return;
+      const m = acumulado[q.modulo] || (acumulado[q.modulo] = { acertos: 0, erros: 0, perguntas: 0 });
+      m.acertos += a;
+      m.erros += e;
+      m.perguntas += 1;
+    });
+    const itens = Object.keys(MODULOS).filter((k) => acumulado[k]).map((k) => {
+      const m = acumulado[k];
+      const tentativas = m.acertos + m.erros;
+      const pct = tentativas ? Math.round((m.acertos / tentativas) * 100) : 0;
+      return {
+        nome: rotuloModulo(k),
+        pct: pct,
+        detalhe: m.acertos + (m.acertos === 1 ? " acerto" : " acertos") + " em " +
+          tentativas + (tentativas === 1 ? " tentativa" : " tentativas") + " · " +
+          m.perguntas + (m.perguntas === 1 ? " pergunta diferente" : " perguntas diferentes")
+      };
+    });
+    el.progressoModulosVazio.hidden = itens.length > 0;
+    el.progressoModulos.innerHTML = itens.length ? htmlDesempenho(itens) : "";
+  }
+
+  function renderCaderno() {
+    const perguntas = perguntasDoCaderno();
+    const n = perguntas.length;
+    el.cadernoDesc.textContent = n
+      ? n + (n === 1
+          ? " pergunta que você errou e ainda não acertou depois. Ao acertar em um quiz, ela sai do caderno."
+          : " perguntas que você errou e ainda não acertou depois. Ao acertar em um quiz, ela sai do caderno.")
+      : "As perguntas que você errar aparecem aqui até você acertá-las depois.";
+    el.btnTreinarErros.disabled = n === 0;
+    el.btnLimparCaderno.disabled = n === 0;
+    el.cadernoVazio.hidden = n > 0;
+    el.cadernoLista.innerHTML = perguntas.map((q) => (
+      '<article class="caderno-item" data-id="' + esc(q.id) + '">' +
+        '<header class="caderno-topo">' +
+          '<span class="chip chip-mod" data-mod="' + esc(q.modulo) + '">' + esc(rotuloModulo(q.modulo)) + '</span>' +
+          '<span class="chip chip-suave">' + esc(q.tema) + '</span>' +
+          (q.essencial ? '<span class="chip chip-essencial">&#9733; Essencial</span>' : "") +
+          '<button type="button" class="botao botao-fantasma botao-pequeno caderno-remover" data-remover="' + esc(q.id) + '">Já sei</button>' +
+        '</header>' +
+        '<h4 class="caderno-pergunta">' + esc(q.pergunta) + '</h4>' +
+        '<p class="caderno-resposta"><strong>Resposta correta:</strong> ' +
+          LETRAS[q.resposta] + ') ' + esc(q.opcoes[q.resposta]) + '</p>' +
+        '<details class="caderno-detalhes">' +
+          '<summary>Ver explicação e referência</summary>' +
+          '<div class="revisao-explicacao">' +
+            '<p><strong>Por quê?</strong> ' + esc(q.explicacao) + '</p>' +
+            '<p class="revisao-ref"><strong>Refer&ecirc;ncia:</strong> ' + esc(q.referencia) + '</p>' +
+            htmlLinkEstudo(q.modulo) +
+          '</div>' +
+        '</details>' +
+      '</article>'
+    )).join("");
+  }
+
+  function renderHistorico() {
+    const hist = estado.dados.historico;
+    el.historicoVazio.hidden = hist.length > 0;
+    el.historicoLista.innerHTML = hist.map((h) => {
+      const trilha = acharTrilha(h.trilhaId);
+      const nome = h.trilhaNome || (trilha ? trilha.nome : "Quiz");
+      const total = num(h.total);
+      const acertos = num(h.acertos);
+      const erros = num(h.erros);
+      const brancos = num(h.brancos);
+      const pct = num(h.pct);
+      const detalhe = formatarData(h.data) + " · " + acertos + " de " + total +
+        (total === 1 ? " acerto" : " acertos") + " · " + erros + (erros === 1 ? " erro" : " erros") +
+        " · " + brancos + " em branco";
+      return (
+        '<li class="historico-item">' +
+          '<div class="historico-principal">' +
+            '<strong>' + esc(nome) + '</strong>' +
+            '<span class="historico-detalhe">' + esc(detalhe) + '</span>' +
+          '</div>' +
+          '<span class="historico-pct">' + pct + '%</span>' +
+        '</li>'
+      );
+    }).join("");
+  }
+
+  function renderProgresso() {
+    const stats = estado.dados.estatisticas || {};
+    renderResumoProgresso(stats);
+    renderCaderno();
+    renderModulosProgresso(stats);
+    renderHistorico();
+  }
+
+  function abrirProgresso() {
+    if (estado.tela === "grupo") pararTimerGrupo();
+    if (estado.tela === "quiz") salvarSessao();
+    renderProgresso();
+    trocarTela("progresso");
+    if (el.tituloProgresso) el.tituloProgresso.focus({ preventScroll: true });
+  }
+
+  function removerDoCaderno(id) {
+    const stats = estado.dados.estatisticas || {};
+    const s = stats[id];
+    if (!s || typeof s !== "object") return;
+    s.ultimaFalha = num(s.ultimoAcerto) || 0;
+    salvarDados();
+    renderProgresso();
+    renderTrilhas();
+    mostrarToast("Pergunta removida do caderno de erros.");
+  }
+
+  function limparCaderno() {
+    const stats = estado.dados.estatisticas || {};
+    Object.keys(stats).forEach((id) => {
+      const s = stats[id];
+      if (!s || typeof s !== "object") return;
+      if (num(s.ultimaFalha) > num(s.ultimoAcerto)) {
+        s.ultimaFalha = num(s.ultimoAcerto) || 0;
+      }
+    });
+    salvarDados();
+    renderProgresso();
+    renderTrilhas();
+    mostrarToast("Caderno de erros limpo.");
+  }
+
+  function apagarHistorico() {
+    estado.dados.historico = [];
+    estado.dados.estatisticas = {};
+    salvarDados();
+    renderProgresso();
+    renderTrilhas();
+    atualizarRetomar();
+    mostrarToast("Histórico e desempenho apagados.");
+  }
+
+  /* ------------------------------ modo apresentação (grupo) ------------------------------ */
+
+  function formatarTempo(segundos) {
+    const s = Math.max(0, Math.floor(segundos));
+    const m = Math.floor(s / 60);
+    const r = s % 60;
+    return String(m).padStart(2, "0") + ":" + String(r).padStart(2, "0");
+  }
+
+  function atualizarTempoUI() {
+    if (!el.grupoTempo) return;
+    el.grupoTempo.textContent = formatarTempo(timerGrupo.restante);
+    el.grupoTempo.classList.toggle("zerado", timerGrupo.restante <= 0);
+    if (el.btnTempo) el.btnTempo.textContent = timerGrupo.rodando ? "Pausar" : "Iniciar";
+  }
+
+  function pararTimerGrupo() {
+    if (timerGrupo.intervalo !== null) {
+      window.clearInterval(timerGrupo.intervalo);
+      timerGrupo.intervalo = null;
+    }
+    timerGrupo.rodando = false;
+  }
+
+  function tickTimerGrupo() {
+    const restante = Math.max(0, Math.ceil((timerGrupo.fimEm - Date.now()) / 1000));
+    timerGrupo.restante = restante;
+    if (restante <= 0) {
+      pararTimerGrupo();
+      timerGrupo.restante = 0;
+      if (el.grupoAnuncio) el.grupoAnuncio.textContent = "Tempo de discussão encerrado.";
+    }
+    atualizarTempoUI();
+  }
+
+  function alternarTimerGrupo() {
+    if (timerGrupo.rodando) {
+      timerGrupo.restante = Math.max(0, Math.ceil((timerGrupo.fimEm - Date.now()) / 1000));
+      pararTimerGrupo();
+      if (timerGrupo.restante <= 0) timerGrupo.restante = 0;
+      atualizarTempoUI();
+      return;
+    }
+    if (timerGrupo.restante <= 0) timerGrupo.restante = timerGrupo.total;
+    timerGrupo.fimEm = Date.now() + timerGrupo.restante * 1000;
+    timerGrupo.rodando = true;
+    timerGrupo.intervalo = window.setInterval(tickTimerGrupo, 250);
+    atualizarTempoUI();
+  }
+
+  function zerarTimerGrupo() {
+    pararTimerGrupo();
+    timerGrupo.total = Number(el.grupoTempoPreset ? el.grupoTempoPreset.value : timerGrupo.total) || 120;
+    timerGrupo.restante = timerGrupo.total;
+    timerGrupo.fimEm = 0;
+    atualizarTempoUI();
+    if (el.grupoAnuncio) el.grupoAnuncio.textContent = "Cronômetro zerado.";
+  }
+
+  function definirTempoPreset() {
+    pararTimerGrupo();
+    timerGrupo.total = Number(el.grupoTempoPreset.value) || 120;
+    timerGrupo.restante = timerGrupo.total;
+    timerGrupo.fimEm = 0;
+    atualizarTempoUI();
+  }
+
+  function iniciarGrupo() {
+    const marcado = el.formInicio.querySelector('input[name="trilha"]:checked');
+    const id = marcado ? marcado.value : estado.trilhaSelecionadaId;
+    const trilha = acharTrilha(id) || TRILHAS[0];
+    const pool = perguntasDaTrilha(trilha);
+    if (!trilha || !pool.length) {
+      mostrarToast(trilha && trilha.tipo === "erros"
+        ? "Seu caderno de erros está vazio."
+        : "Não há perguntas disponíveis para esta trilha.");
+      return;
+    }
+    pararTimerGrupo();
+    estado.trilhaSelecionadaId = trilha.id;
+    grupo.trilha = trilha;
+    grupo.deck = embaralharArray(pool).map((q) => perguntaPreparada(q, true));
+    grupo.atual = 0;
+    grupo.revelado = false;
+    timerGrupo.total = Number(el.grupoTempoPreset ? el.grupoTempoPreset.value : 120) || 120;
+    timerGrupo.restante = timerGrupo.total;
+    timerGrupo.fimEm = 0;
+    atualizarTempoUI();
+    trocarTela("grupo");
+    renderGrupo();
+  }
+
+  function renderGrupo() {
+    const q = grupo.deck[grupo.atual];
+    if (!q) return;
+    grupo.revelado = false;
+    const mod = MODULOS[q.modulo] || { sigla: q.modulo, nome: q.modulo };
+    const total = grupo.deck.length;
+
+    el.grupoBadgeTrilha.textContent = grupo.trilha ? grupo.trilha.nome : "";
+    el.grupoStatus.textContent = "Pergunta " + (grupo.atual + 1) + " de " + total;
+    el.grupoChipModulo.textContent = mod.sigla + " · " + mod.nome;
+    el.grupoChipModulo.dataset.mod = q.modulo;
+    el.grupoChipTema.textContent = q.tema;
+    el.grupoChipEssencial.hidden = !q.essencial;
+    el.grupoNumero.textContent = "Pergunta " + (grupo.atual + 1) + " de " + total;
+    el.grupoEnunciado.textContent = q.pergunta;
+
+    el.grupoOpcoes.innerHTML = q.opcoes.map((texto, i) => (
+      '<li class="grupo-opcao" data-indice="' + i + '">' +
+        '<span class="opcao-letra" aria-hidden="true">' + LETRAS[i] + '</span>' +
+        '<span class="grupo-opcao-texto">' + esc(texto) + '</span>' +
+      '</li>'
+    )).join("");
+
+    el.grupoRevelacao.hidden = true;
+    el.grupoRespostaTexto.textContent = "";
+    el.grupoExplicacao.textContent = "";
+    el.grupoReferencia.textContent = "";
+    el.grupoAnuncio.textContent = "";
+    el.btnGrupoRevelar.disabled = false;
+    el.btnGrupoRevelar.textContent = "Mostrar resposta";
+    el.btnGrupoAnterior.disabled = grupo.atual === 0;
+    el.btnGrupoProxima.disabled = grupo.atual >= total - 1;
+    el.grupoProgresso.style.width = Math.round(((grupo.atual + 1) / total) * 100) + "%";
+
+    if (el.cartaoGrupo) {
+      el.cartaoGrupo.classList.remove("entrando");
+      void el.cartaoGrupo.offsetWidth;
+      el.cartaoGrupo.classList.add("entrando");
+    }
+    if (el.grupoEnunciado && typeof el.grupoEnunciado.focus === "function") {
+      el.grupoEnunciado.focus({ preventScroll: true });
+    }
+  }
+
+  function revelarRespostaGrupo() {
+    if (estado.tela !== "grupo" || grupo.revelado) return;
+    const q = grupo.deck[grupo.atual];
+    if (!q) return;
+    grupo.revelado = true;
+    const correta = el.grupoOpcoes.querySelector('.grupo-opcao[data-indice="' + q.resposta + '"]');
+    if (correta) correta.classList.add("correta");
+    el.grupoRespostaTexto.textContent = LETRAS[q.resposta] + ") " + q.opcoes[q.resposta];
+    el.grupoExplicacao.textContent = q.explicacao;
+    el.grupoReferencia.textContent = q.referencia;
+    el.grupoRevelacao.hidden = false;
+    el.btnGrupoRevelar.disabled = true;
+    el.btnGrupoRevelar.textContent = "Resposta revelada";
+    el.grupoAnuncio.textContent = "Resposta revelada: alternativa " + LETRAS[q.resposta] + ".";
+    if (el.grupoRevelacao && typeof el.grupoRevelacao.scrollIntoView === "function") {
+      el.grupoRevelacao.scrollIntoView({ block: "nearest" });
+    }
+  }
+
+  function grupoProxima() {
+    if (estado.tela !== "grupo") return;
+    if (grupo.atual >= grupo.deck.length - 1) return;
+    grupo.atual += 1;
+    renderGrupo();
+  }
+
+  function grupoAnterior() {
+    if (estado.tela !== "grupo") return;
+    if (grupo.atual <= 0) return;
+    grupo.atual -= 1;
+    renderGrupo();
+  }
+
+  function sairGrupo() {
+    pararTimerGrupo();
+    grupo.trilha = null;
+    grupo.deck = [];
+    grupo.atual = 0;
+    grupo.revelado = false;
+    trocarTela("inicio");
+    renderTrilhas();
+    atualizarRetomar();
+    const titulo = $("titulo-inicio");
+    if (titulo) {
+      titulo.setAttribute("tabindex", "-1");
+      titulo.focus({ preventScroll: true });
+    }
   }
 
   /* ------------------------------ modal de confirmação ------------------------------ */
@@ -520,6 +1376,7 @@
     el.modalConfirmar.textContent = opcoes.rotuloConfirmar || "Confirmar";
     el.modalCancelar.textContent = opcoes.rotuloCancelar || "Cancelar";
     el.modalConfirmar.classList.toggle("botao-perigo", !!opcoes.perigo);
+    el.modalConfirmar.classList.toggle("botao-primario", !opcoes.perigo);
     modalAcao = typeof opcoes.aoConfirmar === "function" ? opcoes.aoConfirmar : null;
     el.modal.hidden = false;
     modalAberto = true;
@@ -564,8 +1421,8 @@
   function pedirSaida() {
     abrirModal({
       titulo: "Sair do quiz?",
-      texto: "As respostas desta sessão serão descartadas e você voltará à tela inicial.",
-      rotuloConfirmar: "Sair do quiz",
+      texto: "O quiz em andamento fica salvo neste navegador para você continuar depois pela tela inicial. A correção continua oculta até você finalizar.",
+      rotuloConfirmar: "Sair e continuar depois",
       rotuloCancelar: "Continuar respondendo",
       perigo: true,
       aoConfirmar: voltarInicio
@@ -591,6 +1448,25 @@
           e.preventDefault();
           focaveis[0].focus();
         }
+      }
+      return;
+    }
+
+    if (estado.tela === "grupo") {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const alvoG = e.target;
+      const tagG = alvoG && alvoG.tagName ? alvoG.tagName.toLowerCase() : "";
+      if (tagG === "input" || tagG === "textarea" || tagG === "select" || (alvoG && alvoG.isContentEditable)) return;
+      const teclaG = e.key ? e.key.toLowerCase() : "";
+      if (e.key === "ArrowRight") {
+        e.preventDefault();
+        grupoProxima();
+      } else if (e.key === "ArrowLeft") {
+        e.preventDefault();
+        grupoAnterior();
+      } else if (teclaG === "r") {
+        e.preventDefault();
+        revelarRespostaGrupo();
       }
       return;
     }
@@ -628,18 +1504,40 @@
     }
   }
 
+  function iniciarQuizComConfirmacao(trilha) {
+    const sessao = estado.dados ? estado.dados.sessao : null;
+    if (sessao && typeof sessao === "object" && Array.isArray(sessao.deck) && sessao.deck.length) {
+      const nomeSessao = (acharTrilha(sessao.trilhaId) || {}).nome || "Quiz";
+      const total = sessao.deck.length;
+      const atual = Math.min(Math.max(0, Number.isInteger(sessao.atual) ? sessao.atual : 0), total - 1);
+      abrirModal({
+        titulo: "Substituir o quiz em andamento?",
+        texto: "Você tem um quiz salvo — " + nomeSessao + ", pergunta " + (atual + 1) + " de " + total +
+          ". Começar um novo quiz apaga esse andamento.",
+        rotuloConfirmar: "Começar novo quiz",
+        rotuloCancelar: "Manter o salvo",
+        aoConfirmar: () => iniciarQuiz(trilha)
+      });
+      return;
+    }
+    iniciarQuiz(trilha);
+  }
+
   function ligarEventos() {
     el.formInicio.addEventListener("submit", (e) => {
       e.preventDefault();
       const marcado = el.formInicio.querySelector('input[name="trilha"]:checked');
       const id = marcado ? marcado.value : estado.trilhaSelecionadaId;
-      const trilha = TRILHAS.find((t) => t.id === id) || TRILHAS[0];
+      const trilha = acharTrilha(id) || TRILHAS[0];
       estado.trilhaSelecionadaId = trilha.id;
-      iniciarQuiz(trilha);
+      iniciarQuizComConfirmacao(trilha);
     });
 
     el.checkEmbaralhar.addEventListener("change", () => {
       estado.embaralhar = el.checkEmbaralhar.checked;
+      estado.dados.preferencias = estado.dados.preferencias || {};
+      estado.dados.preferencias.embaralhar = estado.embaralhar;
+      salvarDados();
     });
 
     el.btnAnterior.addEventListener("click", perguntaAnterior);
@@ -648,10 +1546,12 @@
     el.btnSair.addEventListener("click", pedirSaida);
 
     el.btnRefazer.addEventListener("click", () => {
-      iniciarQuiz(estado.trilha);
+      if (estado.trilha) iniciarQuizComConfirmacao(estado.trilha);
     });
-
     el.btnOutra.addEventListener("click", voltarInicio);
+    el.btnImprimir.addEventListener("click", () => window.print());
+    el.btnCompartilhar.addEventListener("click", compartilharResultado);
+    el.btnResultadoProgresso.addEventListener("click", abrirProgresso);
 
     el.filtros.addEventListener("click", (e) => {
       const btn = e.target.closest(".filtro");
@@ -659,6 +1559,70 @@
       estado.filtro = btn.dataset.filtro || "todas";
       atualizarFiltros(contarResultado());
       renderRevisao();
+    });
+
+    el.btnProgresso.addEventListener("click", abrirProgresso);
+    el.btnProgressoVoltar.addEventListener("click", voltarInicio);
+
+    el.btnRetomar.addEventListener("click", () => {
+      if (!restaurarSessao()) {
+        estado.dados.sessao = null;
+        salvarDados();
+        atualizarRetomar();
+        renderTrilhas();
+        mostrarToast("Não foi possível retomar o quiz salvo. Ele foi descartado.");
+      }
+    });
+    el.btnDescartar.addEventListener("click", () => {
+      abrirModal({
+        titulo: "Descartar quiz em andamento?",
+        texto: "As respostas salvas deste quiz serão apagadas. Você poderá começar outro quiz quando quiser.",
+        rotuloConfirmar: "Descartar",
+        rotuloCancelar: "Manter quiz",
+        perigo: true,
+        aoConfirmar: descartarSessao
+      });
+    });
+
+    el.btnApresentar.addEventListener("click", iniciarGrupo);
+    el.btnGrupoAnterior.addEventListener("click", grupoAnterior);
+    el.btnGrupoProxima.addEventListener("click", grupoProxima);
+    el.btnGrupoRevelar.addEventListener("click", revelarRespostaGrupo);
+    el.btnGrupoSair.addEventListener("click", sairGrupo);
+    el.btnTempo.addEventListener("click", alternarTimerGrupo);
+    el.btnTempoReset.addEventListener("click", zerarTimerGrupo);
+    el.grupoTempoPreset.addEventListener("change", definirTempoPreset);
+
+    el.btnTreinarErros.addEventListener("click", () => iniciarQuizComConfirmacao(TRILHA_ERROS));
+    el.btnLimparCaderno.addEventListener("click", () => {
+      if (!perguntasDoCaderno().length) return;
+      abrirModal({
+        titulo: "Limpar o caderno de erros?",
+        texto: "Todas as perguntas do caderno serão removidas. Seu desempenho e seu histórico continuam salvos.",
+        rotuloConfirmar: "Limpar caderno",
+        rotuloCancelar: "Cancelar",
+        perigo: true,
+        aoConfirmar: limparCaderno
+      });
+    });
+    el.btnApagarHistorico.addEventListener("click", () => {
+      if (!estado.dados.historico.length && !Object.keys(estado.dados.estatisticas).length) {
+        mostrarToast("Não há histórico para apagar.");
+        return;
+      }
+      abrirModal({
+        titulo: "Apagar histórico e desempenho?",
+        texto: "Todos os quizzes finalizados, o desempenho por módulo e o caderno de erros serão apagados deste navegador. Esta ação não pode ser desfeita.",
+        rotuloConfirmar: "Apagar tudo",
+        rotuloCancelar: "Cancelar",
+        perigo: true,
+        aoConfirmar: apagarHistorico
+      });
+    });
+    el.cadernoLista.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-remover]");
+      if (!btn) return;
+      removerDoCaderno(btn.dataset.remover);
     });
 
     el.modalCancelar.addEventListener("click", fecharModal);
@@ -682,8 +1646,14 @@
       }
       return;
     }
-    estado.embaralhar = el.checkEmbaralhar ? el.checkEmbaralhar.checked : true;
+    estado.dados = carregarDados();
+    if (el.checkEmbaralhar) {
+      const pref = estado.dados.preferencias && estado.dados.preferencias.embaralhar;
+      if (typeof pref === "boolean") el.checkEmbaralhar.checked = pref;
+      estado.embaralhar = el.checkEmbaralhar.checked;
+    }
     renderTrilhas();
+    atualizarRetomar();
     ligarEventos();
   }
 

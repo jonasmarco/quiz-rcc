@@ -1,0 +1,33 @@
+{
+  "name": "Quiz RCC — Formação para Servos",
+  "short_name": "Quiz RCC",
+  "description": "Quiz interativo e biblioteca de estudos para servos da Renovação Carismática Católica: Módulo Básico, Formação Humana e Encontros.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf6ee",
+  "theme_color": "#b91c1c",
+  "categories": ["education", "books"],
+  "icons": [
+    {
+      "src": "icones/icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icones/icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icones/icone-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

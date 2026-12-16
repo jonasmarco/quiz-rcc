@@ -46,3 +46,9 @@ Além desses, a RCC Brasil trabalha formações específicas por ministério (m�
 | `09-encontros-formacao-humana.md` | Retiros clássicos de FH: Encontro com Deus, comigo mesmo, com os outros |
 
 > Observação: o quiz é um instrumento de estudo e revisão. Ele não substitui a leitura das apostilas oficiais nem o acompanhamento da equipe de formação da sua diocese.
+
+## Acessibilidade, offline e contato
+
+As páginas geradas em HTML incluem o widget de acessibilidade (tamanho do texto, alto contraste, leitura facilitada e redução de animações) e o service worker do quiz, permitindo ler as notas já visitadas mesmo sem conexão.
+
+Sugestões, correções ou problemas na biblioteca: **quiz@jonastolentino.dev.br**.

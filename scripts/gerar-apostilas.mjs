@@ -367,11 +367,17 @@ function rodapeHtml(linkDiretorio) {
   return (
     '<footer class="rodape">\n' +
     '  <div class="container rodape-interno">\n' +
-    '    <p>\n' +
-    '      <strong>Notas de estudo autorais</strong> baseadas em fontes públicas da RCC Brasil e na doutrina católica.\n' +
-    '      As apostilas oficiais são comercializadas pela Editora RCC Brasil e não são redistribuídas aqui.\n' +
-    '    </p>\n' +
-    '    <p><a href="' + linkDiretorio + 'apostilas/index.html">Biblioteca de estudos</a></p>\n' +
+    '    <div>\n' +
+    '      <p>\n' +
+    '        <strong>Notas de estudo autorais</strong> baseadas em fontes públicas da RCC Brasil e na doutrina católica.\n' +
+    '        As apostilas oficiais são comercializadas pela Editora RCC Brasil e não são redistribuídas aqui.\n' +
+    '      </p>\n' +
+    '      <p class="rodape-contato">\n' +
+    '        Sugestões, correções ou problemas?\n' +
+    '        <a href="mailto:quiz@jonastolentino.dev.br?subject=Biblioteca%20Quiz%20RCC">quiz@jonastolentino.dev.br</a>\n' +
+    '      </p>\n' +
+    '    </div>\n' +
+    '    <p class="rodape-links"><a href="' + linkDiretorio + 'apostilas/index.html">Biblioteca de estudos</a></p>\n' +
     '  </div>\n' +
     '</footer>'
   );
@@ -385,13 +391,22 @@ function paginaHtml({ titulo, descricao, corpo }) {
     '  <meta charset="UTF-8">\n' +
     '  <meta name="viewport" content="width=device-width, initial-scale=1">\n' +
     '  <meta name="description" content="' + escaparHtml(descricao) + '">\n' +
+    '  <meta name="theme-color" content="#b91c1c">\n' +
+    '  <meta name="mobile-web-app-capable" content="yes">\n' +
+    '  <meta name="apple-mobile-web-app-capable" content="yes">\n' +
+    '  <meta name="apple-mobile-web-app-title" content="Quiz RCC">\n' +
     "  <title>" + escaparHtml(titulo) + "</title>\n" +
     '  <link rel="icon" href="' + FAVICON + '">\n' +
+    '  <link rel="manifest" href="../manifest.webmanifest">\n' +
+    '  <link rel="apple-touch-icon" href="../icones/apple-touch-icon.png">\n' +
     '  <link rel="stylesheet" href="notas.css">\n' +
+    '  <link rel="stylesheet" href="../acessibilidade.css">\n' +
     "</head>\n" +
     "<body>\n" +
     '  <a class="pular-link" href="#conteudo">Pular para o conteúdo</a>\n' +
     corpo +
+    '  <script src="../acessibilidade.js"></script>\n' +
+    '  <script src="../pwa.js"></script>\n' +
     "</body>\n" +
     "</html>\n"
   );

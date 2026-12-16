@@ -3487,5 +3487,375 @@ window.BANCO_PERGUNTAS = [
     resposta: 3,
     explicacao: "Quando Jesus restaura os relacionamentos, eles se tornam sinal do seu amor e instrumento de reconciliação: o reconciliado torna-se reconciliador e artesão de comunhão.",
     referencia: "Encontro com os outros — Relacionamentos renovados"
+  },
+
+  /* ------------------- Ampliação: Formação Humana 1 ------------------- */
+
+  {
+    id: "fh1-25", modulo: "fh1", tema: "Vocação à união com Deus", essencial: true,
+    pergunta: "Qual frase de Santo Agostinho resume o anseio do coração humano por Deus, citada na Formação Humana 1?",
+    opcoes: [
+      "“Fizeste-nos para ti, Senhor, e o nosso coração está inquieto enquanto não repousa em ti.”",
+      "“O homem é a medida de todas as coisas.”",
+      "“O coração só descansa quando se afasta das preocupações da fé.”",
+      "“A felicidade depende apenas de bens materiais.”"
+    ],
+    resposta: 0,
+    explicacao: "Nas Confissões (I,1), Santo Agostinho expressa a vocação do homem à comunhão com Deus: fomos criados para Ele, e o coração permanece inquieto até repousar n'Ele.",
+    referencia: "FH1 — A vocação do homem à união com Deus (Santo Agostinho, Confissões I,1)"
+  },
+
+  {
+    id: "fh1-26", modulo: "fh1", tema: "Quem é o homem?", essencial: false,
+    pergunta: "O que a afirmação de que “o Verbo se fez carne” (Jo 1,14) revela sobre a corporeidade humana?",
+    opcoes: [
+      "Que o corpo é uma prisão da alma e deve ser desprezado.",
+      "Que a matéria é má e não pode ser assumida por Deus.",
+      "Que o corpo humano é digno: a corporeidade faz parte da dignidade da pessoa, pois o Filho de Deus assumiu a natureza humana.",
+      "Que o ser humano é apenas corpo, sem dimensão espiritual."
+    ],
+    resposta: 2,
+    explicacao: "A Formação Humana 1 ensina que o homem é unidade de corpo e alma. Em Jesus, o Verbo se fez carne: Deus assumiu a humanidade, confirmando a dignidade do corpo.",
+    referencia: "FH1 — Quem é o homem? (Jo 1,14)"
+  },
+
+  {
+    id: "fh1-27", modulo: "fh1", tema: "Iluminando a mente", essencial: true,
+    pergunta: "Qual exortação de São Paulo, em Rm 12,2, orienta a renovação da mente?",
+    opcoes: [
+      "“Conformai-vos às mentalidades do mundo presente.”",
+      "“Não vos conformeis com este mundo, mas transformai-vos pela renovação da mente, para discernirdes qual é a vontade de Deus.”",
+      "“Guardai a mente fechada a qualquer novo aprendizado.”",
+      "“Basta seguir a opinião da maioria para acertar.”"
+    ],
+    resposta: 1,
+    explicacao: "Rm 12,2 mostra que a mente iluminada não se deixa moldar pelo “espírito do mundo”, mas é transformada para discernir a vontade de Deus: o que é bom, agradável e perfeito.",
+    referencia: "FH1 — Iluminando a mente (Rm 12,2)"
+  },
+
+  {
+    id: "fh1-28", modulo: "fh1", tema: "O homem novo em Cristo", essencial: true,
+    pergunta: "O que expressa a afirmação de São Paulo: “Já não sou eu que vivo, é Cristo que vive em mim” (Gl 2,20)?",
+    opcoes: [
+      "Que o cristão deixa de ter identidade própria e vontade.",
+      "Que a vida cristã dispensa a graça e o esforço pessoal.",
+      "Que Cristo substitui o homem, que não precisa mais decidir nada.",
+      "Que o homem novo vive pela fé em Cristo e deixa que Ele viva e reine em sua vida."
+    ],
+    resposta: 3,
+    explicacao: "O homem novo não perde a própria personalidade: é transformado pela graça e vive pela fé em Cristo, deixando que Ele seja o centro de sua vida (Gl 2,20).",
+    referencia: "FH1 — O homem novo em Cristo (Gl 2,20)"
+  },
+
+  {
+    id: "fh1-29", modulo: "fh1", tema: "Iluminando a mente", essencial: true,
+    pergunta: "Segundo a Formação Humana 1, o que coopera para a iluminação da mente?",
+    opcoes: [
+      "Apenas a experiência pessoal, sem estudo nem doutrina.",
+      "O estudo, a leitura, a formação doutrinal e a vida de oração, pois a fé e a razão não se opõem.",
+      "Somente o sentimento religioso, evitando perguntas e reflexão.",
+      "O afastamento de todo conhecimento humano para evitar dúvidas."
+    ],
+    resposta: 1,
+    explicacao: "A fé e a razão caminham juntas (Fides et Ratio): o estudo, a leitura, a formação doutrinal e a oração cooperam para uma mente iluminada pela verdade.",
+    referencia: "FH1 — Iluminando a mente (Fides et Ratio)"
+  },
+
+  {
+    id: "fh1-30", modulo: "fh1", tema: "O homem novo em Cristo", essencial: true,
+    pergunta: "Quais frutos do Espírito (Gl 5,22-23) o homem novo é chamado a assumir?",
+    opcoes: [
+      "Riqueza, prestígio, poder e influência.",
+      "Medo, tristeza, isolamento e desconfiança.",
+      "Amor, alegria, paz, paciência, benignidade, bondade, fidelidade, mansidão e domínio próprio.",
+      "Orgulho, competitividade, impaciência e inveja."
+    ],
+    resposta: 2,
+    explicacao: "O homem novo deixa-se conduzir pelo Espírito e produz seus frutos (Gl 5,22-23), que se tornam sinais concretos da vida nova em Cristo.",
+    referencia: "FH1 — O homem novo em Cristo (Gl 5,22-23)"
+  },
+
+  {
+    id: "fh1-31", modulo: "fh1", tema: "Vocação à união com Deus", essencial: true,
+    pergunta: "Para que Deus criou o ser humano, segundo a Formação Humana 1?",
+    opcoes: [
+      "Para a comunhão com Ele, a felicidade e a vida eterna — não para a frustração.",
+      "Para viver isolado dos outros e de Deus.",
+      "Para acumular bens e buscar apenas realizações materiais.",
+      "Para uma vida sem sentido, entregue ao acaso."
+    ],
+    resposta: 0,
+    explicacao: "Deus não criou o homem para a frustração, mas para a comunhão com Ele, para a felicidade e a vida eterna; essa vocação se vive já nesta terra pela graça.",
+    referencia: "FH1 — A vocação do homem à união com Deus"
+  },
+
+  {
+    id: "fh1-32", modulo: "fh1", tema: "Iluminando a mente", essencial: false,
+    pergunta: "O que significa, segundo 2 Cor 10,5, levar “todo pensamento cativo à obediência de Cristo”?",
+    opcoes: [
+      "Reprimir qualquer pensamento e nunca refletir sobre nada.",
+      "Aceitar sem exame tudo o que se ouve e se lê.",
+      "Considerar a fé contrária ao uso da inteligência.",
+      "Aprender a discernir os pensamentos e as inspirações, examinando-os à luz da fé e da verdade."
+    ],
+    resposta: 3,
+    explicacao: "Iluminar a mente inclui discernir os pensamentos e as inspirações, confrontando-os com a verdade de Cristo (2 Cor 10,5; Rm 12,2).",
+    referencia: "FH1 — Iluminando a mente (2 Cor 10,5)"
+  },
+
+  /* ------------------- Ampliação: Formação Humana 2 ------------------- */
+
+  {
+    id: "fh2-23", modulo: "fh2", tema: "Vida Fraterna", essencial: true,
+    pergunta: "Segundo At 2,42, em que a comunidade primitiva perseverava?",
+    opcoes: [
+      "Apenas em reuniões sociais e refeições.",
+      "No ensino dos apóstolos, na comunhão fraterna, na fração do pão e nas orações.",
+      "Na busca de privilégios e cargos dentro da comunidade.",
+      "Em práticas individuais, sem vida comunitária."
+    ],
+    resposta: 1,
+    explicacao: "A comunidade primitiva é modelo de vida fraterna: perseverava no ensino dos apóstolos, na comunhão, na fração do pão e nas orações (At 2,42), tendo “um só coração e uma só alma”.",
+    referencia: "FH2 — Vida Fraterna (At 2,42)"
+  },
+
+  {
+    id: "fh2-24", modulo: "fh2", tema: "Afetividade na vida fraterna", essencial: true,
+    pergunta: "O que o amor cristão (ágape) faz com o amor humano, segundo a Formação Humana 2?",
+    opcoes: [
+      "Elimina toda afeição e todo vínculo humano.",
+      "Permite amar apenas quem corresponde aos nossos gostos.",
+      "Assume e purifica o amor humano, amando com paciência, benignidade e perdão (1 Cor 13,4-7).",
+      "Substitui o amor pelos outros por regras e obrigações."
+    ],
+    resposta: 2,
+    explicacao: "O ágape não destrói o amor humano: assume-o e purifica-o, à imagem do amor de Deus descrito no hino da caridade (1 Cor 13,4-7).",
+    referencia: "FH2 — Afetividade na vida fraterna (1 Cor 13,4-7)"
+  },
+
+  {
+    id: "fh2-25", modulo: "fh2", tema: "Afetividade na vida fraterna", essencial: false,
+    pergunta: "Qual atitude demonstra limites e relacionamentos sadios na vida afetiva?",
+    opcoes: [
+      "Anular a própria vontade para agradar sempre ao outro.",
+      "Controlar a vida e as escolhas do outro por ciúme.",
+      "Depender totalmente da aprovação alheia para ser feliz.",
+      "Saber dizer “não”, estabelecer vínculos livres e responsáveis, respeitar a liberdade do outro e evitar dependências afetivas e possessividade."
+    ],
+    resposta: 3,
+    explicacao: "Relações sadias exigem liberdade e responsabilidade. Saber dizer “não” e respeitar a liberdade do outro evita dependências afetivas e possessividade.",
+    referencia: "FH2 — Afetividade na vida fraterna (limites e relacionamentos sadios)"
+  },
+
+  {
+    id: "fh2-26", modulo: "fh2", tema: "Ética e moral na vida fraterna", essencial: false,
+    pergunta: "O que é a lei moral natural, segundo a Formação Humana 2?",
+    opcoes: [
+      "A lei inscrita por Deus no coração do homem, reconhecível pela razão.",
+      "Um conjunto de regras criadas apenas pela sociedade civil.",
+      "Uma lista de costumes que muda conforme a conveniência de cada um.",
+      "O instinto animal que dispensa a liberdade e a consciência."
+    ],
+    resposta: 0,
+    explicacao: "A lei moral natural é inscrita por Deus no coração humano e pode ser conhecida pela razão; ela fundamenta a dignidade e a responsabilidade da pessoa.",
+    referencia: "FH2 — Ética e moral na vida fraterna (lei moral natural)"
+  },
+
+  {
+    id: "fh2-27", modulo: "fh2", tema: "Ética e moral na vida fraterna", essencial: true,
+    pergunta: "O que é o pecado e como é restaurada a comunhão com Deus, segundo a Formação Humana 2?",
+    opcoes: [
+      "É apenas um erro pequeno e irrelevante; a comunhão nunca se perde.",
+      "É a recusa consciente e livre do amor de Deus; a conversão e o sacramento da Reconciliação restauram a comunhão.",
+      "É uma fatalidade da qual a pessoa não pode se arrepender.",
+      "É uma falta que só diz respeito à sociedade, não a Deus."
+    ],
+    resposta: 1,
+    explicacao: "O pecado é recusa consciente e livre do amor de Deus. A conversão e o sacramento da Reconciliação restauram a comunhão com Deus e com a comunidade.",
+    referencia: "FH2 — Ética e moral na vida fraterna (pecado e conversão)"
+  },
+
+  {
+    id: "fh2-28", modulo: "fh2", tema: "Vida fraterna em sociedade", essencial: true,
+    pergunta: "O que é o princípio da solidariedade na doutrina social da Igreja?",
+    opcoes: [
+      "Cada um cuida apenas dos próprios interesses.",
+      "O Estado deve decidir tudo pela pessoa.",
+      "A responsabilidade de todos pelo destino de todos, especialmente dos pobres e vulneráveis.",
+      "A competição entre pessoas como único motor da sociedade."
+    ],
+    resposta: 2,
+    explicacao: "A solidariedade é a responsabilidade de todos pelo destino de todos, com atenção especial aos pobres e vulneráveis.",
+    referencia: "FH2 — Vida fraterna em sociedade (solidariedade)"
+  },
+
+  {
+    id: "fh2-29", modulo: "fh2", tema: "Vida fraterna em sociedade", essencial: false,
+    pergunta: "O que defende o princípio da subsidiariedade?",
+    opcoes: [
+      "Que todas as decisões devem ser centralizadas no governo federal.",
+      "Que as decisões sejam tomadas na instância mais próxima possível das pessoas.",
+      "Que cada família resolva sozinha todos os problemas, sem apoio da sociedade.",
+      "Que a sociedade não precise de instituições nem de leis."
+    ],
+    resposta: 1,
+    explicacao: "Pela subsidiariedade, a sociedade e o Estado apoiam as instâncias mais próximas das pessoas (família, comunidades, associações), sem substituí-las indevidamente.",
+    referencia: "FH2 — Vida fraterna em sociedade (subsidiariedade)"
+  },
+
+  {
+    id: "fh2-30", modulo: "fh2", tema: "Caridade na vida fraterna", essencial: true,
+    pergunta: "Segundo Rm 5,5, de onde vem a caridade derramada em nossos corações?",
+    opcoes: [
+      "Do esforço humano isolado, sem a graça de Deus.",
+      "De um sentimento passageiro que depende apenas do temperamento.",
+      "Do cumprimento exterior de regras, sem amor interior.",
+      "É o amor de Deus derramado em nossos corações pelo Espírito Santo que nos foi dado."
+    ],
+    resposta: 3,
+    explicacao: "A caridade é dom de Deus: o amor d'Ele derramado em nossos corações pelo Espírito Santo (Rm 5,5), que se traduz em ação concreta e fidelidade no amor.",
+    referencia: "FH2 — Caridade na vida fraterna (Rm 5,5)"
+  },
+
+  {
+    id: "fh2-31", modulo: "fh2", tema: "Ética e moral na vida fraterna", essencial: false,
+    pergunta: "Qual afirmação sobre a liberdade cristã está de acordo com a Formação Humana 2?",
+    opcoes: [
+      "A liberdade cresce no amor e na verdade; é a capacidade de escolher o bem com responsabilidade, e não um pretexto para o mal.",
+      "Liberdade é fazer tudo o que se quer, sem consequências nem responsabilidade.",
+      "O cristão não tem liberdade, pois deve obedecer a regras.",
+      "A liberdade depende apenas das circunstâncias externas."
+    ],
+    resposta: 0,
+    explicacao: "A moral cristã é uma moral da liberdade responsável: a liberdade é a capacidade de escolher entre o bem e o mal, com responsabilidade, e cresce no amor e na verdade.",
+    referencia: "FH2 — Ética e moral na vida fraterna (liberdade)"
+  },
+
+  {
+    id: "fh2-32", modulo: "fh2", tema: "Vida fraterna em sociedade", essencial: false,
+    pergunta: "Como o cristão leigo é chamado a viver sua fé na sociedade, segundo a Formação Humana 2?",
+    opcoes: [
+      "Afastando-se do mundo e das realidades temporais.",
+      "Deixando a transformação da sociedade apenas aos governantes.",
+      "Como sal e luz no mundo: família, trabalho, escola, política, meios de comunicação e redes sociais.",
+      "Vivendo a fé apenas no interior da igreja, sem relação com a vida pública."
+    ],
+    resposta: 2,
+    explicacao: "O leigo é chamado a atuar como sal e luz no mundo, santificando as realidades temporais e testemunhando o Evangelho em todos os ambientes (cf. Mt 5,13-16).",
+    referencia: "FH2 — Vida fraterna em sociedade (sal e luz no mundo)"
+  },
+
+  /* ------------------- Ampliação: Encontros de Formação Humana ------------------- */
+
+  {
+    id: "re-25", modulo: "retiros", tema: "Encontro com Deus", essencial: true,
+    pergunta: "Quais são as seis palestras do Encontro com Deus, na ordem apresentada?",
+    opcoes: [
+      "Acolhimento cristão; frustração e conflito; linguagem dos sentimentos; relacionamentos próximos; cura nos relacionamentos; relacionamentos renovados.",
+      "Senhorio de Jesus; renúncias necessárias no seguimento de Cristo; o amor de Deus; sentido do sofrimento; dimensões do amor humano; perdão.",
+      "Necessidades e carências; emoção; motivação; condicionantes de vida; o poder das palavras; autoimagem e autoestima.",
+      "Quem é o homem; vocação à união com Deus; homem novo; iluminando a mente; vida fraterna; caridade."
+    ],
+    resposta: 1,
+    explicacao: "O Encontro com Deus conduz o participante a reconhecer o Senhorio de Jesus, renunciar ao que impede segui-lo, acolher o amor de Deus, compreender o sofrimento, viver o amor humano e perdoar.",
+    referencia: "Encontro com Deus — roteiro das seis palestras"
+  },
+
+  {
+    id: "re-26", modulo: "retiros", tema: "Encontro comigo mesmo", essencial: false,
+    pergunta: "Quais são as seis palestras do Encontro comigo mesmo?",
+    opcoes: [
+      "Senhorio de Jesus; renúncias necessárias; o amor de Deus; sentido do sofrimento; dimensões do amor humano; perdão.",
+      "Acolhimento cristão; frustração e conflito; linguagem dos sentimentos; relacionamentos próximos; cura nos relacionamentos; relacionamentos renovados.",
+      "Quem é o homem; vocação à união com Deus; homem novo; iluminando a mente; ética e moral; caridade.",
+      "Necessidades e carências; emoção; motivação; condicionantes de vida; o poder das palavras; autoimagem e autoestima."
+    ],
+    resposta: 3,
+    explicacao: "O Encontro comigo mesmo percorre necessidades e carências, emoção, motivação, condicionantes de vida, o poder das palavras e autoimagem e autoestima.",
+    referencia: "Encontro comigo mesmo — roteiro das seis palestras"
+  },
+
+  {
+    id: "re-27", modulo: "retiros", tema: "Encontro comigo mesmo", essencial: false,
+    pergunta: "Segundo o Encontro comigo mesmo, o que é emoção?",
+    opcoes: [
+      "Um pecado que deve ser sempre reprimido e negado.",
+      "Uma decisão puramente racional, sem reação do corpo.",
+      "Uma reação psíquica e fisiológica a um estímulo, com componente somático e preparação para lutar ou fugir.",
+      "Um estado permanente de tristeza ou alegria sem causa."
+    ],
+    resposta: 2,
+    explicacao: "A emoção é uma reação psíquica e fisiológica a um estímulo (componente somático como adrenalina, batimentos e respiração). Em si não é pecado; precisa ser reconhecida, acolhida e conduzida pela razão e pela graça.",
+    referencia: "Encontro comigo mesmo — Emoção"
+  },
+
+  {
+    id: "re-28", modulo: "retiros", tema: "Encontro comigo mesmo", essencial: false,
+    pergunta: "O que é motivação, conforme o Encontro comigo mesmo?",
+    opcoes: [
+      "A ausência de qualquer motivo para agir.",
+      "A causa de determinado tipo de conduta; não existe comportamento sem motivo.",
+      "Apenas um impulso inconsciente que não pode ser conhecido.",
+      "Um sentimento passageiro sem relação com o comportamento."
+    ],
+    resposta: 1,
+    explicacao: "Motivação é a causa de determinado tipo de conduta: não existe comportamento sem motivo. Existem motivações conscientes e inconscientes, saudáveis e doentias; o amor é o motivo mais elevado e transformador.",
+    referencia: "Encontro comigo mesmo — Motivação"
+  },
+
+  {
+    id: "re-29", modulo: "retiros", tema: "Encontro comigo mesmo", essencial: false,
+    pergunta: "Segundo o Encontro comigo mesmo, qual é o motivo mais elevado e transformador?",
+    opcoes: [
+      "O amor.",
+      "O medo do castigo.",
+      "A busca de reconhecimento e aplausos.",
+      "O desejo de poder sobre os outros."
+    ],
+    resposta: 0,
+    explicacao: "A qualidade dos motivos importa: o amor é o motivo mais elevado e transformador, capaz de dar novo sentido ao comportamento humano.",
+    referencia: "Encontro comigo mesmo — Motivação"
+  },
+
+  {
+    id: "re-30", modulo: "retiros", tema: "Encontro comigo mesmo", essencial: false,
+    pergunta: "O que significa a expressão “viver no tribunal de si mesmo”, usada no Encontro comigo mesmo?",
+    opcoes: [
+      "Viver em paz com a própria consciência, sem culpa.",
+      "Julgar os outros com severidade o tempo todo.",
+      "Buscar a justiça dos tribunais humanos como meta de vida.",
+      "Condenar-se e punir-se constantemente, esquecendo que Deus nos criou à sua imagem e não produz lixo."
+    ],
+    resposta: 3,
+    explicacao: "Muitas pessoas vivem “no tribunal de si mesmas”, condenando-se e punindo-se. A verdadeira autoestima cristã nasce de saber-se amado por Deus e criado à sua imagem.",
+    referencia: "Encontro comigo mesmo — Autoimagem e autoestima"
+  },
+
+  {
+    id: "re-31", modulo: "retiros", tema: "Encontro com os outros", essencial: false,
+    pergunta: "Qual atitude NÃO corresponde à “linguagem dos sentimentos” ensinada no Encontro com os outros?",
+    opcoes: [
+      "Nomear os próprios sentimentos e necessidades.",
+      "Comunicar o que se sente sem agredir o outro.",
+      "Explodir de raiva e acusar o outro para impor o que sente.",
+      "Falar a verdade no amor (Ef 4,15)."
+    ],
+    resposta: 2,
+    explicacao: "A linguagem dos sentimentos ensina a nomear o que se sente e comunicá-lo sem agredir, falando a verdade no amor. Explodir e acusar não é comunicação cristã.",
+    referencia: "Encontro com os outros — A linguagem dos sentimentos"
+  },
+
+  {
+    id: "re-32", modulo: "retiros", tema: "Visão geral dos encontros", essencial: true,
+    pergunta: "Qual era o objetivo dos três encontros clássicos de Formação Humana?",
+    opcoes: [
+      "Preparar os participantes para cargos de liderança na sociedade.",
+      "Restaurar o ser humano em sua relação com Deus, consigo mesmo e com os irmãos.",
+      "Substituir a vida sacramental por técnicas de autoconhecimento.",
+      "Ensinar apenas conteúdo doutrinal, sem cuidar das emoções e relações."
+    ],
+    resposta: 1,
+    explicacao: "Os três retiros — Encontro com Deus, Encontro comigo mesmo e Encontro com os outros — buscam restaurar o ser humano em sua relação com Deus, consigo mesmo e com os irmãos.",
+    referencia: "Encontros de Formação Humana — objetivo dos três retiros"
   }
 ];
