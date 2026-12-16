@@ -135,7 +135,7 @@ node --check app.js
 
 ## Contato
 
-Sugestões, correções ou problemas: **quizrcc@duck.com** — endereço neutro criado com o DuckDuckGo Email Protection, que encaminha as mensagens para a caixa de entrada do mantenedor sem expor o e-mail pessoal no site. O alias é de recebimento/encaminhamento: respostas enviadas diretamente do Gmail saem com o endereço pessoal, salvo configuração de envio próprio no provedor.
+Sugestões, correções ou problemas: **quizrcc@duck.com** — endereço neutro criado com o DuckDuckGo Email Protection, que encaminha as mensagens para a caixa de entrada do mantenedor sem expor o e-mail pessoal no site. Ao responder normalmente a uma mensagem recebida nesse alias, o DuckDuckGo encaminha a resposta pelo `duck.com`, mantendo o endereço neutro como remetente.
 
 ## Fontes e observação sobre as apostilas
 
