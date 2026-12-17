@@ -129,6 +129,7 @@
   var LETRAS = ["A", "B", "C", "D"];
   var TOTAL = PERGUNTAS.length;
   var ORDEM = ["C", "S", "M", "F"];
+  var CHAVE_SALVA = "quiz-rcc:temperamento:v1";
 
   var elInicio = document.getElementById("tt-inicio");
   var elQuiz = document.getElementById("tt-quiz");
@@ -137,6 +138,7 @@
   var btnAnterior = document.getElementById("tt-anterior");
   var btnProxima = document.getElementById("tt-proxima");
   var btnRefazer = document.getElementById("tt-refazer");
+  var btnApagar = document.getElementById("tt-apagar");
   var elForm = document.getElementById("tt-form");
   var elPergunta = document.getElementById("tt-pergunta");
   var elOpcoes = document.getElementById("tt-opcoes");
@@ -146,6 +148,7 @@
   var elBarra = document.getElementById("tt-progresso-barra");
   var elResultadoTitulo = document.getElementById("tt-resultado-titulo");
   var elResultadoNota = document.getElementById("tt-resultado-nota");
+  var elResultadoData = document.getElementById("tt-resultado-data");
   var elResultadoDesc = document.getElementById("tt-resultado-desc");
   var elPlacar = document.getElementById("tt-placar");
   var elStatus = document.getElementById("tt-status");
@@ -237,7 +240,9 @@
       return;
     }
     if (estado.atual === TOTAL - 1) {
-      mostrarResultado();
+      var pontos = calcularPontos();
+      var quando = salvarResultado(pontos);
+      mostrarResultado(pontos, quando);
       return;
     }
     estado.atual += 1;
@@ -250,18 +255,91 @@
     renderizarPergunta();
   }
 
-  function calcularResultado() {
+  function calcularPontos() {
     var pontos = { C: 0, S: 0, M: 0, F: 0 };
     estado.respostas.forEach(function (t) {
       if (t && Object.prototype.hasOwnProperty.call(pontos, t)) pontos[t] += 1;
     });
-    var max = Math.max(pontos.C, pontos.S, pontos.M, pontos.F);
-    var vencedores = ORDEM.filter(function (k) { return pontos[k] === max; });
-    return { pontos: pontos, max: max, vencedores: vencedores };
+    return pontos;
   }
 
-  function mostrarResultado() {
-    var r = calcularResultado();
+  function interpretarPontos(pontos) {
+    var p = {
+      C: Math.max(0, Number(pontos && pontos.C) || 0),
+      S: Math.max(0, Number(pontos && pontos.S) || 0),
+      M: Math.max(0, Number(pontos && pontos.M) || 0),
+      F: Math.max(0, Number(pontos && pontos.F) || 0)
+    };
+    var max = Math.max(p.C, p.S, p.M, p.F);
+    var vencedores = ORDEM.filter(function (k) { return p[k] === max; });
+    return { pontos: p, max: max, vencedores: vencedores };
+  }
+
+  function formatarData(ms) {
+    var d = new Date(Number(ms));
+    if (isNaN(d.getTime())) return "";
+    try {
+      return d.toLocaleString("pt-BR", {
+        day: "2-digit",
+        month: "2-digit",
+        year: "numeric",
+        hour: "2-digit",
+        minute: "2-digit"
+      });
+    } catch (err) {
+      return d.toLocaleString("pt-BR");
+    }
+  }
+
+  function salvarResultado(pontos) {
+    var agora = Date.now();
+    try {
+      window.localStorage.setItem(CHAVE_SALVA, JSON.stringify({
+        versao: 1,
+        data: agora,
+        pontos: pontos
+      }));
+    } catch (err) {
+      /* armazenamento indisponível: resultado vale só nesta sessão */
+    }
+    return agora;
+  }
+
+  function carregarResultadoSalvo() {
+    var bruto = null;
+    try {
+      bruto = window.localStorage.getItem(CHAVE_SALVA);
+    } catch (err) {
+      return null;
+    }
+    if (!bruto) return null;
+    var salvo = null;
+    try {
+      salvo = JSON.parse(bruto);
+    } catch (err) {
+      return null;
+    }
+    if (!salvo || typeof salvo !== "object" || salvo.versao !== 1 || !salvo.pontos) return null;
+    var p = salvo.pontos;
+    var validos = ["C", "S", "M", "F"].every(function (k) {
+      return Number.isInteger(p[k]) && p[k] >= 0 && p[k] <= TOTAL;
+    });
+    if (!validos) return null;
+    var soma = p.C + p.S + p.M + p.F;
+    if (soma !== TOTAL) return null;
+    return { pontos: { C: p.C, S: p.S, M: p.M, F: p.F }, data: Number(salvo.data) || null };
+  }
+
+  function apagarResultadoSalvo() {
+    try {
+      window.localStorage.removeItem(CHAVE_SALVA);
+    } catch (err) {
+      /* ignora */
+    }
+  }
+
+  function mostrarResultado(pontos, data) {
+    var r = interpretarPontos(pontos);
     var v = r.vencedores;
     var nomes = v.map(function (k) { return TEMPERAMENTOS[k].nome; });
     var titulo;
@@ -279,6 +357,13 @@
       elResultadoNota.textContent = "Suas respostas ficaram igualmente distribuídas entre os quatro temperamentos.";
     } else {
       elResultadoNota.textContent = "Seu temperamento predominante neste teste foi " + nomes[0] + ".";
+    }
+
+    if (elResultadoData) {
+      var dataFormatada = data ? formatarData(data) : "";
+      elResultadoData.textContent = dataFormatada
+        ? "Resultado salvo neste navegador em " + dataFormatada + "."
+        : "Resultado salvo neste navegador.";
     }
 
     elResultadoDesc.innerHTML = v.map(function (k) {
@@ -332,10 +417,32 @@
   btnAnterior.addEventListener("click", voltar);
   btnProxima.addEventListener("click", avancar);
 
+  if (btnApagar) {
+    btnApagar.addEventListener("click", function () {
+      if (typeof window.confirm === "function" && !window.confirm("Apagar o resultado salvo deste teste neste navegador?")) {
+        return;
+      }
+      apagarResultadoSalvo();
+      estado.atual = 0;
+      estado.respostas = new Array(TOTAL).fill(null);
+      mostrarTela(elInicio);
+      anunciar("Resultado salvo apagado.");
+      if (typeof btnComecar.focus === "function") btnComecar.focus({ preventScroll: true });
+    });
+  }
+
   elForm.addEventListener("submit", function (e) {
     e.preventDefault();
     avancar();
   });
+
+  // Resultado salvo anteriormente neste navegador
+  var resultadoSalvo = carregarResultadoSalvo();
+  if (resultadoSalvo) {
+    mostrarResultado(resultadoSalvo.pontos, resultadoSalvo.data);
+  } else {
+    mostrarTela(elInicio);
+  }
 
   // Atalhos 1–4 para escolher alternativa quando o foco não está em outro controle
   document.addEventListener("keydown", function (e) {

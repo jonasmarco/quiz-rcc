@@ -39,7 +39,7 @@ O site é estático e autocontido: **não precisa de instalação, build nem ser
   - ações para limpar caderno e apagar histórico/desempenho com confirmação.
 - **Modo apresentação (grupo):** botão *Apresentar em grupo* na tela inicial. Usa a trilha selecionada em uma única passada embaralhada, sem pontuação e sem gravar nada no histórico: pergunta em destaque, alternativas em lista, botão **Mostrar resposta** (revela a correta, a explicação e a referência), navegação anterior/próxima e **cronômetro de discussão** (1, 2, 3 ou 5 minutos, com iniciar/pausar/zerar). Atalhos: `←`/`→` navegam e `R` revela.
 - **Apresentação em slides na Biblioteca:** cada nota tem o botão **Apresentar em slides**, que gera uma apresentação em tela cheia a partir do próprio artigo (capa, divisores de seção e slides de conteúdo). Navegação por botões, teclado (`←` `→` `Espaço` `Home` `End` `Esc`) e gesto de deslizar no celular, com barra de progresso e wake lock para a tela não apagar.
-- **Teste de Temperamento:** ferramenta de autoconhecimento em `ferramentas/teste-de-temperamento.html` (10 perguntas, 4 temperamentos — colérico, sanguíneo, melancólico e fleumático —, pontuação, dons e desafios). É um instrumento de reflexão, não um diagnóstico; inspirado no teste do formador Paulo Sergio de Oliveira (RCC Londrina), com redação própria e atribuição. Acessível pelo rodapé do quiz e pela capa da Biblioteca.
+- **Teste de Temperamento:** ferramenta de autoconhecimento em `ferramentas/teste-de-temperamento.html` (10 perguntas, 4 temperamentos — colérico, sanguíneo, melancólico e fleumático —, pontuação, dons e desafios). O último resultado fica **salvo no `localStorage` deste navegador** e é exibido ao reabrir a página, com opção de apagar o resultado salvo; é um instrumento de reflexão, não um diagnóstico; inspirado no teste do formador Paulo Sergio de Oliveira (RCC Londrina), com redação própria e atribuição. Acessível pelo rodapé do quiz e pela capa da Biblioteca.
 - **Acessibilidade e teclado:**
   - no quiz: `1`–`4` ou `A`–`D` selecionam a alternativa e `←`/`→` navegam entre perguntas;
   - `Tab`/`Enter` funcionam normalmente; o modal prende o foco e fecha com `Esc`;
@@ -119,6 +119,7 @@ node scripts/gerar-apostilas.mjs
 
 - `quiz-rcc:dados:v1` — histórico (últimos 30 quizzes), estatísticas por pergunta (para o caderno de erros e o desempenho por módulo), sessão em andamento e preferências.
 - `quiz-rcc:acessibilidade:v1` — preferências do widget de acessibilidade (fonte, contraste, leitura facilitada, movimento reduzido).
+- `quiz-rcc:temperamento:v1` — último resultado do Teste de Temperamento (pontos por temperamento e data/hora), que pode ser apagado no próprio resultado.
 
 Nada é enviado a servidores; para apagar, use as ações em **Meu progresso** ou limpe os dados do site no navegador.
 

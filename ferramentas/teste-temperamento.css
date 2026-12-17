@@ -306,10 +306,17 @@
 }
 
 .tt-resultado-nota {
-  margin: 0 0 14px;
+  margin: 0 0 6px;
   font-size: 1rem;
   line-height: 1.55;
   color: var(--texto-suave);
+}
+
+.tt-resultado-data {
+  margin: 0 0 16px;
+  font-size: 0.82rem;
+  font-weight: 650;
+  color: var(--texto-fraco);
 }
 
 .tt-resultado-desc {
@@ -433,6 +440,16 @@
   flex-wrap: wrap;
   gap: 10px;
   margin-bottom: 18px;
+}
+
+.tt-resultado-acoes .botao-fantasma {
+  margin-left: auto;
+}
+
+@media (max-width: 560px) {
+  .tt-resultado-acoes .botao-fantasma {
+    margin-left: 0;
+  }
 }
 
 .tt-aviso-final {
