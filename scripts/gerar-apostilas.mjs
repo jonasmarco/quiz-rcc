@@ -376,7 +376,10 @@ function converterMarkdown(md) {
 
 /* ------------------------------ Layout ------------------------------ */
 
-function cabecalhoHtml(linkDiretorio) {
+function cabecalhoHtml(linkDiretorio, comSlides) {
+  const botaoSlides = comSlides
+    ? '      <button type="button" class="botao botao-secundario" data-slides-abrir>Apresentar em slides</button>\n'
+    : "";
   return (
     '<header class="cabecalho">\n' +
     '  <div class="container cabecalho-interno">\n' +
@@ -388,6 +391,7 @@ function cabecalhoHtml(linkDiretorio) {
     '      </span>\n' +
     '    </a>\n' +
     '    <div class="cabecalho-acoes">\n' +
+    botaoSlides +
     '      <a class="botao botao-fantasma" href="' + linkDiretorio + 'index.html">&larr; Voltar ao quiz</a>\n' +
     '    </div>\n' +
     '  </div>\n' +
@@ -432,11 +436,13 @@ function paginaHtml({ titulo, descricao, corpo }) {
     '  <link rel="manifest" href="../manifest.webmanifest">\n' +
     '  <link rel="apple-touch-icon" href="../icones/apple-touch-icon.png">\n' +
     '  <link rel="stylesheet" href="notas.css">\n' +
+    '  <link rel="stylesheet" href="../apresentacao.css">\n' +
     '  <link rel="stylesheet" href="../acessibilidade.css">\n' +
     "</head>\n" +
     "<body>\n" +
     '  <a class="pular-link" href="#conteudo">Pular para o conteúdo</a>\n' +
     corpo +
+    '  <script src="../apresentacao.js"></script>\n' +
     '  <script src="../acessibilidade.js"></script>\n' +
     '  <script src="../pwa.js"></script>\n' +
     "</body>\n" +
@@ -499,7 +505,7 @@ notasGeradas.forEach((nota, indice) => {
     "</nav>";
 
   const corpo =
-    cabecalhoHtml("../") +
+    cabecalhoHtml("../", true) +
     '\n\n  <main id="conteudo" class="container">\n' +
     '    <nav class="trilha-topo" aria-label="Você está em">\n' +
     '      <a href="../index.html">Quiz</a>\n' +
@@ -626,6 +632,15 @@ const corpoCapa =
   "          </p>\n" +
   "        </div>\n" +
   "      </div>\n" +
+  "    </section>\n\n" +
+  '    <section class="estrutura" aria-labelledby="ferramenta-titulo">\n' +
+  '      <h2 id="ferramenta-titulo">Ferramenta de autoconhecimento</h2>\n' +
+  '      <p class="estrutura-nota" style="margin-top:0">\n' +
+  "        Quer se conhecer melhor? Faça o <strong>Teste de Temperamento</strong>: são 10 perguntas rápidas para\n" +
+  "        reconhecer o temperamento predominante (colérico, sanguíneo, melancólico ou fleumático) e refletir\n" +
+  "        sobre dons e desafios — um instrumento de autoconhecimento, não um diagnóstico.\n" +
+  "      </p>\n" +
+  '      <p style="margin:14px 0 0"><a class="botao botao-primario" href="../ferramentas/teste-de-temperamento.html">Fazer o Teste de Temperamento &rarr;</a></p>\n' +
   "    </section>\n\n" +
   '    <p class="estrutura-nota">\n' +
   "      Parte das notas de Formação Humana 2, Processo Formativo, Sagrado Magistério, Santa Missa e\n" +

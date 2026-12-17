@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Teste de Temperamento do Quiz RCC: 10 perguntas rápidas para refletir sobre o temperamento predominante — colérico, sanguíneo, melancólico ou fleumático — e seus dons e desafios.">
+  <meta name="theme-color" content="#b91c1c">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Quiz RCC">
+  <title>Teste de Temperamento — Quiz RCC</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23b91c1c'/%3E%3Cpath d='M16 5c3 5 8 7 8 13a8 8 0 1 1-16 0c0-3 2-5 4-7 0 3 1 4 2 4 0-4 0-7 2-10z' fill='%23fbbf24'/%3E%3C/svg%3E">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../icones/apple-touch-icon.png">
+  <link rel="stylesheet" href="../apostilas/notas.css">
+  <link rel="stylesheet" href="teste-temperamento.css">
+  <link rel="stylesheet" href="../acessibilidade.css">
+</head>
+<body>
+  <a class="pular-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="cabecalho">
+    <div class="container cabecalho-interno">
+      <a class="marca" href="../index.html">
+        <span class="marca-icone" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="26" height="26" aria-hidden="true" focusable="false">
+            <path d="M24 5c4 7 13 11 13 22a13 13 0 0 1-26 0c0-4 2-7 5-10 0 4 1 6 3 7 0-7 1-13 5-19z" fill="currentColor"/>
+            <path d="M24 22c2 3 6 5 6 10a6 6 0 0 1-12 0c0-2 1-4 2-5 0 2 1 3 2 3 0-3 0-5 2-8z" fill="#fff7e6" opacity=".85"/>
+          </svg>
+        </span>
+        <span>
+          <span class="marca-sobretitulo">Renovação Carismática Católica</span>
+          <span class="marca-titulo">Quiz de Formação para Servos</span>
+        </span>
+      </a>
+      <div class="cabecalho-acoes">
+        <a class="botao botao-fantasma" href="../apostilas/index.html">&larr; Biblioteca de estudos</a>
+        <a class="botao botao-fantasma" href="../index.html">&larr; Voltar ao quiz</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container">
+    <nav class="trilha-topo" aria-label="Você está em">
+      <a href="../index.html">Quiz</a>
+      <span aria-hidden="true">/</span>
+      <a href="../apostilas/index.html">Biblioteca de estudos</a>
+      <span aria-hidden="true">/</span>
+      <span>Teste de Temperamento</span>
+    </nav>
+
+    <section id="tt-inicio" class="tt-hero" aria-labelledby="tt-titulo">
+      <p class="selo">Autoconhecimento</p>
+      <h1 id="tt-titulo">Teste de Temperamento</h1>
+      <p class="tt-intro">
+        Dez perguntas rápidas para ajudar você a reconhecer o temperamento predominante —
+        <strong>colérico, sanguíneo, melancólico ou fleumático</strong> — e refletir sobre seus dons e desafios.
+        Não há respostas certas ou erradas: escolha o que mais se aproxima do seu jeito espontâneo de agir.
+      </p>
+      <ul class="tt-meta" aria-label="Informações sobre o teste">
+        <li><strong>10</strong> perguntas</li>
+        <li><strong>~3</strong> minutos</li>
+        <li><strong>4</strong> temperamentos</li>
+      </ul>
+
+      <div class="tt-temperamentos" aria-label="Temperamentos avaliados">
+        <div class="tt-temp-card tt-c">
+          <span class="tt-temp-sigla" aria-hidden="true">C</span>
+          <h2>Colérico</h2>
+          <p>Determinação, iniciativa e liderança; desafio de cultivar paciência.</p>
+        </div>
+        <div class="tt-temp-card tt-s">
+          <span class="tt-temp-sigla" aria-hidden="true">S</span>
+          <h2>Sanguíneo</h2>
+          <p>Alegria, comunicação e sociabilidade; desafio de cultivar constância.</p>
+        </div>
+        <div class="tt-temp-card tt-m">
+          <span class="tt-temp-sigla" aria-hidden="true">M</span>
+          <h2>Melancólico</h2>
+          <p>Sensibilidade, profundidade e idealismo; desafio de confiar e acolher limites.</p>
+        </div>
+        <div class="tt-temp-card tt-f">
+          <span class="tt-temp-sigla" aria-hidden="true">F</span>
+          <h2>Fleumático</h2>
+          <p>Calma, paciência e escuta; desafio de agir com decisão quando necessário.</p>
+        </div>
+      </div>
+
+      <div class="tt-inicio-acoes">
+        <button type="button" id="tt-comecar" class="botao botao-primario tt-botao-grande">Começar teste &rarr;</button>
+        <a class="botao botao-secundario tt-botao-grande" href="../apostilas/index.html">Explorar a Biblioteca</a>
+      </div>
+
+      <div class="tt-aviso" role="note">
+        <p>
+          <strong>Importante:</strong> este é um instrumento de autoconhecimento e reflexão, não um diagnóstico
+          psicológico. Todos temos uma combinação de temperamentos, e cada um traz dons e desafios a serem acolhidos
+          com a graça de Deus.
+        </p>
+        <p>
+          Inspirado no teste elaborado pelo formador <strong>Paulo Sergio de Oliveira</strong>
+          (Formador · RCC Londrina · Grupo de Oração Novo Renascer), divulgado nos subsídios de
+          <a href="https://agendaparoquial.com.br/alexandrecosta/formacoes/testetemperamentos/" target="_blank" rel="noopener noreferrer">Alexandre Costa — Formação Continuada</a>.
+          Perguntas e textos desta versão foram adaptados com redação própria.
+        </p>
+      </div>
+    </section>
+
+    <section id="tt-quiz" class="tt-painel" aria-labelledby="tt-pergunta" hidden>
+      <div class="tt-progresso-topo">
+        <span id="tt-contador" class="tt-contador"></span>
+        <span id="tt-porcentagem" class="tt-porcentagem"></span>
+      </div>
+      <div class="tt-progresso" aria-hidden="true"><span id="tt-progresso-barra"></span></div>
+
+      <form id="tt-form" novalidate>
+        <fieldset class="tt-fieldset">
+          <legend id="tt-pergunta" class="tt-pergunta" tabindex="-1"></legend>
+          <div id="tt-opcoes" class="tt-opcoes" role="radiogroup" aria-labelledby="tt-pergunta"></div>
+        </fieldset>
+        <p id="tt-dica" class="tt-dica" role="alert" hidden>Selecione uma resposta para continuar.</p>
+        <div class="tt-nav">
+          <button type="button" id="tt-anterior" class="botao botao-secundario">&larr; Anterior</button>
+          <button type="button" id="tt-proxima" class="botao botao-primario">Próxima &rarr;</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="tt-resultado" class="tt-painel tt-resultado" aria-labelledby="tt-resultado-titulo" hidden>
+      <p class="selo">Resultado</p>
+      <h2 id="tt-resultado-titulo" class="tt-resultado-titulo" tabindex="-1"></h2>
+      <p id="tt-resultado-nota" class="tt-resultado-nota"></p>
+      <div id="tt-resultado-desc" class="tt-resultado-desc"></div>
+
+      <div class="tt-placar-topo">
+        <h3>Pontuação por temperamento</h3>
+        <p class="tt-ajuda">A contagem considera as 10 respostas escolhidas.</p>
+      </div>
+      <div id="tt-placar" class="tt-placar"></div>
+
+      <div class="tt-resultado-acoes">
+        <button type="button" id="tt-refazer" class="botao botao-primario">Refazer teste</button>
+        <a class="botao botao-secundario" href="../apostilas/index.html">Explorar a Biblioteca</a>
+      </div>
+
+      <p class="tt-aviso-final">
+        Este resultado é um ponto de partida para reflexão e oração, não uma definição rígida da sua personalidade.
+        Se quiser aprofundar, converse com um acompanhador espiritual ou profissional de sua confiança.
+      </p>
+    </section>
+
+    <p id="tt-status" class="sr-only" role="status" aria-live="polite"></p>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-interno">
+      <div>
+        <p>
+          <strong>Ferramenta de autoconhecimento</strong> do Quiz RCC — instrumento de estudo e reflexão.
+          Não substitui acompanhamento psicológico, direção espiritual ou discernimento da Igreja.
+        </p>
+        <p class="rodape-contato">
+          Sugestões, correções ou problemas?
+          <a href="mailto:quizrcc@duck.com?subject=Teste%20de%20Temperamento%20-%20Quiz%20RCC">quizrcc@duck.com</a>
+        </p>
+      </div>
+      <p class="rodape-links"><a href="../apostilas/index.html">Biblioteca de estudos</a></p>
+    </div>
+  </footer>
+
+  <script src="teste-temperamento.js"></script>
+  <script src="../acessibilidade.js"></script>
+  <script src="../pwa.js"></script>
+</body>
+</html>

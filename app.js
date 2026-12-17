@@ -32,6 +32,158 @@
     magnifica: "apostilas/13-magnifica-humanitas.html"
   };
 
+  const ANCORA_POR_TEMA = {
+    "identidade": {
+      "Ofensiva Nacional": "1-ofensiva-nacional",
+      "Espiritualidade da RCC": "2-espiritualidade-da-rcc",
+      "Batismo no Espírito Santo": "3-batismo-no-espirito-santo-efusao-do-espirito",
+      "Novo Pentecostes": "4-rcc-como-um-novo-pentecostes",
+      "Eclesialidade": "5-contexto-eclesial-criterios-de-eclesialidade-christifideles-laici-30"
+    },
+    "jesus": {
+      "Senhorio de Jesus": "1-o-senhorio-de-jesus",
+      "Ressurreição e Julgamento": "1-o-senhorio-de-jesus",
+      "Encarnação": "1-o-senhorio-de-jesus",
+      "Ressurreição e Ascensão": "1-o-senhorio-de-jesus",
+      "Redenção": "1-o-senhorio-de-jesus",
+      "Paixão de Jesus": "1-o-senhorio-de-jesus",
+      "Jesus, o Mestre": "2-jesus-o-mestre",
+      "Intimidade com Jesus": "3-a-intimidade-com-jesus",
+      "Pecado e Perdão": "3-a-intimidade-com-jesus",
+      "Auxílio do Espírito Santo": "4-o-necessario-auxilio-do-espirito-santo",
+      "Ação do Espírito Santo": "4-o-necessario-auxilio-do-espirito-santo",
+      "Vida no Espírito": "5-vida-no-espirito"
+    },
+    "grupo": {
+      "Identidade do Grupo de Oração": "o-que-e-o-grupo-de-oracao",
+      "Estruturas do Grupo de Oração": "tres-momentos-estruturas-necessarias",
+      "Núcleo de Serviço": "tres-momentos-estruturas-necessarias",
+      "Reunião de Oração": "a-reuniao-de-oracao",
+      "Preparação da Reunião": "a-reuniao-de-oracao",
+      "Elementos da Reunião": "a-reuniao-de-oracao",
+      "Serviços na Reunião": "a-reuniao-de-oracao",
+      "Condução da Reunião": "o-coordenador-o-nucleo-e-o-servo",
+      "Grupo de Perseverança": "grupo-de-perseveranca",
+      "Igreja em Saída": "igreja-em-saida"
+    },
+    "oracao": {
+      "O que é oração": "1-a-oracao-na-vida-crista",
+      "Oração como dom e comunhão": "1-a-oracao-na-vida-crista",
+      "Formas de oração": "2-as-formas-de-oracao",
+      "Formas diferentes de orar": "2-as-formas-de-oracao",
+      "Oração de cura": "2-as-formas-de-oracao",
+      "Caminho da oração": "3-o-caminho-da-oracao",
+      "Vida de oração": "4-a-vida-de-oracao",
+      "Proposta de vida de oração": "5-proposta-de-vida-de-oracao-ser-amigo-de-deus",
+      "Práticas espirituais": "5-proposta-de-vida-de-oracao-ser-amigo-de-deus",
+      "Rosário": "5-proposta-de-vida-de-oracao-ser-amigo-de-deus",
+      "Oração do Senhor": "6-a-oracao-do-senhor"
+    },
+    "carismas": {
+      "Carismas: conceito": "1-carismas-nocoes-gerais",
+      "Dons infusos e efusos": "1-carismas-nocoes-gerais",
+      "Sete dons do Espírito Santo": "1-carismas-nocoes-gerais",
+      "Dons efusos": "1-carismas-nocoes-gerais",
+      "Dom das línguas": "2-o-dom-das-linguas",
+      "Profecia": "3-carisma-da-profecia",
+      "Dom de profecia": "3-carisma-da-profecia",
+      "Interpretação das línguas": "4-interpretacao-das-linguas",
+      "Palavra de ciência": "5-palavra-de-ciencia",
+      "Palavra de sabedoria": "6-palavra-de-sabedoria",
+      "Discernimento dos espíritos": "7-discernimento-dos-espiritos",
+      "Cura, fé e milagres": "8-cura-fe-e-milagres-dons-sinais",
+      "Fé carismática": "8-cura-fe-e-milagres-dons-sinais",
+      "Cura e oração de cura": "8-cura-fe-e-milagres-dons-sinais"
+    },
+    "igreja": {
+      "Aspectos gerais da Igreja": "1-aspectos-gerais-da-igreja",
+      "Marcas da Igreja": "1-aspectos-gerais-da-igreja",
+      "Missão da Igreja": "1-aspectos-gerais-da-igreja",
+      "Igreja no século XX": "2-visao-historica-da-igreja",
+      "Igreja primitiva": "2-visao-historica-da-igreja",
+      "Visão histórica da Igreja": "2-visao-historica-da-igreja",
+      "Igreja no século XIX": "2-visao-historica-da-igreja",
+      "Estrutura e organização": "3-estrutura-e-organizacao-da-igreja",
+      "Economia sacramental": "4-a-economia-sacramental",
+      "Leigo comprometido": "5-o-leigo-comprometido"
+    },
+    "fh1": {
+      "Quem é o homem?": "1-vivencia-i-quem-e-o-homem",
+      "Vocação à união com Deus": "2-a-vocacao-do-homem-a-uniao-com-deus",
+      "O homem novo em Cristo": "3-o-homem-novo-em-cristo",
+      "Iluminando a mente": "4-iluminando-a-mente"
+    },
+    "fh2": {
+      "Vida Fraterna": "1-vida-fraterna",
+      "Correção Fraterna": "1-vida-fraterna",
+      "Afetividade na vida fraterna": "2-afetividade",
+      "Afetividade": "2-afetividade",
+      "Sexualidade": "3-sexualidade-e-teologia-do-corpo",
+      "Teologia do Corpo": "3-sexualidade-e-teologia-do-corpo",
+      "Ética e moral na vida fraterna": "4-etica-moral-e-liberdade",
+      "Ética e Liberdade": "4-etica-moral-e-liberdade",
+      "Ética e Moral": "4-etica-moral-e-liberdade",
+      "Vida fraterna em sociedade": "5-atividade-humana-no-mundo",
+      "Atividade Humana no Mundo": "5-atividade-humana-no-mundo",
+      "Caridade na vida fraterna": "6-caridade-na-vida-fraterna",
+      "Caridade na Vida Fraterna": "6-caridade-na-vida-fraterna",
+      "Caridade e Missão": "6-caridade-na-vida-fraterna",
+      "Oração de Renúncia": "7-oracao-de-renuncia"
+    },
+    "retiros": {
+      "Encontro com Deus": "encontro-i-encontro-com-deus",
+      "Encontro comigo mesmo": "encontro-ii-encontro-comigo-mesmo",
+      "Autoimagem e autoestima": "encontro-ii-encontro-comigo-mesmo",
+      "Encontro com os outros": "encontro-iii-encontro-com-os-outros",
+      "Visão geral dos encontros": ""
+    },
+    "processo": {
+      "Fundamento": "1-por-que-o-processo-existe",
+      "Antes do Processo": "2-antes-do-processo-a-pesca-e-o-primeiro-convite",
+      "Estrutura Geral": "3-as-tres-fases-do-caminho",
+      "Fase Querigmática": "fase-querigmatica-anuncio-e-iniciacao",
+      "Fase Catequética": "fase-catequetica-aprofundamento-e-perseveranca",
+      "Fase Serviço": "fase-servico-missao-e-ministerio",
+      "Grupo de Perseverança": "4-o-grupo-de-perseveranca",
+      "Acompanhamento": "5-o-coordenador-e-o-acompanhamento"
+    },
+    "ff3": {
+      "Revelação e Tradição": "1-a-revelacao-e-sua-transmissao",
+      "Sagrado Magistério": "2-o-que-e-o-sagrado-magisterio",
+      "Infalibilidade": "2-o-que-e-o-sagrado-magisterio",
+      "Documentos do Magistério": "2-o-que-e-o-sagrado-magisterio",
+      "Concílios": "3-concilios-ecumenicos",
+      "Concílio Vaticano II": "4-o-concilio-vaticano-ii",
+      "Documentos do Vaticano II": "4-o-concilio-vaticano-ii",
+      "Paulo VI e João Paulo II": "5-os-papas-e-o-magisterio-recente",
+      "João Paulo II": "5-os-papas-e-o-magisterio-recente",
+      "Bento XVI e Francisco": "5-os-papas-e-o-magisterio-recente",
+      "Leão XIV": "5-os-papas-e-o-magisterio-recente",
+      "CELAM": "6-a-igreja-na-america-latina"
+    },
+    "missa": {
+      "Sentido da Missa": "1-o-sentido-da-celebracao",
+      "Ritos Iniciais": "3-ritos-iniciais",
+      "Liturgia da Palavra": "4-liturgia-da-palavra",
+      "Ano Litúrgico e Lecionário": "4-liturgia-da-palavra",
+      "Liturgia Eucarística": "5-liturgia-eucaristica-e-oracao-eucaristica",
+      "Oração Eucarística": "5-liturgia-eucaristica-e-oracao-eucaristica",
+      "Presença Real": "6-presenca-real-e-milagres-eucaristicos",
+      "Milagres Eucarísticos": "6-presenca-real-e-milagres-eucaristicos",
+      "Ritos Finais": "7-rito-da-comunhao-e-ritos-finais",
+      "Espaço Sagrado": "8-espaco-sagrado-e-acao-do-espirito"
+    },
+    "magnifica": {
+      "Babel e Jerusalém": "1-um-tempo-de-coisas-novas",
+      "Método da Igreja": "2-o-metodo-da-igreja",
+      "Doutrina Social": "3-fundamentos-e-principios-da-doutrina-social",
+      "Inteligência Artificial": "4-o-que-e-e-o-que-nao-e-a-inteligencia-artificial",
+      "Riscos da IA": "4-o-que-e-e-o-que-nao-e-a-inteligencia-artificial",
+      "Dignidade Humana": "5-salvaguardar-a-dignidade-responsabilidades-partilhadas",
+      "Esperança Cristã": "6-esperanca-crista-e-civilizacao-do-amor"
+    }
+  };
+
   const TRILHA_ERROS = {
     id: "erros",
     tipo: "erros",
@@ -290,8 +442,11 @@
     }
   }
 
-  function htmlLinkEstudo(moduloId) {
-    const url = NOTA_POR_MODULO[moduloId] || "apostilas/index.html";
+  function htmlLinkEstudo(moduloId, tema) {
+    const base = NOTA_POR_MODULO[moduloId] || "apostilas/index.html";
+    const mapa = ANCORA_POR_TEMA[moduloId] || {};
+    const ancora = tema && mapa[tema] ? "#" + mapa[tema] : "";
+    const url = base + ancora;
     return (
       '<p class="revisao-estudo">' +
         '<a class="link-estudo" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' +
@@ -842,7 +997,7 @@
           '<div class="revisao-explicacao">' +
             '<p><strong>Por quê?</strong> ' + esc(q.explicacao) + '</p>' +
             '<p class="revisao-ref"><strong>Refer&ecirc;ncia:</strong> ' + esc(q.referencia) + '</p>' +
-            htmlLinkEstudo(q.modulo) +
+            htmlLinkEstudo(q.modulo, q.tema) +
           '</div>' +
         '</article>'
       );
@@ -1111,7 +1266,7 @@
           '<div class="revisao-explicacao">' +
             '<p><strong>Por quê?</strong> ' + esc(q.explicacao) + '</p>' +
             '<p class="revisao-ref"><strong>Refer&ecirc;ncia:</strong> ' + esc(q.referencia) + '</p>' +
-            htmlLinkEstudo(q.modulo) +
+            htmlLinkEstudo(q.modulo, q.tema) +
           '</div>' +
         '</details>' +
       '</article>'

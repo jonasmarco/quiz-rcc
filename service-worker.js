@@ -4,17 +4,19 @@
    Ao publicar mudanças nos arquivos, troque a VERSAO para atualizar o cache.
    ========================================================================== */
 
-const VERSAO = "quiz-rcc-v6";
+const VERSAO = "quiz-rcc-v7";
 const PREFIXO = "quiz-rcc-";
 
 const ARQUIVOS = [
   "./",
   "index.html",
   "styles.css",
+  "apresentacao.css",
   "acessibilidade.css",
   "perguntas.js",
   "app.js",
   "acessibilidade.js",
+  "apresentacao.js",
   "pwa.js",
   "manifest.webmanifest",
   "icones/icone-192.png",
@@ -37,7 +39,10 @@ const ARQUIVOS = [
   "apostilas/10-processo-formativo.html",
   "apostilas/11-sagrado-magisterio.html",
   "apostilas/12-santa-missa.html",
-  "apostilas/13-magnifica-humanitas.html"
+  "apostilas/13-magnifica-humanitas.html",
+  "ferramentas/teste-de-temperamento.html",
+  "ferramentas/teste-temperamento.css",
+  "ferramentas/teste-temperamento.js"
 ];
 
 self.addEventListener("install", function (event) {

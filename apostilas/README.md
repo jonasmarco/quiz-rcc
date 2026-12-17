@@ -55,6 +55,6 @@ Além desses, a RCC Brasil trabalha formações específicas por ministério (m�
 
 ## Acessibilidade, offline e contato
 
-As páginas geradas em HTML incluem o widget de acessibilidade (tamanho do texto, alto contraste, leitura facilitada e redução de animações) e o service worker do quiz, permitindo ler as notas já visitadas mesmo sem conexão.
+As páginas geradas em HTML incluem o widget de acessibilidade (tamanho do texto, alto contraste, leitura facilitada e redução de animações), o **modo apresentação em slides** em cada nota e o service worker do quiz, permitindo ler as notas já visitadas mesmo sem conexão. A capa da biblioteca leva também ao **Teste de Temperamento** (`ferramentas/teste-de-temperamento.html`), ferramenta de autoconhecimento inspirada no teste do formador Paulo Sergio de Oliveira (RCC Londrina) e nos subsídios de Alexandre Costa.
 
 Sugestões, correções ou problemas na biblioteca: **quizrcc@duck.com**.

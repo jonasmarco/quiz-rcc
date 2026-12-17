@@ -28,7 +28,7 @@ O site é estático e autocontido: **não precisa de instalação, build nem ser
   - a sua resposta errada aparece em **vermelho**;
   - a resposta correta aparece em **verde**;
   - há filtros para ver *Todas*, *Erradas*, *Em branco* ou *Acertos*;
-  - cada pergunta mostra a explicação, a referência e um link **"Estudar este tema na biblioteca"** para a nota correspondente;
+  - cada pergunta mostra a explicação, a referência e um link **"Estudar este tema na biblioteca"** que abre a nota correspondente já na seção do tema (deep-link com âncora);
   - quando a tentativa mistura módulos, aparece o **desempenho por módulo** naquela tentativa;
   - botões **Imprimir / salvar em PDF** (layout de impressão dedicado, só com o resultado) e **Compartilhar resultado** (Web Share API com fallback de cópia para a área de transferência).
 - **Alternativas embaralhadas:** por padrão, a ordem das alternativas é sorteada a cada pergunta (o gabarito é ajustado junto). A opção pode ser desativada na tela inicial e a preferência fica salva.
@@ -38,6 +38,8 @@ O site é estático e autocontido: **não precisa de instalação, build nem ser
   - o quiz em andamento é salvo a cada resposta: ao voltar à tela inicial aparece o aviso **"Quiz em andamento"** com *Continuar* ou *Descartar*; sair do quiz não apaga as respostas salvas;
   - ações para limpar caderno e apagar histórico/desempenho com confirmação.
 - **Modo apresentação (grupo):** botão *Apresentar em grupo* na tela inicial. Usa a trilha selecionada em uma única passada embaralhada, sem pontuação e sem gravar nada no histórico: pergunta em destaque, alternativas em lista, botão **Mostrar resposta** (revela a correta, a explicação e a referência), navegação anterior/próxima e **cronômetro de discussão** (1, 2, 3 ou 5 minutos, com iniciar/pausar/zerar). Atalhos: `←`/`→` navegam e `R` revela.
+- **Apresentação em slides na Biblioteca:** cada nota tem o botão **Apresentar em slides**, que gera uma apresentação em tela cheia a partir do próprio artigo (capa, divisores de seção e slides de conteúdo). Navegação por botões, teclado (`←` `→` `Espaço` `Home` `End` `Esc`) e gesto de deslizar no celular, com barra de progresso e wake lock para a tela não apagar.
+- **Teste de Temperamento:** ferramenta de autoconhecimento em `ferramentas/teste-de-temperamento.html` (10 perguntas, 4 temperamentos — colérico, sanguíneo, melancólico e fleumático —, pontuação, dons e desafios). É um instrumento de reflexão, não um diagnóstico; inspirado no teste do formador Paulo Sergio de Oliveira (RCC Londrina), com redação própria e atribuição. Acessível pelo rodapé do quiz e pela capa da Biblioteca.
 - **Acessibilidade e teclado:**
   - no quiz: `1`–`4` ou `A`–`D` selecionam a alternativa e `←`/`→` navegam entre perguntas;
   - `Tab`/`Enter` funcionam normalmente; o modal prende o foco e fecha com `Esc`;
@@ -75,6 +77,8 @@ quiz-rcc/
 ├── styles.css                 # visual (paleta quente de Pentecostes, responsivo, impressão)
 ├── acessibilidade.css         # widget de acessibilidade, alto contraste, leitura facilitada
 ├── acessibilidade.js          # lógica do widget de acessibilidade (quiz e biblioteca)
+├── apresentacao.css           # visual do modo apresentação em slides da biblioteca
+├── apresentacao.js            # gera e navega os slides a partir do artigo da nota
 ├── perguntas.js               # MODULOS, TRILHAS e BANCO_PERGUNTAS (382 questões)
 ├── app.js                     # lógica: trilhas, ciclos, correção, progresso, grupo, sessão
 ├── manifest.webmanifest       # manifesto PWA
@@ -91,13 +95,17 @@ quiz-rcc/
 │   ├── notas.css              # visual das páginas da biblioteca
 │   ├── index.html             # capa da Biblioteca de estudos
 │   └── 00-visao-geral.html … 13-magnifica-humanitas.html  # páginas geradas
+├── ferramentas/
+│   ├── teste-de-temperamento.html  # ferramenta de autoconhecimento
+│   ├── teste-temperamento.css      # visual do teste
+│   └── teste-temperamento.js       # perguntas, pontuação e resultado
 └── pesquisa/                  # base local de estudo (ignorada pelo Git, não redistribuída)
     └── agendaparoquial/       # cópia e texto extraído dos subsídios usados como referência
 ```
 
 ## Biblioteca de estudos
 
-O link "Biblioteca de estudos e fontes" no rodapé do quiz abre `apostilas/index.html`, uma página no mesmo visual do quiz que apresenta as **14 notas** por trilha e leva a uma página formatada para cada nota (com sumário lateral, tempo de leitura e navegação anterior/próxima). As páginas da biblioteca também carregam o widget de acessibilidade e o suporte a PWA/offline, e cada resultado do quiz linka para a nota do módulo correspondente.
+O link "Biblioteca de estudos e fontes" no rodapé do quiz abre `apostilas/index.html`, uma página no mesmo visual do quiz que apresenta as **14 notas** por trilha e leva a uma página formatada para cada nota (com sumário lateral, tempo de leitura, navegação anterior/próxima e botão **Apresentar em slides**). As páginas da biblioteca também carregam o widget de acessibilidade e o suporte a PWA/offline, e cada resultado do quiz linka para a nota do módulo correspondente já na seção do tema. A capa da Biblioteca traz ainda o link para o **Teste de Temperamento**.
 
 As notas de FH2, Processo Formativo, Sagrado Magistério, Santa Missa e Magnifica Humanitas têm como referência complementar os subsídios públicos de **Alexandre Costa — Formação Continuada** (<https://agendaparoquial.com.br/alexandrecosta/>). O material original foi usado apenas como base de estudo local (`pesquisa/`, fora do Git); as notas e perguntas do quiz são sínteses e formulações autorais, com atribuição ao site de referência.
 

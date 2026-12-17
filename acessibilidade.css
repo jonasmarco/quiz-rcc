@@ -938,6 +938,168 @@ html[data-a11y-contraste="alto"] .a11y-opcao[aria-pressed="true"]::after {
   color: #000 !important;
 }
 
+/* apresentação em slides da biblioteca */
+
+html[data-a11y-contraste="alto"] .slides-overlay {
+  background: #000 !important;
+  color: #fff !important;
+}
+
+html[data-a11y-contraste="alto"] .slides-selo,
+html[data-a11y-contraste="alto"] .slide-eyebrow,
+html[data-a11y-contraste="alto"] .slides-contador,
+html[data-a11y-contraste="alto"] .slide-sub,
+html[data-a11y-contraste="alto"] .slide-corpo em {
+  color: #ffd60a !important;
+}
+
+html[data-a11y-contraste="alto"] .slide-titulo,
+html[data-a11y-contraste="alto"] .slide-titulo-grande,
+html[data-a11y-contraste="alto"] .slide-corpo strong,
+html[data-a11y-contraste="alto"] .slides-dica {
+  color: #fff !important;
+}
+
+html[data-a11y-contraste="alto"] .slide-corpo {
+  color: #f2f2f2 !important;
+}
+
+html[data-a11y-contraste="alto"] .slides-quadro {
+  background: #0d0d0d !important;
+  border-color: #fff !important;
+}
+
+html[data-a11y-contraste="alto"] .slides-seta,
+html[data-a11y-contraste="alto"] .slides-fechar {
+  background: #111 !important;
+  color: #fff !important;
+  border-color: #fff !important;
+}
+
+html[data-a11y-contraste="alto"] .slides-seta:hover:not(:disabled),
+html[data-a11y-contraste="alto"] .slides-fechar:hover {
+  background: #ffd60a !important;
+  color: #000 !important;
+  border-color: #ffd60a !important;
+}
+
+html[data-a11y-contraste="alto"] .slide-corpo blockquote {
+  background: #161616 !important;
+  border-left-color: #ffd60a !important;
+  color: #fff !important;
+}
+
+html[data-a11y-contraste="alto"] .slide-corpo th,
+html[data-a11y-contraste="alto"] .slide-corpo td {
+  border-color: #fff !important;
+}
+
+html[data-a11y-contraste="alto"] .slide-corpo th {
+  background: #111 !important;
+}
+
+html[data-a11y-contraste="alto"] .slides-progresso {
+  background: #333 !important;
+  border: 1px solid #fff;
+}
+
+html[data-a11y-contraste="alto"] .slides-progresso span {
+  background: #ffd60a !important;
+}
+
+/* teste de temperamento */
+
+html[data-a11y-contraste="alto"] .tt-hero,
+html[data-a11y-contraste="alto"] .tt-painel,
+html[data-a11y-contraste="alto"] .tt-temp-card,
+html[data-a11y-contraste="alto"] .tt-resultado-bloco,
+html[data-a11y-contraste="alto"] .tt-linha,
+html[data-a11y-contraste="alto"] .tt-aviso {
+  background: #0d0d0d !important;
+  border-color: #fff !important;
+  box-shadow: none !important;
+}
+
+html[data-a11y-contraste="alto"] .tt-aviso {
+  border-left-color: #ffd60a !important;
+}
+
+html[data-a11y-contraste="alto"] .tt-hero h1,
+html[data-a11y-contraste="alto"] .tt-temp-card h2,
+html[data-a11y-contraste="alto"] .tt-pergunta,
+html[data-a11y-contraste="alto"] .tt-resultado-titulo,
+html[data-a11y-contraste="alto"] .tt-resultado-bloco h3,
+html[data-a11y-contraste="alto"] .tt-placar-topo h3,
+html[data-a11y-contraste="alto"] .tt-linha-nome {
+  color: #fff !important;
+}
+
+html[data-a11y-contraste="alto"] .tt-intro,
+html[data-a11y-contraste="alto"] .tt-temp-card p,
+html[data-a11y-contraste="alto"] .tt-resultado-nota,
+html[data-a11y-contraste="alto"] .tt-resultado-bloco p,
+html[data-a11y-contraste="alto"] .tt-linha-valor,
+html[data-a11y-contraste="alto"] .tt-ajuda,
+html[data-a11y-contraste="alto"] .tt-aviso-final,
+html[data-a11y-contraste="alto"] .tt-aviso,
+html[data-a11y-contraste="alto"] .tt-meta li {
+  color: #f2f2f2 !important;
+}
+
+html[data-a11y-contraste="alto"] .tt-contador,
+html[data-a11y-contraste="alto"] .tt-porcentagem,
+html[data-a11y-contraste="alto"] .tt-meta strong {
+  color: #ffd60a !important;
+}
+
+html[data-a11y-contraste="alto"] .tt-dica {
+  color: #ff8a8a !important;
+}
+
+html[data-a11y-contraste="alto"] .tt-meta li,
+html[data-a11y-contraste="alto"] .tt-opcao {
+  background: #111 !important;
+  border-color: #d9d9d9 !important;
+  color: #fff !important;
+}
+
+html[data-a11y-contraste="alto"] .tt-opcao:hover {
+  background: #1f1f1f !important;
+  border-color: #ffd60a !important;
+}
+
+html[data-a11y-contraste="alto"] .tt-opcao:has(input:checked),
+html[data-a11y-contraste="alto"] .tt-linha.destaque {
+  background: #263000 !important;
+  border-color: #ffd60a !important;
+  box-shadow: 0 0 0 2px #ffd60a !important;
+}
+
+html[data-a11y-contraste="alto"] .tt-opcao-letra,
+html[data-a11y-contraste="alto"] .tt-linha-sigla,
+html[data-a11y-contraste="alto"] .tt-temp-sigla {
+  background: #1f1f1f !important;
+  color: #fff !important;
+  border: 1px solid #fff;
+}
+
+html[data-a11y-contraste="alto"] .tt-opcao:has(input:checked) .tt-opcao-letra {
+  background: #ffd60a !important;
+  color: #000 !important;
+  border-color: #ffd60a !important;
+}
+
+html[data-a11y-contraste="alto"] .tt-progresso,
+html[data-a11y-contraste="alto"] .tt-linha-barra {
+  background: #333 !important;
+  border: 1px solid #fff;
+}
+
+html[data-a11y-contraste="alto"] .tt-progresso span,
+html[data-a11y-contraste="alto"] .tt-linha-barra span {
+  background: #ffd60a !important;
+}
+
 } /* fim do alto contraste para telas */
 
 /* ============================ LEITURA FACILITADA ============================ */
