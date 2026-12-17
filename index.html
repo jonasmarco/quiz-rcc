@@ -119,13 +119,22 @@
           <div id="lista-trilhas" class="grade-trilhas"></div>
         </fieldset>
         <div class="inicio-rodape">
-          <label class="opcao-embaralhar">
-            <input type="checkbox" id="checkbox-embaralhar" checked>
-            <span>
-              <strong>Embaralhar as alternativas</strong> de cada pergunta
-              <small>Recomendado: evita decorar a posição da resposta. O gabarito é ajustado automaticamente.</small>
-            </span>
-          </label>
+          <div class="inicio-opcoes">
+            <label class="opcao-embaralhar">
+              <input type="checkbox" id="checkbox-embaralhar" checked>
+              <span>
+                <strong>Embaralhar as alternativas</strong> de cada pergunta
+                <small>Recomendado: evita decorar a posição da resposta. O gabarito é ajustado automaticamente.</small>
+              </span>
+            </label>
+            <label class="opcao-embaralhar">
+              <input type="checkbox" id="checkbox-rodada-unica">
+              <span>
+                <strong>Rodada única (sem novos ciclos)</strong>
+                <small>Usa somente as perguntas do banco da trilha escolhida. Ao chegar ao fim, não acrescenta outro ciclo.</small>
+              </span>
+            </label>
+          </div>
           <div class="inicio-botoes">
             <button type="submit" class="botao botao-primario botao-grande" id="btn-comecar">
               Começar quiz <span aria-hidden="true">&rarr;</span>
@@ -135,6 +144,10 @@
             </button>
           </div>
         </div>
+        <p class="ajuda-modo">
+          Por padrão, ao chegar à última pergunta do banco, um novo ciclo embaralhado é acrescentado automaticamente.
+          Marque <strong>Rodada única</strong> se quiser responder só as perguntas do banco escolhido, sem novos ciclos.
+        </p>
         <p class="ajuda-modo">
           O <strong>modo apresentação</strong> usa a trilha escolhida em encontros de formação: pergunta em destaque,
           cronômetro para a partilha do grupo e botão para revelar a resposta, sem pontuação.

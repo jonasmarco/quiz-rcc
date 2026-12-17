@@ -18,7 +18,7 @@ O site é estático e autocontido: **não precisa de instalação, build nem ser
 ## O que o quiz faz
 
 - **Trilhas:** *Temas Essenciais para o Servo* (padrão), *Todos os temas*, cada módulo separadamente e, quando há erros registrados, a trilha dinâmica **Treinar meus erros**.
-- **Banco de 382 perguntas:** quando o ciclo chega à última pergunta, um novo ciclo embaralhado é acrescentado automaticamente, sem repetir a pergunta imediatamente anterior. Na correção entram apenas as perguntas que você chegou a ver (até a mais distante alcançada); o restante do ciclo não conta como "em branco".
+- **Banco de 382 perguntas:** por padrão, quando o ciclo chega à última pergunta, um novo ciclo embaralhado é acrescentado automaticamente, sem repetir a pergunta imediatamente anterior. Na correção entram apenas as perguntas que você chegou a ver (até a mais distante alcançada); o restante do ciclo não conta como "em branco". A opção **Rodada única (sem novos ciclos)** na tela inicial permite fazer um quiz fechado só com as perguntas do banco da trilha escolhida (ex.: as 30 de Identidade da RCC): ao finalizar, nenhum ciclo é acrescentado e todas as perguntas do banco entram no resultado, contando as não visitadas como em branco.
 - **Correção só no final:** durante o quiz nenhum acerto ou erro é revelado. Você só vê:
   - a pergunta atual;
   - quantas perguntas já foram respondidas;

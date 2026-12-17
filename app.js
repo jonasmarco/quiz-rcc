@@ -211,6 +211,7 @@
     formInicio: $("form-inicio"),
     listaTrilhas: $("lista-trilhas"),
     checkEmbaralhar: $("checkbox-embaralhar"),
+    checkRodadaUnica: $("checkbox-rodada-unica"),
     btnApresentar: $("btn-apresentar"),
 
     badgeTrilha: $("badge-trilha"),
@@ -305,6 +306,7 @@
     atual: 0,
     maxVisitado: 0,
     embaralhar: true,
+    rodadaUnica: false,
     filtro: "todas",
     dados: null
   };
@@ -494,6 +496,7 @@
     estado.dados.sessao = {
       trilhaId: estado.trilha.id,
       embaralhar: !!estado.embaralhar,
+      rodadaUnica: !!estado.rodadaUnica,
       deck: estado.deck.map((q) => ({ id: q.id, ordem: q.ordem.slice() })),
       respostas: estado.respostas.slice(),
       atual: estado.atual,
@@ -588,7 +591,8 @@
           ? sessao.respostas.filter((r) => r !== null && r !== undefined).length
           : 0;
         el.retomarTexto.textContent =
-          "Trilha: " + trilha.nome + " · pergunta " + (atual + 1) + " de " + total + " · " +
+          "Trilha: " + trilha.nome + (sessao.rodadaUnica ? " (rodada única)" : "") +
+          " · pergunta " + (atual + 1) + " de " + total + " · " +
           respondidas + (respondidas === 1 ? " respondida" : " respondidas");
         el.retomar.hidden = false;
         return;
@@ -601,7 +605,7 @@
     el.retomar.hidden = true;
   }
 
-  function iniciarQuiz(trilha) {
+  function iniciarQuiz(trilha, rodadaUnicaForcada) {
     if (!trilha) return;
     const pool = perguntasDaTrilha(trilha);
     if (!pool.length) {
@@ -610,6 +614,9 @@
         : "Não há perguntas disponíveis para esta trilha.");
       return;
     }
+    const usarRodadaUnica = typeof rodadaUnicaForcada === "boolean"
+      ? rodadaUnicaForcada
+      : !!(el.checkRodadaUnica && el.checkRodadaUnica.checked);
     estado.trilha = trilha;
     estado.pool = pool;
     estado.deck = [];
@@ -619,6 +626,8 @@
     estado.filtro = "todas";
     estado.trilhaSelecionadaId = trilha.id;
     estado.embaralhar = el.checkEmbaralhar ? el.checkEmbaralhar.checked : true;
+    estado.rodadaUnica = usarRodadaUnica;
+    if (el.checkRodadaUnica) el.checkRodadaUnica.checked = estado.rodadaUnica;
     adicionarCiclo();
     trocarTela("quiz");
     renderPergunta();
@@ -670,6 +679,8 @@
     estado.filtro = "todas";
     estado.embaralhar = sessao.embaralhar !== false;
     if (el.checkEmbaralhar) el.checkEmbaralhar.checked = estado.embaralhar;
+    estado.rodadaUnica = !!sessao.rodadaUnica;
+    if (el.checkRodadaUnica) el.checkRodadaUnica.checked = estado.rodadaUnica;
     estado.trilhaSelecionadaId = trilha.id;
     trocarTela("quiz");
     renderPergunta();
@@ -719,6 +730,7 @@
 
   function adicionarCiclo() {
     if (!estado.pool.length) return;
+    if (estado.rodadaUnica && estado.deck.length) return;
     const sorteadas = embaralharArray(estado.pool);
     const ultima = estado.deck[estado.deck.length - 1];
     if (ultima && sorteadas.length > 1 && sorteadas[0].id === ultima.id) {
@@ -737,7 +749,9 @@
   // a que o usuário chegou. Perguntas que ele nunca viu não entram no
   // resultado como "em branco".
   function totalApresentadas() {
-    return estado.deck.length ? Math.min(estado.deck.length, estado.maxVisitado + 1) : 0;
+    if (!estado.deck.length) return 0;
+    if (estado.rodadaUnica) return estado.deck.length;
+    return Math.min(estado.deck.length, estado.maxVisitado + 1);
   }
 
   function renderPergunta() {
@@ -770,6 +784,9 @@
     });
 
     el.btnAnterior.disabled = estado.atual === 0;
+    const ultimaDaRodada = estado.rodadaUnica && estado.atual >= estado.deck.length - 1;
+    el.btnProxima.disabled = ultimaDaRodada;
+    el.btnProxima.textContent = ultimaDaRodada ? "Fim da rodada" : "Próxima →";
     renderNavegador();
     atualizarStatus();
     salvarSessao();
@@ -860,7 +877,7 @@
   function irPara(indice) {
     if (!Number.isInteger(indice) || indice < 0) return;
     if (indice >= estado.deck.length) {
-      if (indice === estado.deck.length) {
+      if (!estado.rodadaUnica && indice === estado.deck.length) {
         adicionarCiclo();
       } else {
         return;
@@ -872,6 +889,7 @@
   }
 
   function proximaPergunta() {
+    if (estado.rodadaUnica && estado.atual >= estado.deck.length - 1) return;
     if (estado.atual === estado.deck.length - 1) {
       adicionarCiclo();
     }
@@ -1677,7 +1695,7 @@
     }
   }
 
-  function iniciarQuizComConfirmacao(trilha) {
+  function iniciarQuizComConfirmacao(trilha, rodadaUnica) {
     const sessao = estado.dados ? estado.dados.sessao : null;
     if (sessao && typeof sessao === "object" && Array.isArray(sessao.deck) && sessao.deck.length) {
       const nomeSessao = (acharTrilha(sessao.trilhaId) || {}).nome || "Quiz";
@@ -1689,11 +1707,11 @@
           ". Começar um novo quiz apaga esse andamento.",
         rotuloConfirmar: "Começar novo quiz",
         rotuloCancelar: "Manter o salvo",
-        aoConfirmar: () => iniciarQuiz(trilha)
+        aoConfirmar: () => iniciarQuiz(trilha, rodadaUnica)
       });
       return;
     }
-    iniciarQuiz(trilha);
+    iniciarQuiz(trilha, rodadaUnica);
   }
 
   function ligarEventos() {
@@ -1713,13 +1731,21 @@
       salvarDados();
     });
 
+    if (el.checkRodadaUnica) {
+      el.checkRodadaUnica.addEventListener("change", () => {
+        estado.dados.preferencias = estado.dados.preferencias || {};
+        estado.dados.preferencias.rodadaUnica = el.checkRodadaUnica.checked;
+        salvarDados();
+      });
+    }
+
     el.btnAnterior.addEventListener("click", perguntaAnterior);
     el.btnProxima.addEventListener("click", proximaPergunta);
     el.btnFinalizar.addEventListener("click", pedirFinalizacao);
     el.btnSair.addEventListener("click", pedirSaida);
 
     el.btnRefazer.addEventListener("click", () => {
-      if (estado.trilha) iniciarQuizComConfirmacao(estado.trilha);
+      if (estado.trilha) iniciarQuizComConfirmacao(estado.trilha, estado.rodadaUnica);
     });
     el.btnOutra.addEventListener("click", voltarInicio);
     el.btnImprimir.addEventListener("click", () => window.print());
@@ -1832,6 +1858,11 @@
       const pref = estado.dados.preferencias && estado.dados.preferencias.embaralhar;
       if (typeof pref === "boolean") el.checkEmbaralhar.checked = pref;
       estado.embaralhar = el.checkEmbaralhar.checked;
+    }
+    if (el.checkRodadaUnica) {
+      const prefRodada = estado.dados.preferencias && estado.dados.preferencias.rodadaUnica;
+      if (typeof prefRodada === "boolean") el.checkRodadaUnica.checked = prefRodada;
+      estado.rodadaUnica = el.checkRodadaUnica.checked;
     }
     renderTrilhas();
     atualizarRetomar();

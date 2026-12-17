@@ -502,6 +502,13 @@ a.marca:hover .marca-icone {
   border-top: 1px dashed var(--borda);
 }
 
+.inicio-opcoes {
+  flex: 1 1 380px;
+  min-width: 0;
+  display: grid;
+  gap: 10px;
+}
+
 .opcao-embaralhar {
   display: flex;
   align-items: flex-start;
