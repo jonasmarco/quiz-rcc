@@ -18,7 +18,7 @@ O site é estático e autocontido: **não precisa de instalação, build nem ser
 ## O que o quiz faz
 
 - **Trilhas:** *Temas Essenciais para o Servo* (padrão), *Todos os temas*, cada módulo separadamente e, quando há erros registrados, a trilha dinâmica **Treinar meus erros**.
-- **Banco de 384 perguntas:** quando o ciclo chega à última pergunta, um novo ciclo embaralhado é acrescentado automaticamente, sem repetir a pergunta imediatamente anterior. Na correção entram apenas as perguntas que você chegou a ver (até a mais distante alcançada); o restante do ciclo não conta como "em branco".
+- **Banco de 382 perguntas:** quando o ciclo chega à última pergunta, um novo ciclo embaralhado é acrescentado automaticamente, sem repetir a pergunta imediatamente anterior. Na correção entram apenas as perguntas que você chegou a ver (até a mais distante alcançada); o restante do ciclo não conta como "em branco".
 - **Correção só no final:** durante o quiz nenhum acerto ou erro é revelado. Você só vê:
   - a pergunta atual;
   - quantas perguntas já foram respondidas;
@@ -49,15 +49,15 @@ O site é estático e autocontido: **não precisa de instalação, build nem ser
 
 | Trilha | Perguntas | Essenciais |
 |---|---:|---:|
-| ★ Temas Essenciais para o Servo | 145 | 145 |
-| ∞ Todos os temas | 384 | 145 |
+| ★ Temas Essenciais para o Servo | 143 | 143 |
+| ∞ Todos os temas | 382 | 143 |
 | MB1 — Identidade da RCC | 30 | 13 |
 | MB2 — Jesus, Senhor e Mestre | 34 | 13 |
 | MB3 — Grupo de Oração | 28 | 8 |
 | MB4 — Vida de Oração | 36 | 11 |
 | MB5 — Carismas, Dons do Espírito | 44 | 16 |
 | MB6 — Igreja | 28 | 10 |
-| FH1 — Vida Cristã / Formação Humana 1 | 32 | 12 |
+| FH1 — Vida Cristã / Formação Humana 1 | 30 | 10 |
 | FH2 — Vida Cristã / Formação Humana 2 | 48 | 18 |
 | RET — Encontros de Formação Humana | 32 | 12 |
 | PF — Processo Formativo (Cartilha RCC) | 18 | 8 |
@@ -75,7 +75,7 @@ quiz-rcc/
 ├── styles.css                 # visual (paleta quente de Pentecostes, responsivo, impressão)
 ├── acessibilidade.css         # widget de acessibilidade, alto contraste, leitura facilitada
 ├── acessibilidade.js          # lógica do widget de acessibilidade (quiz e biblioteca)
-├── perguntas.js               # MODULOS, TRILHAS e BANCO_PERGUNTAS (384 questões)
+├── perguntas.js               # MODULOS, TRILHAS e BANCO_PERGUNTAS (382 questões)
 ├── app.js                     # lógica: trilhas, ciclos, correção, progresso, grupo, sessão
 ├── manifest.webmanifest       # manifesto PWA
 ├── service-worker.js          # cache offline do quiz e da biblioteca

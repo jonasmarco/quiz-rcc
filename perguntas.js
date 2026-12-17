@@ -211,12 +211,12 @@ window.TRILHAS = [
 window.BANCO_PERGUNTAS = [
   {
     id: "id-01", modulo: "identidade", tema: "Ofensiva Nacional", essencial: true,
-    pergunta: "Segundo a apostila de Identidade da RCC, o que é a Ofensiva Nacional?",
+    pergunta: "Segundo o módulo Identidade da RCC, o que é a Ofensiva Nacional?",
     opcoes: [
       "Um plano de ação inspirado por Deus no qual todas as expressões da RCC agem em conjunto, como um corpo orgânico.",
       "Um conjunto de regras disciplinares aplicadas somente aos coordenadores nacionalmente.",
       "Um método de pregação reservado apenas aos bispos e sacerdotes.",
-      "Uma campanha de arrecadação de fundos para manter as dioceses.",
+      "Uma campanha de arrecadação de fundos para manter as dioceses."
     ],
     resposta: 0,
     explicacao: "A Ofensiva Nacional é um plano de ação inspirado por Deus, em que todas as expressões da Renovação agem em conjunto, como um corpo orgânico: cada uma cumpre seu serviço particular em vista da evangelização.",
@@ -244,10 +244,10 @@ window.BANCO_PERGUNTAS = [
       "“Para que todos sejam um, assim como tu, Pai, estás em mim e eu em ti, para que o mundo creia que tu me enviaste.”",
       "“Onde dois ou três estiverem reunidos em meu nome, estarei no meio deles.”",
       "“Deixai crescer o joio e o trigo até a colheita.”",
-      "“Quem não está comigo está contra mim.”",
+      "“Quem não está comigo está contra mim.”"
     ],
     resposta: 0,
-    explicacao: "A unidade é pedida por Jesus em Jo 17,21 para que o mundo creia. A apostila lembra que a unidade é dom e mandamento, e exige renúncia a interesses pessoais, orgulho e egoísmo.",
+    explicacao: "A unidade é pedida por Jesus em Jo 17,21 para que o mundo creia. O material lembra que a unidade é dom e mandamento, e exige renúncia a interesses pessoais, orgulho e egoísmo.",
     referencia: "MB1 — Identidade da RCC (Princípios da Ofensiva Nacional)"
   },
 
@@ -255,10 +255,10 @@ window.BANCO_PERGUNTAS = [
     id: "id-04", modulo: "identidade", tema: "Ofensiva Nacional", essencial: false,
     pergunta: "O princípio da identidade, na Ofensiva Nacional, significa:",
     opcoes: [
-      "conhecer com clareza quem somos, o carisma que Deus deu à RCC e qual é a nossa missão, sem nos confundirmos com outros movimentos.",
-      "manter em sigilo os documentos oficiais da Renovação.",
-      "trocar o nome do movimento a cada nova gestão.",
-      "exigir que todos os membros usem os mesmos uniformes nas reuniões.",
+      "Conhecer com clareza quem somos, o carisma que Deus deu à RCC e qual é a nossa missão, sem nos confundirmos com outros movimentos.",
+      "Adotar as práticas e a espiritualidade de outros movimentos, para ampliar a atuação da RCC.",
+      "Preservar o nome e os símbolos da RCC, sem atenção ao carisma e à missão recebidos.",
+      "Exigir dos membros uniformes e fórmulas padronizadas nas reuniões de oração."
     ],
     resposta: 0,
     explicacao: "Identidade, na Ofensiva Nacional, é saber quem somos e qual carisma Deus confiou à RCC, cultivando o que é próprio de sua espiritualidade.",
@@ -281,12 +281,12 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "id-06", modulo: "identidade", tema: "Ofensiva Nacional", essencial: false,
-    pergunta: "Qual é o objetivo da Ofensiva Nacional, segundo a apostila?",
+    pergunta: "Qual é o objetivo da Ofensiva Nacional, segundo o módulo Identidade?",
     opcoes: [
       "Criar uma nova Igreja paralela à hierarquia católica.",
       "Colocar a Renovação em marcha, na unidade, reunindo todas as suas expressões, revitalizando sua identidade e evangelizando e formando.",
       "Substituir o trabalho das paróquias nas comunidades.",
-      "Promover exclusivamente eventos de massa com grandes pregadores.",
+      "Promover exclusivamente eventos de massa com grandes pregadores."
     ],
     resposta: 1,
     explicacao: "A Ofensiva Nacional visa colocar a Renovação em marcha, na unidade, de modo coeso, revitalizando aquilo que é sua identidade, com o fim de evangelizar e formar discípulos.",
@@ -313,11 +313,11 @@ window.BANCO_PERGUNTAS = [
     opcoes: [
       "É uma espiritualidade centrada apenas na pessoa do Espírito Santo, sem relação com o Pai e o Filho.",
       "É uma espiritualidade puramente emocional, sem fundamento doutrinal.",
-      "É uma espiritualidade trinitária, nascida de uma experiência pentecostal, que reaviva o Batismo sacramental e tem como traço distintivo a aceitação e a prática dos carismas.",
-      "É uma espiritualidade exclusivamente mariana, que dispensa a oração a Jesus.",
+      "É uma espiritualidade trinitária, nascida de uma experiência pentecostal, que reaviva o Batismo sacramental e nos torna dóceis às moções do Espírito Santo.",
+      "É uma espiritualidade exclusivamente mariana, que dispensa a oração a Jesus."
     ],
     resposta: 2,
-    explicacao: "A espiritualidade da RCC é trinitária: nasce de uma experiência pentecostal de encontro com o Pai, na pessoa do Filho, pelo Espírito Santo; reaviva o Batismo sacramental e se distingue pela aceitação e prática dos carismas.",
+    explicacao: "A espiritualidade da RCC é trinitária: nasce de uma experiência pentecostal de encontro com o Pai, na pessoa do Filho, pelo Espírito Santo; reaviva o Batismo sacramental e nos torna dóceis às suas moções.",
     referencia: "MB1 — Identidade da RCC (Espiritualidade da RCC)"
   },
 
@@ -337,12 +337,12 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "id-10", modulo: "identidade", tema: "Batismo no Espírito Santo", essencial: true,
-    pergunta: "Qual é a finalidade do Batismo no Espírito Santo, conforme a apostila de Identidade?",
+    pergunta: "Qual é a finalidade do Batismo no Espírito Santo, conforme o módulo Identidade?",
     opcoes: [
       "Plenificar-nos do Espírito Santo; tudo mais na vida cristã decorre dessa plenitude.",
       "Tornar a pessoa imune a tentações e sofrimentos.",
       "Conceder apenas experiências emocionais passageiras.",
-      "Garantir prosperidade material e sucesso profissional.",
+      "Garantir prosperidade material e sucesso profissional."
     ],
     resposta: 0,
     explicacao: "A finalidade do Batismo no Espírito Santo é nos plenificar do Espírito Santo. Dessa plenitude decorrem o despertar do dom do Espírito, os carismas, a filiação divina, a vida em comunidade, a conversão e a caridade.",
@@ -435,12 +435,12 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "id-17", modulo: "identidade", tema: "Batismo no Espírito Santo", essencial: false,
-    pergunta: "Qual conjunto de sinais é apresentado na apostila como indício de que estamos vazios do Espírito Santo?",
+    pergunta: "Qual conjunto de sinais é apresentado no módulo como indício de que estamos vazios do Espírito Santo?",
     opcoes: [
       "Aumento da fé, da caridade e da paz interior.",
       "Mornidão, atividades religiosas pesadas, dificuldade de perdoar, perda do entusiasmo e da vontade de orar.",
       "Desejo constante de louvar e de servir aos irmãos.",
-      "Alegria, entusiasmo, facilidade para perdoar e desejo de orar.",
+      "Alegria, entusiasmo, facilidade para perdoar e desejo de orar."
     ],
     resposta: 1,
     explicacao: "Quando estamos vazios do Espírito, ficamos mornos: as atividades religiosas pesam, trocamos louvores por lamúrias, o perdão se torna esforço sobre-humano e perdemos o entusiasmo e a vontade de orar.",
@@ -463,15 +463,15 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "id-19", modulo: "identidade", tema: "Novo Pentecostes", essencial: false,
-    pergunta: "A partir de que ano a apostila de Identidade situa o atual Pentecostes da Renovação Carismática Católica?",
+    pergunta: "A partir de que ano o módulo Identidade situa o atual Pentecostes da Renovação Carismática Católica?",
     opcoes: [
       "1917",
       "1986",
       "2000",
-      "1967",
+      "1967"
     ],
     resposta: 3,
-    explicacao: "A apostila afirma que o fenômeno espiritual que ocorre na Igreja desde 1967 é um autêntico Pentecostes, com os mesmos sinais e frutos do Pentecostes de At 2.",
+    explicacao: "O material afirma que o fenômeno espiritual que ocorre na Igreja desde 1967 é um autêntico Pentecostes, com os mesmos sinais e frutos do Pentecostes de At 2.",
     referencia: "MB1 — Identidade da RCC (Pentecostes atual)"
   },
 
@@ -479,10 +479,10 @@ window.BANCO_PERGUNTAS = [
     id: "id-20", modulo: "identidade", tema: "Novo Pentecostes", essencial: false,
     pergunta: "Dizer que a RCC é um “novo Pentecostes” significa que:",
     opcoes: [
-      "ela atualiza a graça do primeiro Pentecostes, com os mesmos frutos de conversão, comunhão, caridade e missão.",
-      "ela substitui a vinda histórica do Espírito Santo no Cenáculo.",
-      "ela repete literalmente os fenômenos físicos de vento, fogo e línguas de At 2.",
-      "ela é uma festa litúrgica celebrada todos os anos na mesma data.",
+      "Ela atualiza a graça do primeiro Pentecostes, com os mesmos frutos de conversão, comunhão, caridade e missão.",
+      "Ela substitui a vinda histórica do Espírito Santo no Cenáculo.",
+      "Ela repete literalmente os fenômenos físicos de vento, fogo e línguas de At 2.",
+      "Ela é uma festa litúrgica celebrada todos os anos na mesma data."
     ],
     resposta: 0,
     explicacao: "Um fenômeno espiritual é um novo Pentecostes quando repete nos dias de hoje as ocorrências do primeiro, não os fenômenos físicos, mas a graça, as promessas cumpridas e os frutos.",
@@ -491,12 +491,12 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "id-21", modulo: "identidade", tema: "Eclesialidade", essencial: true,
-    pergunta: "Em qual documento da Igreja se encontram os critérios de eclesialidade para as agregações laicais, estudados na apostila de Identidade?",
+    pergunta: "Em qual documento da Igreja se encontram os critérios de eclesialidade para as agregações laicais, estudados no módulo Identidade?",
     opcoes: [
       "Rerum Novarum, de Leão XIII.",
       "Divini Illius Magistri, de Pio XI.",
       "Christifideles Laici, n. 30, de João Paulo II.",
-      "Humanae Vitae, de Paulo VI.",
+      "Humanae Vitae, de Paulo VI."
     ],
     resposta: 2,
     explicacao: "A exortação apostólica Christifideles Laici (n. 30) apresenta os critérios de eclesialidade para as agregações de leigos, que a RCC procura viver.",
@@ -533,54 +533,54 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "id-24", modulo: "identidade", tema: "Batismo no Espírito Santo", essencial: false,
-    pergunta: "Sobre a relação entre o Batismo no Espírito Santo e o sacramento do Batismo, é correto afirmar:",
+    pergunta: "O Batismo no Espírito Santo substitui ou repete o sacramento do Batismo?",
     opcoes: [
-      "O Batismo no Espírito Santo é um sacramento novo que anula o Batismo recebido na infância.",
-      "O Batismo no Espírito Santo só pode ser recebido por quem nunca foi batizado.",
-      "São a mesma coisa, apenas com nomes diferentes.",
-      "Não é um sacramento novo, mas está ordenado ao Batismo sacramental, renovando e atualizando a graça nele recebida.",
+      "Sim: é um sacramento novo que anula o Batismo recebido na infância.",
+      "Não: não é um sacramento novo, mas está ordenado ao Batismo sacramental, renovando e atualizando a graça nele recebida.",
+      "Sim: só pode ser recebido por quem nunca foi batizado.",
+      "Não: são a mesma coisa, apenas com nomes diferentes."
     ],
-    resposta: 3,
+    resposta: 1,
     explicacao: "A efusão do Espírito não substitui nem repete o sacramento: ela renova a graça batismal, desperta o dom do Espírito e nos lança na vida cristã em plenitude.",
     referencia: "MB1 — Identidade da RCC (Batismo no Espírito Santo)"
   },
 
   {
     id: "id-25", modulo: "identidade", tema: "Batismo no Espírito Santo", essencial: false,
-    pergunta: "Por que a apostila afirma que se pode receber o Espírito Santo mais de uma vez?",
+    pergunta: "O Batismo no Espírito Santo é resultado de uma técnica ou de uma emoção?",
     opcoes: [
-      "Porque, embora o Espírito seja um só, somos chamados a ser continuamente cheios d’Ele, e os Apóstolos experimentaram novas efusões (At 4,31).",
-      "Porque cada efusão apaga um pecado diferente.",
-      "Porque o sacramento do Batismo pode ser repetido várias vezes.",
-      "Porque a Igreja manda repetir o rito todos os anos.",
+      "Sim: há técnicas de oração que garantem a efusão do Espírito.",
+      "Sim: a emoção intensa durante a oração comprova que o Espírito foi recebido.",
+      "Não: é um dom de Deus que se acolhe na fé, sem depender de técnica ou de emoção.",
+      "Não: por isso não se deve pedir o Espírito, apenas esperar passivamente."
     ],
-    resposta: 0,
-    explicacao: "O Espírito é um só, mas a Escritura mostra os Apóstolos sendo novamente cheios do Espírito (At 4,31). Pedimos o Espírito até ficarmos encharcados d’Ele.",
+    resposta: 2,
+    explicacao: "O Batismo no Espírito Santo não é resultado de técnica nem de emoção: é dom gratuito de Deus, que se acolhe na fé e se pede com perseverança (Lc 11,13).",
     referencia: "MB1 — Identidade da RCC (Batismo no Espírito Santo)"
   },
 
   {
     id: "id-26", modulo: "identidade", tema: "Batismo no Espírito Santo", essencial: false,
-    pergunta: "A quem se pode pedir o Batismo no Espírito Santo?",
+    pergunta: "A quem podemos pedir a efusão do Espírito Santo, e por quê?",
     opcoes: [
       "Somente ao Papa, que autoriza a efusão.",
       "A qualquer das Pessoas da Santíssima Trindade, pois a Trindade é Una e é Ela quem batiza.",
       "Somente ao Espírito Santo, pois as outras Pessoas não podem atendê-lo.",
-      "Somente à Virgem Maria, que intercede por nós.",
+      "Somente à Virgem Maria, que intercede por nós."
     ],
     resposta: 1,
-    explicacao: "Jesus é o Batizador, mas a Santíssima Trindade é Una: podemos pedir a efusão ao Pai, ao Filho ou ao Espírito Santo. O Espírito procede do Pai e do Filho, e ambos podem no-lo dar.",
+    explicacao: "Jesus é o Batizador no Espírito, mas a Santíssima Trindade é Una: podemos pedir a efusão ao Pai, ao Filho ou ao Espírito Santo, pois o Espírito procede do Pai e do Filho, e ambos no-lo dão.",
     referencia: "MB1 — Identidade da RCC (Jesus, o Batizador)"
   },
 
   {
     id: "id-27", modulo: "identidade", tema: "Batismo no Espírito Santo", essencial: false,
-    pergunta: "O que a apostila chama de “cultura do merecimento”, e por que ela atrapalha?",
+    pergunta: "O que o material chama de “cultura do merecimento”, e por que ela é um obstáculo?",
     opcoes: [
       "A valorização do estudo e do trabalho; ela impede a oração.",
       "A tendência a achar que só recebemos os dons de Deus se os merecermos; ela impede que pecadores e pessoas feridas se abram ao amor e aos dons de Deus.",
       "A prática de cobrar taxa pelos sacramentos.",
-      "A busca de experiências emocionais nos grupos de oração.",
+      "A busca de experiências emocionais nos grupos de oração."
     ],
     resposta: 1,
     explicacao: "A mentalidade de merecimento nos leva a pensar que Deus só dá seus bens a quem os merece. Mas Deus nos ama porque Ele é amor (1 Jo 4,16), e não porque somos dignos.",
@@ -589,12 +589,12 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "id-28", modulo: "identidade", tema: "Ofensiva Nacional", essencial: false,
-    pergunta: "Qual das alternativas abaixo NÃO corresponde ao que a apostila afirma sobre a unidade?",
+    pergunta: "Qual das alternativas NÃO corresponde ao que o material afirma sobre a unidade?",
     opcoes: [
       "A unidade pode ser alcançada mesmo sem perdão e sem renúncia, desde que todos participem dos mesmos eventos.",
       "A unidade exige renúncia a interesses pessoais, ao orgulho e ao egoísmo.",
       "A unidade é dom e mandamento de Jesus.",
-      "Sem unidade, qualquer organismo comete suicídio.",
+      "Sem unidade, qualquer organismo comete suicídio."
     ],
     resposta: 0,
     explicacao: "A unidade exige viver o perdão e renunciar ao egoísmo, ao orgulho e à vaidade. Não se constrói unidade apenas com encontros ou eventos, se o coração não se converte.",
@@ -617,15 +617,15 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "id-30", modulo: "identidade", tema: "Ofensiva Nacional", essencial: false,
-    pergunta: "Quais são as duas dimensões que a Ofensiva Nacional procura unir em vista da salvação de todos os homens e do homem todo?",
+    pergunta: "Segundo o módulo Identidade, em que âmbito a Ofensiva Nacional realiza seu objetivo de evangelizar e formar discípulos em todas as culturas e realidades?",
     opcoes: [
-      "Arrecadar e distribuir.",
-      "Cantar e profetizar.",
-      "Evangelizar e formar.",
-      "Orar e jejuar.",
+      "Fora das estruturas eclesiais, em grupos independentes.",
+      "Somente em eventos de massa e grandes concentrações.",
+      "Dentro da pastoral orgânica da Igreja.",
+      "Apenas em territórios de missão fora do Brasil."
     ],
     resposta: 2,
-    explicacao: "A Ofensiva Nacional visa colocar a Renovação em marcha para evangelizar e formar: anunciar Cristo a todos e cuidar da formação integral dos discípulos.",
+    explicacao: "O objetivo da Ofensiva Nacional é evangelizar, formando discípulos de Jesus Cristo em todas as culturas e realidades, dentro da pastoral orgânica da Igreja.",
     referencia: "MB1 — Identidade da RCC (Objetivo da Ofensiva Nacional)"
   },
 
@@ -675,10 +675,10 @@ window.BANCO_PERGUNTAS = [
     id: "je-04", modulo: "jesus", tema: "Senhorio de Jesus", essencial: false,
     pergunta: "O título “Senhor” (Kyrios), aplicado a Jesus ressuscitado, expressa:",
     opcoes: [
-      "que Jesus foi somente um grande líder humano, elevado por sua sabedoria.",
-      "uma devoção restrita à Igreja primitiva, sem sentido para hoje.",
-      "a soberania e a divindade de Jesus, que tem direito sobre toda a criação e sobre toda a nossa vida.",
-      "apenas um título de cortesia, como “professor”.",
+      "Que Jesus foi somente um grande líder humano, elevado por sua sabedoria.",
+      "Uma devoção restrita à Igreja primitiva, sem sentido para hoje.",
+      "A soberania e a divindade de Jesus, que tem direito sobre toda a criação e sobre toda a nossa vida.",
+      "Apenas um título de cortesia, como “professor”."
     ],
     resposta: 2,
     explicacao: "Kyrios é o título de soberania e divindade aplicado a Jesus ressuscitado. Em Fl 2,9-11, todo joelho se dobra diante d’Ele e toda língua confessa que Jesus Cristo é o Senhor, para glória de Deus Pai.",
@@ -939,26 +939,26 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "je-23", modulo: "jesus", tema: "Intimidade com Jesus", essencial: false,
-    pergunta: "Por que Jesus é chamado de único e perfeito Intercessor junto ao Pai?",
+    pergunta: "O que revela sobre a intimidade com Jesus a afirmação de que Ele é o Amado que nos amou primeiro (1 Jo 4,19)?",
     opcoes: [
-      "Porque intercede apenas pelos que já são santos.",
-      "Porque vive sempre para interceder por nós (Hb 7,25) e nos apresenta ao Pai com a sua própria humanidade.",
-      "Porque a intercessão dos irmãos é proibida pela Escritura.",
-      "Porque apenas Ele pode ser invocado pelos fiéis.",
+      "Que somos nós que devemos amar a Deus primeiro, para então merecer a sua amizade.",
+      "Que Deus nos ama apenas quando correspondemos plenamente ao seu amor.",
+      "Que o amor de Deus tem a iniciativa: Ele nos amou primeiro, e a intimidade com Jesus é a nossa resposta a esse amor.",
+      "Que o amor de Deus é apenas um sentimento passageiro, sem exigência de conversão."
     ],
-    resposta: 1,
-    explicacao: "Jesus é o único Intercessor que vive sempre para interceder por nós (Hb 7,25). Nossa intercessão e a dos santos participam da sua única mediação.",
+    resposta: 2,
+    explicacao: "A intimidade com Jesus nasce da iniciativa de Deus: Ele nos amou primeiro (1 Jo 4,19). A amizade com Ele é resposta a esse amor gratuito, que nos chama a permanecer e a amar como Ele nos amou.",
     referencia: "MB2 — Jesus, Senhor e Mestre, e Vida no Espírito (A intimidade com Jesus)"
   },
 
   {
-    id: "je-24", modulo: "jesus", tema: "Vida no Espírito", essencial: false,
+    id: "je-24", modulo: "jesus", tema: "Auxílio do Espírito Santo", essencial: false,
     pergunta: "Qual afirmação está de acordo com a fé cristã sobre Jesus e o Espírito Santo?",
     opcoes: [
       "O Espírito Santo procede do Pai e do Filho, e é enviado por Jesus para nos conduzir à comunhão com a Trindade.",
       "O Espírito Santo é apenas uma força impessoal.",
       "Jesus e o Espírito Santo são a mesma Pessoa.",
-      "O Espírito Santo veio ao mundo para substituir Jesus.",
+      "O Espírito Santo veio ao mundo para substituir Jesus."
     ],
     resposta: 0,
     explicacao: "O Espírito Santo é a terceira Pessoa da Santíssima Trindade, procede do Pai e do Filho e foi enviado por Jesus para permanecer conosco, guiar-nos à verdade e nos unir em comunhão.",
@@ -1014,10 +1014,10 @@ window.BANCO_PERGUNTAS = [
       "Louvar o Senhor, proporcionar a experiência do Batismo no Espírito Santo, evangelizar querigmaticamente e construir a comunidade cristã.",
       "Entreter os fiéis com música e pregações motivacionais.",
       "Arrecadar fundos, divulgar eventos e eleger delegados.",
-      "Estudar textos acadêmicos de teologia e prestar exames.",
+      "Estudar textos acadêmicos de teologia e prestar exames."
     ],
     resposta: 0,
-    explicacao: "A Reunião de Oração existe para louvar o Senhor, proporcionar a experiência do Batismo no Espírito Santo, evangelizar querigmaticamente e construir a comunidade cristã.",
+    explicacao: "A Reunião de Oração é o momento público em que a comunidade se reúne para louvar, ouvir a Palavra, orar pelos necessitados e experimentar o poder de Deus, crescendo como comunidade cristã.",
     referencia: "MB3 — Grupo de Oração (A Reunião de Oração)"
   },
 
@@ -1051,12 +1051,12 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "gr-07", modulo: "grupo", tema: "Reunião de Oração", essencial: false,
-    pergunta: "Qual afirmação sobre o que a Reunião de Oração NÃO é está correta?",
+    pergunta: "Qual destas afirmações sobre a Reunião de Oração está correta?",
     opcoes: [
       "Não deve ser aberta a pessoas afastadas da Igreja.",
       "Não pode ser realizada em paróquias.",
       "Não pode ter louvor nem oração em línguas.",
-      "Não é um show de entretenimento, nem deve substituir a Santa Missa ou os sacramentos.",
+      "Não é um show de entretenimento, nem deve substituir a Santa Missa ou os sacramentos."
     ],
     resposta: 3,
     explicacao: "A Reunião de Oração é aberta a todos, especialmente aos afastados, e não substitui a Missa nem os sacramentos. Não é espetáculo nem reunião social, mas encontro de fé.",
@@ -1110,9 +1110,9 @@ window.BANCO_PERGUNTAS = [
     pergunta: "Como costuma ser descrito o “ciclo carismático” em uma reunião de oração?",
     opcoes: [
       "Louvor → silêncio → profecia (ou línguas com interpretação) → louvor e resposta da assembleia.",
-      "Jantar → dansa → despedida.",
-      "Leitura → prova escrita → correção.",
       "Pregação → avisos → encerramento.",
+      "Louvor → pregação → testemunhos → bênção final.",
+      "Silêncio → leitura da Palavra → homilia → canto final."
     ],
     resposta: 0,
     explicacao: "O ciclo carismático típico é: louvor, silêncio, profecia (ou mensagem em línguas com interpretação) e novo louvor como resposta à palavra de Deus.",
@@ -1165,10 +1165,10 @@ window.BANCO_PERGUNTAS = [
     id: "gr-15", modulo: "grupo", tema: "Elementos da Reunião", essencial: false,
     pergunta: "Qual é o sentido do ato penitencial na Reunião de Oração?",
     opcoes: [
-      "Fazer uma lista pública dos pecados dos outros.",
+      "Fazer uma confissão sacramental completa, com absolvição do sacerdote.",
       "Reconhecer o próprio pecado diante de Deus, pedir perdão e abrir o coração à sua misericórdia.",
-      "Cumprir uma formalidade jurídica para evitar processos.",
-      "Pagar uma indenização financeira pela própria falta.",
+      "Cumprir uma penitência pública imposta pela comunidade.",
+      "Pedir perdão apenas às pessoas que foram ofendidas."
     ],
     resposta: 1,
     explicacao: "O ato penitencial é um momento de humildade e verdade diante de Deus: reconhecemos nossos pecados, pedimos perdão e nos dispomos a viver a misericórdia.",
@@ -1247,15 +1247,15 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "gr-21", modulo: "grupo", tema: "Grupo de Perseverança", essencial: false,
-    pergunta: "Quais são os quatro princípios da fundamentação bíblica do Grupo de Perseverança, a partir de At 2,42?",
+    pergunta: "Qual é o papel do líder do pequeno grupo no Grupo de Perseverança?",
     opcoes: [
-      "Jejum, vigília, esmola e peregrinação.",
-      "Louvor, dança, pregação e dízimo.",
-      "Estudo, trabalho, descanso e lazer.",
-      "Doutrina dos Apóstolos, comunhão fraterna, fração do Pão e oração.",
+      "É um membro da equipe de formação ou de serviço que exerce o pastoreio, acompanha a frequência e o crescimento de cada participante.",
+      "É apenas um participante escolhido por sorteio, sem responsabilidade de acompanhamento.",
+      "É um professor externo que só transmite conteúdo e não se envolve com a vida do grupo.",
+      "É um fiscal que pune os participantes ausentes e controla os dízimos."
     ],
-    resposta: 3,
-    explicacao: "O Grupo de Perseverança se fundamenta em quatro princípios: doutrina dos Apóstolos, comunhão fraterna, fração do Pão (Eucaristia e partilha da Palavra) e oração.",
+    resposta: 0,
+    explicacao: "O líder do pequeno grupo é membro da equipe de formação ou de serviço; exerce o pastoreio, acompanha a frequência e o crescimento de cada participante, favorecendo a perseverança e o discipulado.",
     referencia: "MB3 — Grupo de Oração (O Grupo de Perseverança)"
   },
 
@@ -1266,21 +1266,21 @@ window.BANCO_PERGUNTAS = [
       "Mediador, que ajuda a trazer harmonia.",
       "Sintetizador e prático, que reúne ideias e as coloca em ação.",
       "Curioso, que investiga novos caminhos.",
-      "Autoritário e centralizador, que decide tudo sozinho sem consultar ninguém.",
+      "Autoritário e centralizador, que decide tudo sozinho sem consultar ninguém."
     ],
     resposta: 3,
-    explicacao: "A apostila destaca como características de líderes em potencial: curioso, mediador, sintetizador, prático e proponente. O autoritarismo centralizador não é sinal de liderança cristã, mas seu oposto.",
+    explicacao: "O material destaca como características de líderes em potencial: curioso, mediador, sintetizador, prático e proponente. O autoritarismo centralizador não é sinal de liderança cristã, mas seu oposto.",
     referencia: "MB3 — Grupo de Oração (Líderes em potencial)"
   },
 
   {
-    id: "gr-23", modulo: "grupo", tema: "Condução da Reunião", essencial: false,
+    id: "gr-23", modulo: "grupo", tema: "Grupo de Perseverança", essencial: false,
     pergunta: "Como o líder do Grupo de Perseverança deve lidar com um assunto controverso levantado pelo grupo?",
     opcoes: [
       "Improvisar uma resposta pessoal, mesmo sem conhecer a doutrina, para não parecer inseguro.",
       "Proibir qualquer pergunta dos participantes.",
       "Responder com ironia para encerrar o assunto.",
-      "Apoiar-se na doutrina da Igreja; se não a conhece, sugerir adiar a questão e buscar a resposta correta depois.",
+      "Apoiar-se na doutrina da Igreja; se não a conhece, sugerir adiar a questão e buscar a resposta correta depois."
     ],
     resposta: 3,
     explicacao: "O líder nunca deve inventar respostas. Assuntos controversos devem ser apoiados na doutrina da Igreja; desconhecendo-a, adia-se a questão para responder corretamente depois.",
@@ -1288,13 +1288,13 @@ window.BANCO_PERGUNTAS = [
   },
 
   {
-    id: "gr-24", modulo: "grupo", tema: "Condução da Reunião", essencial: false,
+    id: "gr-24", modulo: "grupo", tema: "Grupo de Perseverança", essencial: false,
     pergunta: "Diante do silêncio dos participantes durante a partilha, qual deve ser a atitude do líder?",
     opcoes: [
       "Não temer as pausas: as pessoas precisam de tempo para pensar e o silêncio pode ser fértil.",
       "Pressionar os mais tímidos até que respondam.",
       "Encerrar o grupo imediatamente por falta de participação.",
-      "Preencher todo o silêncio falando sem parar.",
+      "Preencher todo o silêncio falando sem parar."
     ],
     resposta: 0,
     explicacao: "O líder não deve temer os silêncios: as pausas dão tempo para pensar e podem ser mais proveitosas do que uma discussão apressada.",
@@ -1302,13 +1302,13 @@ window.BANCO_PERGUNTAS = [
   },
 
   {
-    id: "gr-25", modulo: "grupo", tema: "Condução da Reunião", essencial: false,
+    id: "gr-25", modulo: "grupo", tema: "Grupo de Perseverança", essencial: false,
     pergunta: "Qual é a melhor maneira de motivar todos os participantes a contribuir no grupo?",
     opcoes: [
       "O líder falar sozinho durante a maior parte do tempo.",
       "O líder constranger publicamente quem não participa.",
       "O líder ignorar quem costuma ficar calado.",
-      "O líder atuar como condutor, e não como professor: acolher as contribuições, fazer perguntas acessíveis e chamar os membros pelo nome.",
+      "O líder atuar como condutor, e não como professor: acolher as contribuições, fazer perguntas acessíveis e chamar os membros pelo nome."
     ],
     resposta: 3,
     explicacao: "O papel do líder é o de condutor, não de professor. Ele deve estar atento aos que ainda não contribuíram e dirigir-lhes perguntas fáceis, chamando-os pelo nome, sem constrangimento.",
@@ -1316,17 +1316,17 @@ window.BANCO_PERGUNTAS = [
   },
 
   {
-    id: "gr-26", modulo: "grupo", tema: "Elementos da Reunião", essencial: false,
-    pergunta: "Sobre a oração em línguas na Reunião de Oração, é correto afirmar:",
+    id: "gr-26", modulo: "grupo", tema: "Condução da Reunião", essencial: false,
+    pergunta: "Na condução da Reunião de Oração, o que são os “sucedentes”?",
     opcoes: [
-      "É sempre sinal de falta de maturidade espiritual.",
-      "Só pode ser feita por sacerdotes.",
-      "Edifica quem ora e, quando houver mensagem pública em línguas, precisa ser interpretada para a edificação de todos (1 Cor 14,5.13).",
-      "Deve ser proibida, pois não é um dom para os dias de hoje.",
+      "O louvor e a animação inicial que preparam a assembleia.",
+      "Os testemunhos e avisos finais, que vêm depois da oração conduzida pelo dirigente.",
+      "A oração conduzida pelo dirigente no momento central.",
+      "O conjunto de cânticos executados pelo ministério de música."
     ],
-    resposta: 2,
-    explicacao: "A oração em línguas edifica pessoalmente o orante e pode ser derramada sobre a assembleia. Se houver mensagem pública em línguas, deve ser interpretada, para que a comunidade receba edificação (1 Cor 14,5.13).",
-    referencia: "MB3 — Grupo de Oração (Elementos da Reunião de Oração)"
+    resposta: 1,
+    explicacao: "Na condução da Reunião de Oração, os sucedentes são os testemunhos e avisos que vêm depois da oração conduzida pelo dirigente.",
+    referencia: "MB3 — Grupo de Oração (Preparação e condução)"
   },
 
   {
@@ -1359,12 +1359,12 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "or-01", modulo: "oracao", tema: "O que é oração", essencial: true,
-    pergunta: "Como a apostila de Vida de Oração define a oração?",
+    pergunta: "Como o módulo de Vida de Oração define a oração?",
     opcoes: [
       "Uma técnica de relaxamento para aliviar o estresse.",
       "Comunicação com Deus: um diálogo de uma relação viva e pessoal, em que o orante fala a Deus e Ele responde.",
       "Um estado de transe em que a pessoa perde a consciência.",
-      "A repetição mecânica de fórmulas para cumprir uma obrigação.",
+      "A repetição mecânica de fórmulas para cumprir uma obrigação."
     ],
     resposta: 1,
     explicacao: "A oração é comunicação com Deus, diálogo de uma relação viva e pessoal: o orante fala a Deus e Ele responde; Ele fala ao orante e este responde adequadamente.",
@@ -1373,12 +1373,12 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "or-02", modulo: "oracao", tema: "O que é oração", essencial: true,
-    pergunta: "Qual é o duplo fundamento da oração apresentado na apostila?",
+    pergunta: "Qual é o duplo fundamento da oração apresentado no módulo?",
     opcoes: [
       "Na ordem da criação, o fiel é autossuficiente; na ordem da graça, é servo.",
       "A oração depende apenas do esforço psicológico humano.",
       "Na ordem da criação, o fiel é dependente; na ordem da graça, é filho.",
-      "Na ordem da natureza, o fiel é senhor; na ordem da graça, é juiz.",
+      "Na ordem da natureza, o fiel é senhor; na ordem da graça, é juiz."
     ],
     resposta: 2,
     explicacao: "O fundamento da oração é duplo: na ordem da criação, o fiel é dependente de Deus; na ordem da graça, é filho adotivo, chamado a chamá-Lo de Pai.",
@@ -1401,12 +1401,12 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "or-04", modulo: "oracao", tema: "O que é oração", essencial: false,
-    pergunta: "Complete o pensamento de Santa Teresinha citado na apostila: “A oração é um impulso do coração, é um simples olhar lançado ao céu...”",
+    pergunta: "Complete o pensamento de Santa Teresinha citado no módulo: “A oração é um impulso do coração, é um simples olhar lançado ao céu...”",
     opcoes: [
       "“...uma prática reservada aos religiosos contemplativos.”",
       "“...uma fórmula que deve ser repetida sem distração.”",
       "“...um esforço intelectual para compreender os mistérios divinos.”",
-      "“...um grito de reconhecimento e amor no meio da provação ou no meio da alegria.”",
+      "“...um grito de reconhecimento e amor no meio da provação ou no meio da alegria.”"
     ],
     resposta: 3,
     explicacao: "Santa Teresinha do Menino Jesus ensina que a oração é um impulso do coração, um simples olhar lançado ao céu, um grito de reconhecimento e amor no meio da provação ou da alegria.",
@@ -1415,12 +1415,12 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "or-05", modulo: "oracao", tema: "O que é oração", essencial: false,
-    pergunta: "Segundo Santa Teresa d'Ávila, citada na apostila, oração é:",
+    pergunta: "Segundo Santa Teresa d’Ávila, citada no módulo, oração é:",
     opcoes: [
       "“tratar de amizade, estando muitas vezes a sós, com quem sabemos que nos ama”.",
       "“um dever que basta cumprir com pontualidade”.",
       "“um combate contra as próprias emoções”.",
-      "“a leitura de muitos livros espirituais”.",
+      "“a leitura de muitos livros espirituais”."
     ],
     resposta: 0,
     explicacao: "Santa Teresa define a oração como tratar de amizade com Deus: estar a sós com quem sabemos que nos ama. A oração é encontro de amor, não obrigação árida.",
@@ -1429,12 +1429,12 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "or-06", modulo: "oracao", tema: "O que é oração", essencial: false,
-    pergunta: "Por que a apostila diz que a relação com o Senhor deve ser “paternal e não patronal”?",
+    pergunta: "Por que a relação com o Senhor deve ser “paternal e não patronal”?",
     opcoes: [
       "Porque não é preciso obedecer a Deus.",
       "Porque Deus está distante e indiferente às nossas necessidades.",
       "Porque a oração deve ser feita apenas por padres.",
-      "Porque Deus é um Pai amoroso e misericordioso, e não um patrão interesseiro que só cobra resultados.",
+      "Porque Deus é um Pai amoroso e misericordioso, e não um patrão interesseiro que só cobra resultados."
     ],
     resposta: 3,
     explicacao: "A oração é relacionamento filial: Deus é Pai, revelado por Jesus e comunicado pelo Espírito. Ele não é um patrão que exige desempenho, mas um Pai que ama e cuida.",
@@ -1457,12 +1457,12 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "or-08", modulo: "oracao", tema: "Caminho da oração", essencial: true,
-    pergunta: "Segundo a apostila, qual é o único caminho da oração cristã?",
+    pergunta: "Segundo o módulo, qual é o único caminho da oração cristã?",
     opcoes: [
       "A natureza, de onde tudo se origina.",
       "Cristo: a oração cristã só tem acesso ao Pai se for feita “em nome de Jesus”, no Espírito Santo.",
       "Apenas a meditação silenciosa, sem qualquer referência a Jesus.",
-      "A oração do Antigo Testamento, que dispensa a mediação de Cristo.",
+      "A oração do Antigo Testamento, que dispensa a mediação de Cristo."
     ],
     resposta: 1,
     explicacao: "“Não existe outro caminho da oração cristã senão Cristo.” A santa humanidade de Jesus é o caminho pelo qual o Espírito Santo nos ensina a orar ao Pai (CIC 2664).",
@@ -1471,15 +1471,15 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "or-09", modulo: "oracao", tema: "Formas de oração", essencial: true,
-    pergunta: "Qual lista apresenta formas/tipos de oração estudados na apostila?",
+    pergunta: "Qual lista apresenta formas de oração estudadas no módulo?",
     opcoes: [
       "Louvor, ação de graças, adoração, oração em línguas, escuta, súplica, entrega, intercessão e oração de cura.",
       "Somente o terço e a novena.",
       "Apenas a oração em línguas e a profecia.",
-      "Apenas a leitura da Bíblia e o jejum.",
+      "Apenas a leitura da Bíblia e o jejum."
     ],
     resposta: 0,
-    explicacao: "A apostila apresenta nove tipos de oração: louvor, ação de graças, adoração, oração em línguas, escuta, súplica, entrega, intercessão e cura. Todos podem ser vividos pessoalmente e na assembleia.",
+    explicacao: "O módulo apresenta nove formas de oração: louvor, ação de graças, adoração, oração em línguas, escuta, súplica, entrega, intercessão e cura. Todas podem ser vividas pessoalmente e na assembleia.",
     referencia: "MB4 — Vida de Oração (As formas de oração)"
   },
 
@@ -1529,10 +1529,10 @@ window.BANCO_PERGUNTAS = [
     id: "or-13", modulo: "oracao", tema: "Formas de oração", essencial: false,
     pergunta: "Sobre a oração em línguas, como forma de oração, é correto afirmar:",
     opcoes: [
-      "É uma oração inútil, que deve ser evitada.",
-      "É uma técnica aprendida em cursos de dicção.",
-      "Só pode ser usada em momentos de tristeza.",
-      "É um dom de Deus, expressão de louvor que sai do coração e vai além das palavras humanas; pode abrir o coração à escuta da palavra profética e permanece muitas vezes nos momentos de dificuldade.",
+      "É uma oração penitencial, reservada aos momentos de arrependimento.",
+      "É uma técnica humana que se aprende com treino e repetição.",
+      "É um dom reservado à oração privada, sem valor na assembleia.",
+      "É um dom de Deus, expressão de louvor que sai do coração e vai além das palavras humanas; pode abrir o coração à escuta da palavra profética e permanece muitas vezes nos momentos de dificuldade."
     ],
     resposta: 3,
     explicacao: "O cântico em línguas é uma expressão de louvor, dom de Deus: sai do coração e supera as palavras humanas; em assembleia, pode abrir os corações à escuta da palavra profética.",
@@ -1597,12 +1597,12 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "or-18", modulo: "oracao", tema: "Caminho da oração", essencial: false,
-    pergunta: "Por que a oração ao Pai é o modelo da oração cristã?",
+    pergunta: "Por que a oração cristã é filial e tem a marca da confiança?",
     opcoes: [
       "Porque Jesus nos ensina a chamar Deus de Pai e a rezar com confiança filial, como no Pai Nosso (Mt 6,9; Lc 11,2).",
       "Porque a oração ao Pai dispensa o Espírito Santo.",
       "Porque a oração cristã deve ser feita apenas ao Pai, sem referência a Jesus.",
-      "Porque o Pai é uma força impessoal.",
+      "Porque o Pai é uma força impessoal."
     ],
     resposta: 0,
     explicacao: "A oração cristã é filial: pelo Espírito recebemos a possibilidade de chamar Deus de “Abba, Pai” (Rm 8,15; Gl 4,6). Jesus ensina-nos o Pai Nosso como oração modelo.",
@@ -1616,10 +1616,10 @@ window.BANCO_PERGUNTAS = [
       "Jesus só orava quando estava cercado de multidões.",
       "Jesus orava frequentemente, retirando-se para lugares desertos (Mc 1,35; Lc 5,16) e buscando o Pai antes das decisões importantes.",
       "Jesus não orava, pois era Deus.",
-      "Jesus orava apenas uma vez por ano, em Jerusalém.",
+      "Jesus orava apenas uma vez por ano, em Jerusalém."
     ],
     resposta: 1,
-    explicacao: "Jesus viveu unido ao Pai durante toda a sua existência terrestre: retirava-se para rezar, passava noites em oração e buscava o Pai antes de decisões decisivas, como a escolha dos Doze (Lc 6,12-13).",
+    explicacao: "Jesus viveu unido ao Pai durante toda a sua existência terrestre: retirava-se para rezar, passava noites em oração e buscava o Pai antes das decisões importantes, como a escolha dos Doze (Lc 6,12-13).",
     referencia: "MB4 — Vida de Oração (O caminho da oração)"
   },
 
@@ -1658,7 +1658,7 @@ window.BANCO_PERGUNTAS = [
       "Orar somente quando se sente emoção.",
       "“Orai sem cessar” (1 Ts 5,17): a oração não é apenas um momento, mas uma vida inteira vivida na presença de Deus, alimentada pela Palavra, pelos sacramentos e pela caridade.",
       "Rezar apenas em momentos de crise.",
-      "Depositar a oração em um horário isolado do domingo e viver o resto da semana sem Deus.",
+      "Reservar a oração a um horário isolado do domingo e viver o resto da semana sem Deus."
     ],
     resposta: 1,
     explicacao: "A vida de oração é uma atitude permanente: viver na presença de Deus, transformando trabalho, relações e decisões em diálogo com Ele, sustentados pela Palavra e pelos sacramentos.",
@@ -1681,26 +1681,26 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "or-24", modulo: "oracao", tema: "Vida de oração", essencial: false,
-    pergunta: "Qual prática abaixo ajuda a alimentar a vida de oração?",
+    pergunta: "Segundo o módulo, o que a oração vivida com fidelidade produz na vida do fiel?",
     opcoes: [
-      "Rezar somente em línguas, sem nunca escutar a Palavra.",
-      "A leitura orante da Palavra (lectio divina), a Eucaristia, a oração pessoal diária e a oração comunitária.",
-      "Ocupar a mente com muitas atividades para não pensar em Deus.",
-      "Apenas assistir a vídeos religiosos.",
+      "Apenas emoções passageiras, sem efeitos duradouros nas atitudes.",
+      "O isolamento do fiel em relação à comunidade e à missão.",
+      "Transforma a vida: gera caridade, discernimento, paz e coragem para a missão.",
+      "Garantia de prosperidade material e de ausência de provações."
     ],
-    resposta: 1,
-    explicacao: "A vida de oração é alimentada pela Palavra de Deus (leitura orante), pela Eucaristia e demais sacramentos, pela oração pessoal fiel e pela oração comunitária, além do silêncio e do serviço.",
+    resposta: 2,
+    explicacao: "A oração feita com fidelidade não se reduz a um momento isolado: transforma a vida, gerando caridade, discernimento, paz e coragem para a missão.",
     referencia: "MB4 — Vida de Oração (A vida de oração)"
   },
 
   {
     id: "or-25", modulo: "oracao", tema: "Proposta de vida de oração", essencial: true,
-    pergunta: "Qual é a meta da proposta de vida de oração apresentada pela apostila?",
+    pergunta: "Qual é a meta da proposta de vida de oração apresentada pelo módulo?",
     opcoes: [
       "Ser amigo de Deus: viver em intimidade e confiança com Ele, como Jesus nos revelou (Jo 15,15).",
       "Ter experiências místicas extraordinárias todos os dias.",
       "Cumprir um número fixo de orações para obter recompensas.",
-      "Separar-se da comunidade para rezar sozinho.",
+      "Separar-se da comunidade para rezar sozinho."
     ],
     resposta: 0,
     explicacao: "A proposta de vida de oração é “ser amigo de Deus”: construir uma relação de intimidade e amizade com Ele, organizando a vida com meios concretos de oração, fidelidade e vida comunitária.",
@@ -1711,10 +1711,10 @@ window.BANCO_PERGUNTAS = [
     id: "or-26", modulo: "oracao", tema: "Oração do Senhor", essencial: false,
     pergunta: "Na oração do Pai Nosso, qual é a ordem das petições?",
     opcoes: [
-      "Pedimos apenas bens materiais.",
-      "Pedimos exclusivamente a condenação dos inimigos.",
+      "Primeiro pedimos o perdão dos pecados; depois o pão de cada dia e, por último, a glória do Pai.",
+      "Pedimos apenas o necessário para a vida presente, pois o Pai Nosso não contém petições voltadas à glória de Deus.",
       "Primeiro as petições voltadas para a glória do Pai (o nome santificado, o Reino, a sua vontade); depois pedimos o necessário para a vida: o pão, o perdão e a proteção na tentação.",
-      "Primeiro pedimos o pão, o perdão e a proteção; depois a glória de Deus.",
+      "Primeiro pedimos o pão, o perdão e a proteção; depois a glória de Deus."
     ],
     resposta: 2,
     explicacao: "No Pai Nosso, as primeiras petições dizem respeito ao Pai (nome, Reino, vontade) e só depois pedimos o pão de cada dia, o perdão e a libertação da tentação e do mal (Mt 6,9-13).",
@@ -1779,12 +1779,12 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "ca-05", modulo: "carismas", tema: "Dons infusos e efusos", essencial: true,
-    pergunta: "Quantos são os carismas efusos estudados na apostila e quais são eles?",
+    pergunta: "Quantos são os carismas efusos estudados no módulo e quais são eles?",
     opcoes: [
       "São sete: sabedoria, entendimento, conselho, fortaleza, ciência, piedade e temor de Deus.",
       "São três: profecia, cura e línguas.",
       "São nove: línguas, profecia, interpretação, palavra de ciência, palavra de sabedoria, discernimento dos espíritos, cura, fé e milagres (cf. 1 Cor 12,8-10).",
-      "São dez: os nove carismas mais o dízimo.",
+      "São dez: os nove carismas mais o dízimo."
     ],
     resposta: 2,
     explicacao: "São nove os carismas efusos estudados: línguas, profecia e interpretação; palavra de ciência e palavra de sabedoria; discernimento dos espíritos; cura; fé; milagres. Os sete dons listados na outra opção são os dons infusos do Espírito Santo.",
@@ -1792,17 +1792,17 @@ window.BANCO_PERGUNTAS = [
   },
 
   {
-    id: "ca-06", modulo: "carismas", tema: "Dons infusos e efusos", essencial: false,
-    pergunta: "Qual das listas abaixo corresponde aos carismas mencionados em 1 Cor 12,8-10?",
+    id: "ca-06", modulo: "carismas", tema: "Interpretação das línguas", essencial: false,
+    pergunta: "Quais são os três tipos de interpretação das línguas apresentados no módulo?",
     opcoes: [
-      "Batismo, confirmação, eucaristia, penitência, unção, ordem e matrimônio.",
-      "Palavra de sabedoria, palavra de ciência, fé, cura, milagres, profecia, discernimento dos espíritos, línguas e interpretação.",
-      "Sabedoria, entendimento, conselho, fortaleza, ciência, piedade e temor de Deus.",
-      "Amor, alegria, paz, paciência, bondade, fidelidade, mansidão, domínio próprio.",
+      "Interpretação literal, alegórica e moral, conforme o sentido da Escritura.",
+      "Interpretação verdadeira (vem do Espírito Santo), não interpretação (origem humana) e falsa interpretação (influenciada pelo demônio).",
+      "Interpretação privada, comunitária e litúrgica, conforme o momento da oração.",
+      "Interpretação traduzida, simultânea e resumida, conforme o tamanho da mensagem."
     ],
     resposta: 1,
-    explicacao: "1 Cor 12,8-10 lista os nove carismas: palavra de sabedoria, palavra de ciência, fé, cura, milagres, profecia, discernimento dos espíritos, línguas e interpretação.",
-    referencia: "MB5 — Carismas, Dons do Espírito (Carismas)"
+    explicacao: "Conforme o dom de profecia, a interpretação é verdadeira quando vem do Espírito Santo; há também a não interpretação, quando as palavras têm origem na mente humana, e a falsa interpretação, influenciada pelo demônio.",
+    referencia: "MB5 — Carismas, Dons do Espírito (Interpretação das línguas)"
   },
 
   {
@@ -1812,10 +1812,10 @@ window.BANCO_PERGUNTAS = [
       "Ler, escrever e traduzir em línguas.",
       "Louvar, pregar e ensinar em línguas.",
       "Profetizar, curar e interpretar.",
-      "Orar, falar e cantar em línguas.",
+      "Orar, falar e cantar em línguas."
     ],
     resposta: 3,
-    explicacao: "A apostila estuda as três modalidades do carisma da variedade das línguas: o orar, o falar e o cantar em línguas.",
+    explicacao: "O módulo estuda as três modalidades do carisma da variedade das línguas: o orar, o falar e o cantar em línguas.",
     referencia: "MB5 — Carismas, Dons do Espírito (O dom das línguas)"
   },
 
@@ -1924,10 +1924,10 @@ window.BANCO_PERGUNTAS = [
       "Porque a interpretação é sempre uma mensagem longa e detalhada.",
       "Porque a tradução substitui palavras de uma língua pelas de outra, enquanto a interpretação capta o sentido da mensagem sob a unção do Espírito.",
       "Porque a interpretação não tem nenhuma relação com a mensagem em línguas.",
-      "Porque a tradução só pode ser feita por sacerdotes.",
+      "Porque a tradução só pode ser feita por sacerdotes."
     ],
     resposta: 1,
-    explicacao: "A tradução entende cada palavra e a reescreve em outro idioma. A interpretação das línguas é um impulso espiritual que capta o sentido da mensagem e o comunica de forma concisa, para edificação da comunidade.",
+    explicacao: "A tradução substitui palavras de uma língua pelas de outra. A interpretação das línguas é um impulso espiritual que capta o sentido da mensagem e o comunica de forma clara e condizente, para edificação da comunidade.",
     referencia: "MB5 — Carismas, Dons do Espírito (Interpretação das línguas)"
   },
 
@@ -1938,24 +1938,24 @@ window.BANCO_PERGUNTAS = [
       "Somente por meio de um tradutor oficial da diocese.",
       "Apenas por escrito e com aprovação do bispo no momento.",
       "Pode vir pela mesma pessoa ou por outra, de forma direta (como uma palavra profética) ou indireta (visualização, recordação de versículos ou fatos).",
-      "Nunca ocorre em assembleia.",
+      "Nunca ocorre em assembleia."
     ],
     resposta: 2,
-    explicacao: "A interpretação pode vir pela mesma pessoa que falou em línguas ou por outra, de modo direto ou indireto, após a mensagem em línguas e o silêncio de escuta. Deve ser concisa e clara.",
+    explicacao: "A interpretação pode vir pela mesma pessoa que falou em línguas ou por outra, de modo direto ou indireto, após a mensagem em línguas e o silêncio de escuta. Deve ser clara e condizente.",
     referencia: "MB5 — Carismas, Dons do Espírito (Interpretação das línguas)"
   },
 
   {
     id: "ca-17", modulo: "carismas", tema: "Interpretação das línguas", essencial: false,
-    pergunta: "Segundo 1 Cor 14, o falar, o orar ou o cantar em línguas só se tornam mensagem profética para a assembleia quando:",
+    pergunta: "Na interpretação das línguas, quando várias pessoas recebem a mesma interpretação da mensagem ouvida, o que se deve fazer?",
     opcoes: [
-      "são repetidos três vezes.",
-      "o dirigente autoriza previamente.",
-      "há interpretação.",
-      "a assembleia grita muito.",
+      "Dizer “Eu confirmo”, como também se faz na profecia.",
+      "Pedir que a mensagem em línguas seja repetida antes da interpretação.",
+      "Guardar silêncio até que apenas uma pessoa confirme a interpretação.",
+      "Procurar um tradutor oficial para conferir a mensagem."
     ],
-    resposta: 2,
-    explicacao: "“Tanto o falar como o orar e o cantar em línguas só se tornam mensagem profética quando houver interpretação” (1 Cor 14,5.13).",
+    resposta: 0,
+    explicacao: "Como na profecia, por vezes várias pessoas recebem a mesma interpretação da mensagem ouvida; nesse caso, deve-se dizer “Eu confirmo”.",
     referencia: "MB5 — Carismas, Dons do Espírito (Interpretação das línguas)"
   },
 
@@ -2031,15 +2031,15 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "ca-23", modulo: "carismas", tema: "Palavra de sabedoria", essencial: false,
-    pergunta: "Segundo a apostila, quais são os três tipos de sabedoria?",
+    pergunta: "Segundo o módulo, quais são os três tipos de sabedoria?",
     opcoes: [
       "Sabedoria científica, filosófica e artística.",
       "Sabedoria antiga, medieval e moderna.",
       "Sabedoria infantil, adulta e madura.",
-      "Sabedoria humana (adquirida pelo esforço), diabólica (terrena, egoísta — Tg 3,14-15) e divina (dom do Espírito).",
+      "Sabedoria humana (adquirida pelo esforço), diabólica (terrena, egoísta — Tg 3,14-15) e divina (dom do Espírito)."
     ],
     resposta: 3,
-    explicacao: "A apostila distingue: sabedoria humana, adquirida pelo esforço e pela ciência; sabedoria diabólica, terrena e egoísta (Tg 3,14-15); e sabedoria divina, dom do Espírito Santo.",
+    explicacao: "O módulo distingue: sabedoria humana, adquirida pelo esforço e pela ciência; sabedoria diabólica, terrena e egoísta (Tg 3,14-15); e sabedoria divina, dom do Espírito Santo.",
     referencia: "MB5 — Carismas, Dons do Espírito (Palavra de sabedoria)"
   },
 
@@ -2073,12 +2073,12 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "ca-26", modulo: "carismas", tema: "Discernimento dos espíritos", essencial: false,
-    pergunta: "Quais são os três tipos de discernimento apresentados na apostila?",
+    pergunta: "Quais são os três tipos de discernimento apresentados no módulo?",
     opcoes: [
       "Natural, sobrenatural e diabólico.",
       "Reflexivo (bom senso), doutrinal (Escritura, Tradição e doutrina) e carismático (1 Cor 12,10).",
       "Físico, emocional e espiritual.",
-      "Pessoal, comunitário e litúrgico.",
+      "Pessoal, comunitário e litúrgico."
     ],
     resposta: 1,
     explicacao: "O discernimento reflexivo usa a inteligência, a experiência e o estudo; o doutrinal se apoia na Escritura, na Tradição e no Magistério; o carismático é a capacidade dada pelo Espírito de distinguir interiormente qual espírito está agindo. Os três se completam.",
@@ -2302,7 +2302,7 @@ window.BANCO_PERGUNTAS = [
       "Apresentou a Igreja como mistério, comunhão e Povo de Deus missionário, em diálogo com o mundo contemporâneo.",
       "Abriu a Igreja para a Reforma Protestante, negando os sacramentos.",
       "Condenou formalmente os leigos à passividade.",
-      "Definiu o dogma da infabilidade papal.",
+      "Definiu o dogma da infalibilidade papal."
     ],
     resposta: 0,
     explicacao: "O Vaticano II (Lumen Gentium, Gaudium et Spes, Ad Gentes, entre outros) renovou a eclesiologia, a liturgia, o ecumenismo e a missão, apresentando a Igreja como mistério, comunhão e Povo de Deus a caminho.",
@@ -2325,15 +2325,15 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "ig-12", modulo: "igreja", tema: "Igreja primitiva", essencial: false,
-    pergunta: "Quais eram as marcas da primeira comunidade cristã descritas em At 2,42-47?",
+    pergunta: "Segundo At 2,42-47, como os primeiros cristãos viviam a partilha dos bens e a vida comum?",
     opcoes: [
-      "Perseverança na doutrina dos apóstolos, na comunhão fraterna, na fração do pão e nas orações, com tudo em comum e alegria.",
-      "Isolamento total do mundo e rejeição de qualquer convivência.",
-      "Riqueza, poder político e privilégios sociais.",
-      "Culto apenas individual, sem vida comunitária.",
+      "Vendiam propriedades e bens e os repartiam conforme a necessidade de cada um; partiam o pão em casa com alegria e simplicidade de coração, louvando a Deus.",
+      "Guardavam todos os bens em segredo, para que ninguém soubesse de sua generosidade.",
+      "Viviam isolados do povo e evitavam qualquer refeição em comum.",
+      "Aceitavam somente pessoas ricas, capazes de sustentar a comunidade."
     ],
     resposta: 0,
-    explicacao: "A primeira comunidade perseverava no ensino dos apóstolos, na comunhão, na fração do pão e nas orações; partilhava os bens e vivia com alegria e simplicidade de coração.",
+    explicacao: "At 2,44-47 mostra que os primeiros cristãos colocavam os bens em comum, repartindo-os conforme as necessidades, e viviam com alegria, simplicidade de coração e louvor a Deus, com a simpatia de todo o povo.",
     referencia: "MB6 — Igreja (Visão histórica da Igreja)"
   },
 
@@ -2386,10 +2386,10 @@ window.BANCO_PERGUNTAS = [
       "A abolição do celibato sacerdotal.",
       "A criação dos grupos de oração carismáticos.",
       "A tradução da Bíblia para o latim.",
-      "A infabilidade do Papa quando fala “ex cathedra” em matéria de fé e moral.",
+      "A infalibilidade do Papa quando fala “ex cathedra” em matéria de fé e moral."
     ],
     resposta: 3,
-    explicacao: "O Vaticano I definiu o primado de jurisdição do Papa e sua infabilidade quando ensina solenemente (ex cathedra) em matéria de fé e costumes.",
+    explicacao: "O Vaticano I definiu o primado de jurisdição do Papa e sua infalibilidade quando ensina solenemente (ex cathedra) em matéria de fé e moral.",
     referencia: "MB6 — Igreja (Visão histórica da Igreja)"
   },
 
@@ -2428,10 +2428,10 @@ window.BANCO_PERGUNTAS = [
       "É um chefe político escolhido pelos bispos a cada eleição.",
       "É um representante honorífico sem autoridade de ensino.",
       "É apenas o bispo da diocese de Roma, sem relação com as demais dioceses.",
-      "É o Bispo de Roma, sucessor de Pedro, princípio de unidade e sinal visível da comunhão da Igreja, com primado de jurisdição sobre toda a Igreja.",
+      "É o Bispo de Roma, sucessor de Pedro, princípio de unidade e sinal visível da comunhão da Igreja, com primado de jurisdição sobre toda a Igreja."
     ],
     resposta: 3,
-    explicacao: "O Papa é o Bispo de Roma, sucessor de Pedro, princípio e fundamento visível da unidade da Igreja. Recebeu o primado de jurisdição e, quando fala ex cathedra em fé e costumes, goza da infabilidade.",
+    explicacao: "O Papa é o Bispo de Roma, sucessor de Pedro, princípio e fundamento visível da unidade da Igreja. Recebeu o primado de jurisdição e, quando fala ex cathedra em matéria de fé e moral, goza da infalibilidade.",
     referencia: "MB6 — Igreja (Estrutura e organização da Igreja)"
   },
 
@@ -2511,8 +2511,8 @@ window.BANCO_PERGUNTAS = [
     opcoes: [
       "Completar a graça do Batismo e confirmar o cristão com a força do Espírito Santo para o testemunho e a missão.",
       "Substituir o Batismo recebido na infância.",
-      "Preparar para o sacramento do Matrimônio exclusivamente.",
-      "Perdoar os pecados cometidos depois do Batismo.",
+      "Preparar exclusivamente para o sacramento do Matrimônio.",
+      "Perdoar os pecados cometidos depois do Batismo."
     ],
     resposta: 0,
     explicacao: "A Confirmação (Crisma) completa a graça batismal e fortalece o cristão com o Espírito Santo para viver o testemunho da fé e assumir a missão (CIC 1285).",
@@ -2535,15 +2535,15 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "ig-27", modulo: "igreja", tema: "Leigo comprometido", essencial: false,
-    pergunta: "Qual documento de João Paulo II trata da vocação e missão dos leigos na Igreja e no mundo, destacada na apostila de Igreja?",
+    pergunta: "Qual é a mensagem central da exortação Christifideles Laici (1988) sobre os leigos?",
     opcoes: [
-      "Fides et Ratio (1998).",
-      "Christifideles Laici (1988).",
-      "Rerum Novarum (1891).",
-      "Humanae Vitae (1968).",
+      "Os leigos devem limitar-se a tarefas internas da paróquia, sem presença no mundo.",
+      "Os leigos são chamados à santidade e a uma missão no mundo, atuando como protagonistas da evangelização e da transformação das realidades temporais.",
+      "A vida cristã dos leigos depende apenas dos sacerdotes e religiosos.",
+      "Os leigos só podem evangelizar depois de abandonar a vida profissional."
     ],
     resposta: 1,
-    explicacao: "A exortação apostólica Christifideles Laici (1988) apresenta a vocação dos leigos à santidade e sua missão no mundo, como protagonistas da evangelização e da transformação das realidades temporais.",
+    explicacao: "Christifideles Laici (1988) apresenta a vocação dos leigos à santidade e sua missão no mundo, como protagonistas da evangelização e da transformação das realidades temporais.",
     referencia: "MB6 — Igreja (O leigo comprometido)"
   },
 
@@ -2605,12 +2605,12 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "fh1-04", modulo: "fh1", tema: "Quem é o homem?", essencial: false,
-    pergunta: "O que a criação de Eva como companheira de Adão (Gn 2,18) revela sobre o ser humano?",
+    pergunta: "O que a criação de Eva como companheira de Adão (Gn 2,18-22) revela sobre o ser humano?",
     opcoes: [
       "Que o homem foi feito para viver isolado.",
       "Que a mulher é inferior ao homem.",
       "Que o homem é um ser relacional: “Não é bom que o homem esteja só”; foi feito para a comunhão com Deus, consigo mesmo, com os outros e com a criação.",
-      "Que as relações humanas são apenas uma necessidade social, sem valor espiritual.",
+      "Que as relações humanas são apenas uma necessidade social, sem valor espiritual."
     ],
     resposta: 2,
     explicacao: "O ser humano é feito para a relação: com Deus, consigo mesmo, com o próximo e com a criação. A solidão não corresponde ao projeto de Deus para o homem.",
@@ -2638,10 +2638,10 @@ window.BANCO_PERGUNTAS = [
       "A união com Deus, vivida já nesta terra pela graça e plena na vida eterna.",
       "Apenas o bem-estar psicológico, sem dimensão espiritual.",
       "A busca exclusiva de riqueza e sucesso material.",
-      "A autossuficiência, vivendo sem depender de ninguém.",
+      "A autossuficiência, vivendo sem depender de ninguém."
     ],
     resposta: 0,
-    explicacao: "Deus criou o homem para a comunhão com Ele. Santo Agostinho resume: “Fizeste-nos para ti, Senhor, e o nosso coração está inquieto enquanto não repousa em ti” (Confissões I,1).",
+    explicacao: "Deus criou o homem para a comunhão com Ele, para a felicidade e a vida eterna; a união com Deus é vivida já nesta terra pela graça e se torna plena na vida eterna.",
     referencia: "FH1 — A vocação do homem à união com Deus"
   },
 
@@ -2661,15 +2661,15 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "fh1-08", modulo: "fh1", tema: "Vocação à união com Deus", essencial: false,
-    pergunta: "Quais meios alimentam a união com Deus na vida cotidiana?",
+    pergunta: "Além da oração, da Palavra e dos sacramentos, qual atitude concreta alimenta a união com Deus na vida cotidiana?",
     opcoes: [
       "O afastamento da comunidade e do serviço ao próximo.",
       "O acúmulo de bens materiais.",
       "Apenas experiências emocionais isoladas.",
-      "A oração, a Palavra, os sacramentos (sobretudo a Eucaristia) e a caridade.",
+      "A caridade — o amor a Deus e aos irmãos, vivido também no serviço aos pobres."
     ],
     resposta: 3,
-    explicacao: "A união com Deus é alimentada pela oração, pela Palavra, pelos sacramentos e pela caridade. É uma relação viva que se expressa em todos os âmbitos da vida.",
+    explicacao: "A união com Deus é alimentada pela oração, pela Palavra, pelos sacramentos e pela caridade. É uma relação viva que se expressa em todos os âmbitos da vida, sobretudo no amor concreto aos irmãos.",
     referencia: "FH1 — A vocação do homem à união com Deus"
   },
 
@@ -2759,15 +2759,15 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "fh1-15", modulo: "fh1", tema: "O homem novo em Cristo", essencial: false,
-    pergunta: "A conversão, segundo a Formação Humana, é:",
+    pergunta: "Por que a conversão, segundo a Formação Humana, dura a vida inteira?",
     opcoes: [
-      "Um processo contínuo de despojar-se do homem velho e revestir-se do homem novo, que dura a vida inteira.",
-      "Uma emoção passageira de um encontro.",
-      "Um esforço exclusivamente humano, sem graça de Deus.",
-      "Um evento único, que dispensa o crescimento posterior.",
+      "Porque a maturidade cristã é um caminho diário de cura interior, crescimento na graça e nas virtudes, que só termina na união plena com Deus.",
+      "Porque Deus demora a perdoar os pecados cometidos.",
+      "Porque a graça só é dada aos que se esforçam sozinhos, sem oração.",
+      "Porque depois do Batismo o cristão não precisa mais se converter."
     ],
     resposta: 0,
-    explicacao: "A conversão não é um fato isolado, mas um caminho: todos os dias somos chamados a renunciar ao homem velho, curar as feridas e crescer na graça e nas virtudes.",
+    explicacao: "A conversão não é um fato isolado, mas um caminho que dura a vida inteira: todos os dias somos chamados a renunciar ao homem velho, curar as feridas e crescer na graça e nas virtudes.",
     referencia: "FH1 — O homem novo em Cristo"
   },
 
@@ -2777,11 +2777,11 @@ window.BANCO_PERGUNTAS = [
     opcoes: [
       "Alguém que se esconde para não ser questionado.",
       "Um juiz implacável que condena a todos.",
-      "Sal da terra e luz do mundo, transformando o ambiente em que vive pelo testemunho e pelo amor.",
-      "Uma pessoa indiferente às necessidades dos outros.",
+      "Testemunha de Cristo no mundo, transformando o ambiente em que vive pelo amor e pelo serviço.",
+      "Uma pessoa indiferente às necessidades dos outros."
     ],
     resposta: 2,
-    explicacao: "O homem novo não guarda a graça para si: torna-se sal e luz (Mt 5,13-16), levando a presença de Cristo ao trabalho, à família, à sociedade e à cultura.",
+    explicacao: "O homem novo não guarda a graça para si: torna-se sal da terra e luz do mundo (Mt 5,13-16), levando a presença de Cristo ao trabalho, à família, à sociedade e à cultura.",
     referencia: "FH1 — O homem novo em Cristo"
   },
 
@@ -2902,9 +2902,9 @@ window.BANCO_PERGUNTAS = [
     pergunta: "Qual é o mandamento novo de Jesus que fundamenta a vida fraterna?",
     opcoes: [
       "“Não julgueis, para não serdes julgados” (Mt 7,1).",
-      "“Cumpri todas as tradições dos antigos” (cf. Mc 7,8).",
+      "“O sábado foi feito para o homem, e não o homem para o sábado” (Mc 2,27).",
       "“Amai os vossos inimigos e rezai pelos que vos perseguem” (Mt 5,44), como único mandamento.",
-      "“Dou-vos um mandamento novo: que vos ameis uns aos outros; assim como eu vos amei, que também vos ameis uns aos outros” (Jo 13,34-35).",
+      "“Dou-vos um mandamento novo: que vos ameis uns aos outros; assim como eu vos amei, que também vos ameis uns aos outros” (Jo 13,34-35)."
     ],
     resposta: 3,
     explicacao: "O mandamento novo de Jesus é o amor mútuo segundo o seu próprio modo de amar. É pelo amor que os discípulos serão reconhecidos (Jo 13,34-35).",
@@ -2913,16 +2913,16 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "fh2-02", modulo: "fh2", tema: "Vida Fraterna", essencial: true,
-    pergunta: "Como era descrita a comunidade primitiva de Jerusalém?",
+    pergunta: "Como Lucas descreve a unidade e a partilha de bens da comunidade de Jerusalém em At 4,32-35?",
     opcoes: [
-      "“A multidão dos fiéis era um só coração e uma só alma” (At 4,32), perseverando na doutrina dos apóstolos, na comunhão, na fração do pão e nas orações.",
-      "Uma comunidade dividida por grupos rivais.",
-      "Um grupo que se reunia apenas uma vez por ano.",
-      "Um grupo isolado, sem partilha de bens.",
+      "A multidão dos fiéis era um só coração e uma só alma, e ninguém considerava exclusiva sua nenhuma das coisas que possuía; tudo era posto em comum.",
+      "Os fiéis viviam separados em grupos rivais, cada um cuidando apenas dos próprios bens.",
+      "A comunidade se reunia apenas uma vez por ano e não partilhava os bens.",
+      "Os apóstolos proibiram qualquer forma de ajuda material entre os irmãos."
     ],
     resposta: 0,
-    explicacao: "A comunidade de Jerusalém (At 2,42-47; 4,32-35) é o modelo da vida fraterna: um só coração e uma só alma, partilha dos bens, oração e ensino dos apóstolos.",
-    referencia: "FH2 — Vida Fraterna"
+    explicacao: "Em At 4,32-35, a comunidade de Jerusalém aparece como modelo de vida fraterna: um só coração e uma só alma, partilha dos bens conforme as necessidades de cada um e testemunho da ressurreição de Jesus.",
+    referencia: "FH2 — Vida Fraterna (At 4,32-35)"
   },
 
   {
@@ -3041,10 +3041,10 @@ window.BANCO_PERGUNTAS = [
     id: "fh2-11", modulo: "fh2", tema: "Ética e moral na vida fraterna", essencial: false,
     pergunta: "O que é a consciência moral e como deve ser vivida?",
     opcoes: [
-      "É a voz interior que aplica a lei moral aos casos concretos; deve ser formada, educada e iluminada pela verdade (CIC 1778-1782).",
+      "É o juízo da razão que aplica a lei moral aos casos concretos; deve ser formada, educada e iluminada pela verdade (CIC 1778-1782).",
       "É um sentimento passageiro que não precisa de formação.",
       "É o conjunto de opiniões da maioria das pessoas.",
-      "É um tribunal que condena sem apelo; por isso deve ser ignorada.",
+      "É um tribunal que condena sem apelo; por isso deve ser ignorada."
     ],
     resposta: 0,
     explicacao: "A consciência moral é o juízo da razão que aplica a lei moral aos casos concretos. Precisa ser formada pela educação, pela Palavra, pela doutrina da Igreja e pela oração, para agir com reta intenção.",
@@ -3165,15 +3165,15 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "fh2-20", modulo: "fh2", tema: "Caridade na vida fraterna", essencial: false,
-    pergunta: "A caridade cristã é apenas um sentimento?",
+    pergunta: "A caridade cristã se reduz a um sentimento ou se traduz em obras concretas?",
     opcoes: [
-      "Não, mas se limita a palavras bonitas.",
-      "Sim: basta sentir algo bom pelas pessoas.",
-      "Sim: é uma emoção que não pode ser vivida no cotidiano.",
-      "Não: é o amor de Deus derramado em nossos corações pelo Espírito (Rm 5,5), que se traduz em ação concreta e fidelidade no amor a Deus e aos irmãos.",
+      "Reduz-se a um sentimento, pois basta desejar o bem sem agir.",
+      "Traduz-se em obras concretas: “a fé sem obras é morta” (Tg 2,14-17); começa em casa, na comunidade e no Grupo de Oração, e se abre aos necessitados.",
+      "É apenas um dever exterior, sem amor interior.",
+      "Depende apenas do temperamento de cada pessoa."
     ],
-    resposta: 3,
-    explicacao: "A caridade é ação concreta: “A fé sem obras é morta” (Tg 2,14-17). Ela começa em casa, na comunidade e no Grupo de Oração, e se abre aos necessitados.",
+    resposta: 1,
+    explicacao: "A caridade não é apenas sentimento: ela se traduz em ação concreta e fidelidade no amor a Deus e aos irmãos. “A fé sem obras é morta” (Tg 2,14-17).",
     referencia: "FH2 — Caridade na vida fraterna"
   },
 
@@ -3251,10 +3251,10 @@ window.BANCO_PERGUNTAS = [
     id: "re-04", modulo: "retiros", tema: "Encontro com Deus", essencial: false,
     pergunta: "Qual palavra de Jesus ilustra as renúncias necessárias no seguimento de Cristo?",
     opcoes: [
-      "“Tudo me é permitido” (1 Cor 6,12).",
+      "“Vinde a mim todos vós que estais cansados” (Mt 11,28).",
       "“Quem quiser salvar a sua vida, perdê-la-á; mas quem perder a sua vida por minha causa, salvá-la-á” (Mt 16,25; Mc 8,35).",
       "“O sábado foi feito para o homem” (Mc 2,27).",
-      "“Ai dos que riem agora” (Lc 6,25).",
+      "“Ai dos que riem agora” (Lc 6,25)."
     ],
     resposta: 1,
     explicacao: "Seguir Cristo exige renúncias: deixar tudo o que impede o Reino (Mc 8,35). O paradoxo evangélico é que somente quem perde a própria vida por Cristo a encontra em plenitude.",
@@ -3263,15 +3263,15 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "re-05", modulo: "retiros", tema: "Encontro com Deus", essencial: false,
-    pergunta: "Qual afirmativa sobre o amor de Deus é verdadeira?",
+    pergunta: "Segundo o Encontro com Deus, o que cura a imagem distorcida de Deus?",
     opcoes: [
-      "Deus é um juiz indiferente, preocupado apenas em punir.",
-      "Deus é amor (1 Jo 4,8), ama-nos sem condições e nos amou primeiro; aceitar esse amor cura a imagem distorcida de Deus.",
-      "O amor de Deus depende dos nossos méritos e do nosso desempenho religioso.",
-      "Deus só ama quem é perfeito e nunca erra.",
+      "O cumprimento rigoroso de regras e penitências que tornam a pessoa digna do amor de Deus.",
+      "A imagem de Deus como juiz indiferente, que pune todos os erros.",
+      "A aceitação de que Deus só ama quem é perfeito e nunca erra.",
+      "A experiência de que Deus é amor (1 Jo 4,8) e nos ama sem condições, gratuitamente; aceitar esse amor cura a imagem distorcida de Deus."
     ],
-    resposta: 1,
-    explicacao: "“Deus é amor” (1 Jo 4,8) e nos amou primeiro (1 Jo 4,19). A experiência desse amor é a base de toda a vida cristã e o remédio para imagens feridas de Deus.",
+    resposta: 3,
+    explicacao: "Deus é amor (1 Jo 4,8): ama sem condições e gratuitamente. A experiência desse amor é a base de toda a vida cristã e o remédio para imagens feridas de Deus.",
     referencia: "Encontro com Deus — O amor de Deus"
   },
 
@@ -3291,16 +3291,16 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "re-07", modulo: "retiros", tema: "Encontro com Deus", essencial: true,
-    pergunta: "Quais são as dimensões do amor humano apresentadas no Encontro com Deus?",
+    pergunta: "Segundo o Encontro com Deus, quais são as três dimensões do amor humano (Mt 22,37-39)?",
     opcoes: [
-      "Amar a Deus, amar a si mesmo de modo saudável e amar ao próximo (Mt 22,37-39), nas dimensões de eros, philia e ágape.",
+      "Amar a Deus e ao próximo, desprezando o cuidado consigo mesmo.",
+      "Amar a Deus, amar a si mesmo de modo saudável e amar ao próximo (Mt 22,37-39).",
       "Amar apenas quando há emoção e reciprocidade.",
-      "Amar somente os pobres e afastar-se dos familiares.",
-      "Amar apenas os que nos amam.",
+      "Amar somente os pobres e afastar-se dos próprios familiares."
     ],
-    resposta: 0,
-    explicacao: "O Encontro com Deus apresenta as dimensões do amor: a Deus, a si mesmo e ao próximo (Mt 22,37-39). O amor humano — eros, philia e ágape — é assumido e purificado pela caridade.",
-    referencia: "Encontro com Deus — Dimensões do amor humano"
+    resposta: 1,
+    explicacao: "O Encontro com Deus apresenta as dimensões do amor humano à luz de Mt 22,37-39: amar a Deus, amar a si mesmo de modo saudável e amar ao próximo.",
+    referencia: "Encontro com Deus — Dimensões do amor humano (Mt 22,37-39)"
   },
 
   {
@@ -3347,15 +3347,15 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "re-11", modulo: "retiros", tema: "Encontro comigo mesmo", essencial: false,
-    pergunta: "Qual psicólogo é citado na apostila de Formação Humana com a hierarquia das necessidades?",
+    pergunta: "Qual psicólogo é citado no Encontro comigo mesmo com a hierarquia das necessidades?",
     opcoes: [
       "Abraham Maslow.",
       "Carl Jung.",
       "Sigmund Freud.",
-      "Jean Piaget.",
+      "Jean Piaget."
     ],
     resposta: 0,
-    explicacao: "Maslow apresentou a hierarquia das necessidades: fisiológicas, segurança, afeto/pertença e estima, autorrealização. A apostila lembra que Deus é quem plenifica as carências mais profundas do coração.",
+    explicacao: "Maslow apresentou a hierarquia das necessidades: fisiológicas, segurança, afeto/pertença e estima, autorrealização. O Encontro lembra que Deus é quem plenifica as carências mais profundas do coração.",
     referencia: "Encontro comigo mesmo — Necessidades e carências (Maslow)"
   },
 
@@ -3571,32 +3571,19 @@ window.BANCO_PERGUNTAS = [
     referencia: "FH1 — Quem é o homem? (Jo 1,14)"
   },
 
-  {
-    id: "fh1-27", modulo: "fh1", tema: "Iluminando a mente", essencial: true,
-    pergunta: "Qual exortação de São Paulo, em Rm 12,2, orienta a renovação da mente?",
-    opcoes: [
-      "“Conformai-vos às mentalidades do mundo presente.”",
-      "“Não vos conformeis com este mundo, mas transformai-vos pela renovação da mente, para discernirdes qual é a vontade de Deus.”",
-      "“Guardai a mente fechada a qualquer novo aprendizado.”",
-      "“Basta seguir a opinião da maioria para acertar.”"
-    ],
-    resposta: 1,
-    explicacao: "Rm 12,2 mostra que a mente iluminada não se deixa moldar pelo “espírito do mundo”, mas é transformada para discernir a vontade de Deus: o que é bom, agradável e perfeito.",
-    referencia: "FH1 — Iluminando a mente (Rm 12,2)"
-  },
 
   {
     id: "fh1-28", modulo: "fh1", tema: "O homem novo em Cristo", essencial: true,
-    pergunta: "O que expressa a afirmação de São Paulo: “Já não sou eu que vivo, é Cristo que vive em mim” (Gl 2,20)?",
+    pergunta: "Segundo a Formação Humana 1, o que significa “revestir-se de Cristo” (Gl 3,27)?",
     opcoes: [
-      "Que o cristão deixa de ter identidade própria e vontade.",
-      "Que a vida cristã dispensa a graça e o esforço pessoal.",
-      "Que Cristo substitui o homem, que não precisa mais decidir nada.",
-      "Que o homem novo vive pela fé em Cristo e deixa que Ele viva e reine em sua vida."
+      "Apenas usar símbolos religiosos e participar de procissões.",
+      "Ser incorporado a Cristo pelo Batismo e deixar que Ele se torne o centro da vida, vivendo como nova criatura.",
+      "Cumprir regras exteriores sem mudança interior.",
+      "Imitar Cristo apenas nas ocasiões fáceis."
     ],
-    resposta: 3,
-    explicacao: "O homem novo não perde a própria personalidade: é transformado pela graça e vive pela fé em Cristo, deixando que Ele seja o centro de sua vida (Gl 2,20).",
-    referencia: "FH1 — O homem novo em Cristo (Gl 2,20)"
+    resposta: 1,
+    explicacao: "Pelo Batismo, o cristão se reveste de Cristo (Gl 3,27): a graça o transforma em nova criatura e o chama a deixar que Cristo viva e reine em sua vida (Gl 2,20).",
+    referencia: "FH1 — O homem novo em Cristo"
   },
 
   {
@@ -3604,42 +3591,29 @@ window.BANCO_PERGUNTAS = [
     pergunta: "Segundo a Formação Humana 1, o que coopera para a iluminação da mente?",
     opcoes: [
       "Apenas a experiência pessoal, sem estudo nem doutrina.",
-      "O estudo, a leitura, a formação doutrinal e a vida de oração, pois a fé e a razão não se opõem.",
+      "O estudo, a leitura, a formação doutrinal e a vida de oração.",
       "Somente o sentimento religioso, evitando perguntas e reflexão.",
       "O afastamento de todo conhecimento humano para evitar dúvidas."
     ],
     resposta: 1,
-    explicacao: "A fé e a razão caminham juntas (Fides et Ratio): o estudo, a leitura, a formação doutrinal e a oração cooperam para uma mente iluminada pela verdade.",
-    referencia: "FH1 — Iluminando a mente (Fides et Ratio)"
+    explicacao: "A mente é iluminada quando se alimenta da verdade: o estudo, a leitura, a formação doutrinal e a oração cooperam para uma fé madura e para discernir a vontade de Deus.",
+    referencia: "FH1 — Iluminando a mente"
   },
 
   {
-    id: "fh1-30", modulo: "fh1", tema: "O homem novo em Cristo", essencial: true,
-    pergunta: "Quais frutos do Espírito (Gl 5,22-23) o homem novo é chamado a assumir?",
+    id: "fh1-30", modulo: "fh1", tema: "Vocação à união com Deus", essencial: true,
+    pergunta: "Segundo a Formação Humana 1, qual é o vínculo que une o homem a Deus e aos irmãos?",
     opcoes: [
-      "Riqueza, prestígio, poder e influência.",
-      "Medo, tristeza, isolamento e desconfiança.",
-      "Amor, alegria, paz, paciência, benignidade, bondade, fidelidade, mansidão e domínio próprio.",
-      "Orgulho, competitividade, impaciência e inveja."
+      "O medo do castigo.",
+      "O amor: ele é o vínculo que une o homem a Deus e aos irmãos.",
+      "O cumprimento exterior de regras sem caridade.",
+      "A busca de bens materiais e de reconhecimento."
     ],
-    resposta: 2,
-    explicacao: "O homem novo deixa-se conduzir pelo Espírito e produz seus frutos (Gl 5,22-23), que se tornam sinais concretos da vida nova em Cristo.",
-    referencia: "FH1 — O homem novo em Cristo (Gl 5,22-23)"
-  },
-
-  {
-    id: "fh1-31", modulo: "fh1", tema: "Vocação à união com Deus", essencial: true,
-    pergunta: "Para que Deus criou o ser humano, segundo a Formação Humana 1?",
-    opcoes: [
-      "Para a comunhão com Ele, a felicidade e a vida eterna — não para a frustração.",
-      "Para viver isolado dos outros e de Deus.",
-      "Para acumular bens e buscar apenas realizações materiais.",
-      "Para uma vida sem sentido, entregue ao acaso."
-    ],
-    resposta: 0,
-    explicacao: "Deus não criou o homem para a frustração, mas para a comunhão com Ele, para a felicidade e a vida eterna; essa vocação se vive já nesta terra pela graça.",
+    resposta: 1,
+    explicacao: "A vocação à união com Deus se realiza pelo amor, que une o homem a Deus e aos irmãos; o homem novo vive essa caridade e manifesta os frutos do Espírito (Gl 5,22-23).",
     referencia: "FH1 — A vocação do homem à união com Deus"
   },
+
 
   {
     id: "fh1-32", modulo: "fh1", tema: "Iluminando a mente", essencial: false,
@@ -3659,16 +3633,16 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "fh2-23", modulo: "fh2", tema: "Vida Fraterna", essencial: true,
-    pergunta: "Segundo At 2,42, em que a comunidade primitiva perseverava?",
+    pergunta: "Segundo a Vivência 1, quais são os cinco eixos da vida comunitária a partir de At 2,42?",
     opcoes: [
-      "Apenas em reuniões sociais e refeições.",
-      "No ensino dos apóstolos, na comunhão fraterna, na fração do pão e nas orações.",
-      "Na busca de privilégios e cargos dentro da comunidade.",
-      "Em práticas individuais, sem vida comunitária."
+      "Oração, jejum, esmola, peregrinação e martírio.",
+      "Perseverança, doutrina dos apóstolos, reuniões em comum, fração do pão e oração.",
+      "Perseverança, doutrina dos apóstolos, partilha dos carismas, canto em línguas e missão.",
+      "Koinonia, martyrion, diaconia, caridade e profecia."
     ],
     resposta: 1,
-    explicacao: "A comunidade primitiva é modelo de vida fraterna: perseverava no ensino dos apóstolos, na comunhão, na fração do pão e nas orações (At 2,42), tendo “um só coração e uma só alma”.",
-    referencia: "FH2 — Vida Fraterna (At 2,42)"
+    explicacao: "A Vivência 1 apresenta cinco eixos da vida comunitária a partir de At 2,42: perseverança (fidelidade), doutrina dos apóstolos (formação), reuniões em comum (comunhão de bens), fração do pão (Eucaristia) e oração. A comunidade primitiva é modelo de vida fraterna.",
+    referencia: "FH2 — Vida Fraterna (At 2,42 — eixos da vida comunitária)"
   },
 
   {
@@ -3687,16 +3661,16 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "fh2-25", modulo: "fh2", tema: "Afetividade na vida fraterna", essencial: false,
-    pergunta: "Qual atitude demonstra limites e relacionamentos sadios na vida afetiva?",
+    pergunta: "O que caracteriza a maturidade afetiva na vida fraterna, segundo a Vivência 2A?",
     opcoes: [
       "Anular a própria vontade para agradar sempre ao outro.",
-      "Controlar a vida e as escolhas do outro por ciúme.",
       "Depender totalmente da aprovação alheia para ser feliz.",
-      "Saber dizer “não”, estabelecer vínculos livres e responsáveis, respeitar a liberdade do outro e evitar dependências afetivas e possessividade."
+      "A liberdade afetiva de amar segundo a própria vocação, sem possessividade nem compensações afetivas: a pessoa segura de sua identidade quer o bem do outro, ama sem possuir e respeita a liberdade do próximo.",
+      "Controlar a vida e as escolhas do outro por ciúme, para garantir o amor."
     ],
-    resposta: 3,
-    explicacao: "Relações sadias exigem liberdade e responsabilidade. Saber dizer “não” e respeitar a liberdade do outro evita dependências afetivas e possessividade.",
-    referencia: "FH2 — Afetividade na vida fraterna (limites e relacionamentos sadios)"
+    resposta: 2,
+    explicacao: "A maturidade afetiva é a liberdade de amar de acordo com a própria vocação, sem precisar de compensações afetivas: a pessoa deseja ser sinal límpido do amor de Deus, não usurpa nem possui, mas quer o bem do outro.",
+    referencia: "FH2 — Afetividade na vida fraterna (maturidade afetiva)"
   },
 
   {
@@ -3771,16 +3745,16 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "fh2-31", modulo: "fh2", tema: "Ética e moral na vida fraterna", essencial: false,
-    pergunta: "Qual afirmação sobre a liberdade cristã está de acordo com a Formação Humana 2?",
+    pergunta: "Segundo a Formação Humana 2 (Gl 5,13), como o cristão é chamado a viver a liberdade?",
     opcoes: [
-      "A liberdade cresce no amor e na verdade; é a capacidade de escolher o bem com responsabilidade, e não um pretexto para o mal.",
-      "Liberdade é fazer tudo o que se quer, sem consequências nem responsabilidade.",
-      "O cristão não tem liberdade, pois deve obedecer a regras.",
-      "A liberdade depende apenas das circunstâncias externas."
+      "Como pretexto para fazer tudo o que se quer, sem consequências nem responsabilidade.",
+      "Afastando-se dos irmãos para não ter obrigações.",
+      "Pela caridade, colocando-se a serviço uns dos outros, pois a liberdade não deve servir de pretexto para a carne.",
+      "Cumprindo regras exteriores por medo, sem amor nem responsabilidade."
     ],
-    resposta: 0,
-    explicacao: "A moral cristã é uma moral da liberdade responsável: a liberdade é a capacidade de escolher entre o bem e o mal, com responsabilidade, e cresce no amor e na verdade.",
-    referencia: "FH2 — Ética e moral na vida fraterna (liberdade)"
+    resposta: 2,
+    explicacao: "Chamados à liberdade, não devemos usá-la como pretexto para a carne, mas, pela caridade, colocar-nos a serviço uns dos outros (Gl 5,13). A liberdade cristã cresce no amor e na verdade e se vive com responsabilidade.",
+    referencia: "FH2 — Ética e moral na vida fraterna (Gl 5,13)"
   },
 
   {
@@ -3789,7 +3763,7 @@ window.BANCO_PERGUNTAS = [
     opcoes: [
       "Afastando-se do mundo e das realidades temporais.",
       "Deixando a transformação da sociedade apenas aos governantes.",
-      "Como sal e luz no mundo: família, trabalho, escola, política, meios de comunicação e redes sociais.",
+      "Vivendo a fé nos ambientes cotidianos — família, trabalho, escola, política, meios de comunicação e redes sociais — santificando as realidades temporais e testemunhando o Evangelho.",
       "Vivendo a fé apenas no interior da igreja, sem relação com a vida pública."
     ],
     resposta: 2,
@@ -3851,7 +3825,7 @@ window.BANCO_PERGUNTAS = [
       "Um sentimento passageiro sem relação com o comportamento."
     ],
     resposta: 1,
-    explicacao: "Motivação é a causa de determinado tipo de conduta: não existe comportamento sem motivo. Existem motivações conscientes e inconscientes, saudáveis e doentias; o amor é o motivo mais elevado e transformador.",
+    explicacao: "Motivação é a causa de determinado tipo de conduta: não existe comportamento sem motivo. Existem motivações conscientes e inconscientes, saudáveis e doentias, e a qualidade dos motivos importa muito.",
     referencia: "Encontro comigo mesmo — Motivação"
   },
 
@@ -3884,17 +3858,17 @@ window.BANCO_PERGUNTAS = [
   },
 
   {
-    id: "re-31", modulo: "retiros", tema: "Encontro com os outros", essencial: false,
-    pergunta: "Qual atitude NÃO corresponde à “linguagem dos sentimentos” ensinada no Encontro com os outros?",
+    id: "re-31", modulo: "retiros", tema: "Autoimagem e autoestima", essencial: false,
+    pergunta: "Qual é a diferença entre autoimagem e autoestima no Encontro comigo mesmo?",
     opcoes: [
-      "Nomear os próprios sentimentos e necessidades.",
-      "Comunicar o que se sente sem agredir o outro.",
-      "Explodir de raiva e acusar o outro para impor o que sente.",
-      "Falar a verdade no amor (Ef 4,15)."
+      "A autoimagem é o conceito que a pessoa faz de si mesma; a autoestima está ligada ao valor que ela se atribui e à avaliação que faz de si.",
+      "A autoimagem é o valor que os outros nos dão; a autoestima é a imagem que os outros fazem de nós.",
+      "Autoimagem e autoestima são sinônimos e não se influenciam mutuamente.",
+      "A autoimagem depende apenas do corpo; a autoestima depende apenas do dinheiro."
     ],
-    resposta: 2,
-    explicacao: "A linguagem dos sentimentos ensina a nomear o que se sente e comunicá-lo sem agredir, falando a verdade no amor. Explodir e acusar não é comunicação cristã.",
-    referencia: "Encontro com os outros — A linguagem dos sentimentos"
+    resposta: 0,
+    explicacao: "A autoimagem é o conceito que a pessoa faz de si mesma, formado ao longo da vida; a autoestima se liga ao valor que a pessoa se atribui e nasce em boa parte da autoimagem.",
+    referencia: "Encontro comigo mesmo — Autoimagem e autoestima"
   },
 
   {
@@ -4045,7 +4019,7 @@ window.BANCO_PERGUNTAS = [
     opcoes: [
       "O esforço humano é dispensável, pois basta esperar passivamente que Deus faça tudo.",
       "O Espírito Santo só ajuda em momentos extraordinários, cabendo ao cristão cumprir sozinho o restante da caminhada.",
-      "Há um movimento recíproco de harmonia entre o esforço do homem e a graça do Espírito — entre a \"embriaguez do Espírito\" e a sobriedade —, e conhecer a doutrina não basta: é preciso praticá-la (Jo 13,17).",
+      "Há um movimento recíproco de harmonia entre o esforço do homem e a graça do Espírito — entre a “embriaguez do Espírito” e a sobriedade —, e conhecer a doutrina não basta: é preciso praticá-la (Jo 13,17).",
       "A vida no Espírito consiste apenas em compreender corretamente os ensinamentos, sem necessidade de obediência prática."
     ],
     resposta: 2,
@@ -4071,21 +4045,21 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "or-28", modulo: "oracao", tema: "Oração de cura", essencial: true,
-    pergunta: "Segundo o subsídio, qual é a chave da oração de cura e o que ela requer de quem ora?",
+    pergunta: "Segundo o módulo, qual é a chave da oração de cura e o que ela requer de quem ora?",
     opcoes: [
       "O perdão: Deus quer a saúde do corpo, da mente e do espírito e, para rezar por alguém, é preciso primeiro perdoar a todos, buscando o perdão de Deus na Confissão.",
-      "O uso de fórmulas fixas e seguidas de comprovada eficácia, que garantem o resultado independentemente da disposição do orante.",
+      "O uso de fórmulas fixas e repetidas, de comprovada eficácia, que garantem o resultado independentemente da disposição do orante.",
       "O diagnóstico preciso da doença por meios médicos, que o orante deve comunicar na oração a Deus.",
       "A cobrança de uma vida sem pecado como condição para que Deus atenda, sem necessidade de perdão nem de reconciliação."
     ],
     resposta: 0,
-    explicacao: "O subsídio afirma que Deus quer todos curados e que o perdão é chave da cura, pois atinge a raiz de muitas enfermidades; a Confissão obtém o perdão divino, e quem intercede precisa perdoar a todos.",
+    explicacao: "O módulo afirma que Deus quer todos curados e que o perdão é chave da cura, pois atinge a raiz de muitas enfermidades; a Confissão obtém o perdão divino, e quem intercede precisa perdoar a todos.",
     referencia: "MB4 — Oração de cura"
   },
 
   {
     id: "or-29", modulo: "oracao", tema: "Caminho da oração", essencial: false,
-    pergunta: "O que o subsídio apresenta como o caminho mais simples da oração contínua dirigida a Jesus?",
+    pergunta: "O que o módulo apresenta como o caminho mais simples da oração contínua dirigida a Jesus?",
     opcoes: [
       "A repetição de longos discursos preparados com antecedência e palavras eruditas.",
       "A espera passiva de uma emoção extraordinária antes de começar a rezar.",
@@ -4093,13 +4067,13 @@ window.BANCO_PERGUNTAS = [
       "A invocação do santo nome de Jesus, diante do qual todo joelho se dobra no céu, na terra e sob a terra (Fl 2,10)."
     ],
     resposta: 3,
-    explicacao: "A invocação do nome de Jesus é simples e pode manter o coração em oração ao longo do dia; o subsídio recorda ainda que é Jesus quem nos ensina a orar.",
+    explicacao: "A invocação do nome de Jesus é simples e pode manter o coração em oração ao longo do dia; o módulo recorda ainda que é Jesus quem nos ensina a orar.",
     referencia: "MB4 — Oração ao Filho"
   },
 
   {
     id: "or-30", modulo: "oracao", tema: "Formas diferentes de orar", essencial: false,
-    pergunta: "Por que a oração vocal é valorizada na vida cristã, segundo o subsídio?",
+    pergunta: "Por que a oração vocal é valorizada na vida cristã, segundo o módulo?",
     opcoes: [
       "Porque somente com palavras audíveis Deus escuta o orante, desprezando o silêncio do coração.",
       "Porque o ser humano é corpo e espírito e precisa expressar exteriormente seus sentimentos; a oração com palavras corresponde também a uma exigência humana (CIC 2702).",
@@ -4113,7 +4087,7 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "or-31", modulo: "oracao", tema: "Formas diferentes de orar", essencial: false,
-    pergunta: "Qual afirmação distingue corretamente a meditação da contemplação no subsídio?",
+    pergunta: "Qual afirmação distingue corretamente a meditação da contemplação no módulo?",
     opcoes: [
       "A meditação é oração exclusivamente do coração, enquanto a contemplação usa apenas o raciocínio lógico.",
       "A contemplação depende de boas condições de saúde, tempo livre e estabilidade afetiva para acontecer.",
@@ -4158,7 +4132,7 @@ window.BANCO_PERGUNTAS = [
     pergunta: "Por que o jejum é apresentado como necessário ao apostolado e quais frutos traz?",
     opcoes: [
       "Porque torna a pessoa superior aos demais e garante a resposta automática de Deus aos pedidos.",
-      "Porque aprofunda a intimidade com Deus e potencializa a oração, ajudando no domínio dos vícios, no auxílio às virtudes, na disciplina das emoções e na abertura à inspiração do Espírito.",
+      "Porque aprofunda a intimidade com Deus e potencializa a oração, ajudando no domínio dos vícios, no auxílio para alcançar as virtudes, na disciplina das emoções e na abertura à inspiração do Espírito.",
       "Porque substitui os sacramentos e a caridade, consistindo apenas na abstenção de alimentos.",
       "Porque é uma regra puramente dietética, sem relação com a vida espiritual ou moral."
     ],
@@ -4177,7 +4151,7 @@ window.BANCO_PERGUNTAS = [
       "Ressurreição, Ascensão, Pentecostes, Assunção de Nossa Senhora e Coroação de Nossa Senhora."
     ],
     resposta: 2,
-    explicacao: "Os Mistérios Luminosos contemplam a vida pública de Jesus: Batismo no Jordão, Bodas de Caná, anúncio do Reino, Transfiguração e instituição da Eucaristia. Ainda que tenha fisionomia mariana, o Rosário é oração cristológica e quase um compêndio do Evangelho.",
+    explicacao: "Os Mistérios Luminosos contemplam a vida pública de Jesus: Batismo no Jordão, Bodas de Caná, anúncio do Reino, Transfiguração e instituição da Eucaristia.",
     referencia: "MB4 — Mistérios do Rosário"
   },
 
@@ -4208,7 +4182,7 @@ window.BANCO_PERGUNTAS = [
     ],
     resposta: 0,
     explicacao: "Os carismas são graças do Espírito Santo que Ele distribui a cada um como quer (1 Cor 12,11), para utilidade e edificação da Igreja, e não recompensas por méritos pessoais (cf. CIC 799-801).",
-    referencia: "MB5 — Definição de carisma"
+    referencia: "MB5 — Carismas, Dons do Espírito (Carismas)"
   },
 
   {
@@ -4221,8 +4195,8 @@ window.BANCO_PERGUNTAS = [
       "Os infusos são recebidos na iniciação cristã — Batismo e Crisma — e permanecem em ato constante na alma; os efusos manifestam-se pela ação livre do Espírito, para a edificação da comunidade."
     ],
     resposta: 3,
-    explicacao: "Os sete dons infusos acompanham o cristão desde a iniciação cristã, confirmando-se na Crisma; os carismas efusos são manifestações gratuitas e livres do Espírito Santo voltadas ao serviço e à edificação da comunidade.",
-    referencia: "MB5 — Dons infusos e efusos"
+    explicacao: "Os sete dons infusos são recebidos na iniciação cristã e confirmados na Crisma; os carismas efusos são manifestações gratuitas e livres do Espírito Santo voltadas ao serviço e à edificação da comunidade.",
+    referencia: "MB5 — Carismas, Dons do Espírito (Dons infusos e efusos)"
   },
 
   {
@@ -4236,7 +4210,7 @@ window.BANCO_PERGUNTAS = [
     ],
     resposta: 2,
     explicacao: "A piedade produz em nós uma afeição para com Deus, adorando-O com amor sobrenatural, e uma terna afeição para com as pessoas e as coisas divinas; por isso é também chamada dom da oração ou espiritualidade cristã.",
-    referencia: "MB5 — Sete dons do Espírito Santo"
+    referencia: "MB5 — Carismas, Dons do Espírito (Sete dons do Espírito Santo)"
   },
 
   {
@@ -4250,12 +4224,12 @@ window.BANCO_PERGUNTAS = [
     ],
     resposta: 0,
     explicacao: "O dom do conselho ilumina as decisões práticas, ajudando a discernir o verdadeiro do falso e a saber o que convém dizer e fazer nas diversas circunstâncias.",
-    referencia: "MB5 — Dons infusos"
+    referencia: "MB5 — Carismas, Dons do Espírito (Sete dons do Espírito Santo)"
   },
 
   {
     id: "ca-37", modulo: "carismas", tema: "Dons efusos", essencial: true,
-    pergunta: "Como se distribuem os dons efusos nos três grupos apresentados pelo subsídio?",
+    pergunta: "Como se distribuem os dons efusos nos três grupos apresentados no módulo?",
     opcoes: [
       "Inspiração: fé, cura e milagres; Revelação: línguas, profecia e interpretação; Poder: ciência, sabedoria e discernimento.",
       "Inspiração (elocução): línguas, profecia e interpretação; Revelação: ciência, sabedoria e discernimento dos espíritos; Poder: fé, cura e milagres.",
@@ -4264,7 +4238,7 @@ window.BANCO_PERGUNTAS = [
     ],
     resposta: 1,
     explicacao: "Os carismas de inspiração ou elocução dizem respeito à palavra (línguas, profecia, interpretação); os de revelação comunicam luz de Deus (ciência, sabedoria, discernimento); os de poder manifestam sua ação transformadora (fé, cura, milagres).",
-    referencia: "MB5 — Grupos de dons efusos"
+    referencia: "MB5 — Carismas, Dons do Espírito (Dons efusos)"
   },
 
   {
@@ -4278,7 +4252,7 @@ window.BANCO_PERGUNTAS = [
     ],
     resposta: 2,
     explicacao: "A unção da profecia costuma vir de modo insistente, mas nenhuma sensação física prova por si mesma a autenticidade da profecia; é preciso discernimento, docilidade ao Espírito e atenção à Palavra de Deus.",
-    referencia: "MB5 — Profecia"
+    referencia: "MB5 — Carismas, Dons do Espírito (Profecia)"
   },
 
   {
@@ -4292,7 +4266,7 @@ window.BANCO_PERGUNTAS = [
     ],
     resposta: 1,
     explicacao: "A glossolalia edifica espiritualmente quem ora, embora não seja compreendida racionalmente; a xenoglossia é mais rara e tem finalidade missionária, como quando os apóstolos foram entendidos por pessoas de diversas nações em Pentecostes (At 2,6-8).",
-    referencia: "MB5 — Glossolalia e xenoglossia"
+    referencia: "MB5 — Carismas, Dons do Espírito (Dom das línguas)"
   },
 
   {
@@ -4305,8 +4279,8 @@ window.BANCO_PERGUNTAS = [
       "Três tipos: profecias cantadas, profecias escritas e profecias silenciosas."
     ],
     resposta: 0,
-    explicacao: "O subsídio alerta que nem toda manifestação é profecia verdadeira: há mensagens nascidas do sentimento humano, influências demoníacas, acréscimos repetitivos e motivações devocionais pessoais; por isso é necessário discernir.",
-    referencia: "MB5 — Tipos de profecia"
+    explicacao: "O módulo alerta que nem toda manifestação é profecia verdadeira: há mensagens nascidas do sentimento humano, influências demoníacas, acréscimos repetitivos e motivações devocionais pessoais; por isso é necessário discernir.",
+    referencia: "MB5 — Carismas, Dons do Espírito (Tipos de profecia)"
   },
 
   {
@@ -4320,12 +4294,12 @@ window.BANCO_PERGUNTAS = [
     ],
     resposta: 1,
     explicacao: "O módulo distingue três formas de fé: a teologal ou doutrinal (acredita nas verdades reveladas), a fé virtude ou fruto do Espírito (confia na providência) e a carismática ou expectante (certeza íntima de que Deus age aqui e agora).",
-    referencia: "MB5 — Fé carismática"
+    referencia: "MB5 — Carismas, Dons do Espírito (Cura, fé e milagres)"
   },
 
   {
     id: "ca-42", modulo: "carismas", tema: "Discernimento dos espíritos", essencial: false,
-    pergunta: "Por que o discernimento dos espíritos é chamado de \"Pai dos Dons\"?",
+    pergunta: "Por que o discernimento dos espíritos é chamado de “Pai dos Dons”?",
     opcoes: [
       "Porque é o único carisma que produz frutos de santidade e os demais são dispensáveis.",
       "Porque se identifica com o bom senso natural e dispensa a luz da Escritura e da doutrina da Igreja.",
@@ -4334,7 +4308,7 @@ window.BANCO_PERGUNTAS = [
     ],
     resposta: 3,
     explicacao: "O discernimento dos espíritos é precioso para quem exerce um ministério: protege os outros carismas, ajuda a descobrir a vontade de Deus manifesta por meio deles e ilumina o que é de Deus, da natureza humana ou do maligno.",
-    referencia: "MB5 — Discernimento dos espíritos"
+    referencia: "MB5 — Carismas, Dons do Espírito (Discernimento dos espíritos)"
   },
 
   {
@@ -4348,7 +4322,7 @@ window.BANCO_PERGUNTAS = [
     ],
     resposta: 2,
     explicacao: "A palavra de ciência é uma revelação particular e momentânea — uma espécie de diagnóstico de Deus — que pode manifestar-se na oração pessoal, na imposição de mãos e na reunião de oração, tendo por finalidade primeira a cura de lembranças dolorosas.",
-    referencia: "MB5 — Palavra de ciência"
+    referencia: "MB5 — Carismas, Dons do Espírito (Palavra de ciência)"
   },
 
   {
@@ -4362,7 +4336,7 @@ window.BANCO_PERGUNTAS = [
     ],
     resposta: 0,
     explicacao: "A cura é a restauração do equilíbrio e da harmonia do plano de Deus para o ser humano integral; por isso a oração de cura pode abranger o corpo, a alma, a mente e o espírito. Cabe ao Senhor curar segundo a sua vontade (2 Cor 12,9).",
-    referencia: "MB5 — Oração de cura"
+    referencia: "MB5 — Carismas, Dons do Espírito (Oração de cura)"
   },
 
   /* ------------------- Ampliação: Formação Humana 2 ------------------- */
@@ -4559,7 +4533,7 @@ window.BANCO_PERGUNTAS = [
       "A ternura é o desejo de possuir o outro para si, e a caridade conjugal se limita ao cumprimento de deveres exteriores."
     ],
     resposta: 1,
-    explicacao: "A caridade conjugal é iluminada pela graça do matrimônio e reflete a aliança de Cristo com a humanidade. A ternura liberta-se da posse egoísta e procura o bem do outro, mesmo diante dos 'calos' relacionais, sem deixar que o sol se ponha sobre o ressentimento.",
+    explicacao: "A caridade conjugal é iluminada pela graça do matrimônio e reflete a aliança de Cristo com a humanidade. A ternura liberta-se da posse egoísta e procura o bem do outro, mesmo diante dos “calos” relacionais, sem deixar que o sol se ponha sobre o ressentimento.",
     referencia: "FH2 — Caridade na Vida Fraterna"
   },
 
@@ -4567,7 +4541,7 @@ window.BANCO_PERGUNTAS = [
     id: "fh2-47", modulo: "fh2", tema: "Caridade e Missão", essencial: true,
     pergunta: "Na Vivência 5, qual é a relação entre caridade e missão?",
     opcoes: [
-      "Antes do 'ide', o discípulo é chamado a estar com Jesus, que o ama, ensina, cura e envia; a missão nasce desse encontro e o testemunho se dá na caridade, deixando a vida evangelizar mais que as palavras.",
+      "Antes do “ide”, o discípulo é chamado a estar com Jesus, que o ama, ensina, cura e envia; a missão nasce desse encontro e o testemunho se dá na caridade, deixando a vida evangelizar mais que as palavras.",
       "A missão antecede a caridade: primeiro se anunciam verdades e depois, se houver tempo, se ama o próximo.",
       "Sem caridade, a pregação e os dons continuam plenamente fecundos, pois o que importa é a eficácia das ações.",
       "A missão é tarefa exclusiva dos ministros ordenados; o leigo apenas colabora com recursos materiais."
@@ -4709,13 +4683,13 @@ window.BANCO_PERGUNTAS = [
     id: "pf-09", modulo: "processo", tema: "Fase Querigmática", essencial: false,
     pergunta: "Qual é o objetivo da Experiência de Oração?",
     opcoes: [
-      "Proporcionar um encontro pessoal com Jesus por meio do Batismo no Espírito Santo, geralmente em um retiro de fim de semana.",
+      "Proporcionar um encontro pessoal com Jesus por meio do Batismo no Espírito Santo, em um retiro de fim de semana preferencialmente fechado.",
       "Estudar o Catecismo da Igreja Católica em profundidade.",
       "Introduzir os participantes na estrutura do Núcleo de Serviço.",
       "Substituir o Seminário de Vida no Espírito Santo para os que já foram batizados."
     ],
     resposta: 0,
-    explicacao: "A Experiência de Oração é um retiro preferencialmente fechado, com oração, adoração, cenáculos, cura interior e momento mariano, visando a renovação da vida no Espírito.",
+    explicacao: "A Experiência de Oração é um retiro de fim de semana, preferencialmente fechado, com oração, adoração, cenáculos, cura interior e momento mariano, visando à renovação da vida no Espírito.",
     referencia: "Processo Formativo — Fase Querigmática"
   },
 
@@ -4777,7 +4751,7 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "pf-14", modulo: "processo", tema: "Fase Serviço", essencial: true,
-    pergunta: "O que é o conteúdo 'Orientações para o Serviço na RCC'?",
+    pergunta: "O que é o conteúdo “Orientações para o Serviço na RCC”?",
     opcoes: [
       "Um módulo opcional voltado apenas aos bispos e sacerdotes da diocese.",
       "A primeira apostila do Módulo Básico, aplicada antes do SVE.",
@@ -5059,11 +5033,11 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "ff3-16", modulo: "ff3", tema: "Bento XVI e Francisco", essencial: false,
-    pergunta: "Na exortação Gaudete et Exsultate, qual é o ensinamento central do Papa Francisco sobre a santidade?",
+    pergunta: "Na exortação Gaudete et exsultate, qual é o ensinamento central do Papa Francisco sobre a santidade?",
     opcoes: [
       "A santidade é reservada aos sacerdotes, religiosos e religiosas.",
       "A santidade exige abandonar as tarefas cotidianas e retirar-se do mundo.",
-      "Todos são chamados à santidade, vivida com amor nas ocupações de cada dia — a santidade 'ao pé da porta'.",
+      "Todos são chamados à santidade, vivida com amor nas ocupações de cada dia — a santidade “ao pé da porta”.",
       "A santidade depende de grandes obras extraordinárias e de reconhecimento público."
     ],
     resposta: 2,
@@ -5081,21 +5055,21 @@ window.BANCO_PERGUNTAS = [
       "A evangelização no presente e no futuro da América Latina."
     ],
     resposta: 1,
-    explicacao: "Em Aparecida (2007), presidida na abertura por Bento XVI e com o Cardeal Bergoglio na comissão de redação, o tema foi 'Discípulos e missionários de Jesus Cristo, para que nele nossos povos tenham vida'. As demais opções correspondem a Medellín, Santo Domingo e Puebla.",
+    explicacao: "Em Aparecida (2007), aberta por Bento XVI e com o Cardeal Bergoglio na comissão de redação, o tema foi “Discípulos e missionários de Jesus Cristo, para que nele nossos povos tenham vida”. As demais opções correspondem a Medellín, Santo Domingo e Puebla.",
     referencia: "Sagrado Magistério — CELAM"
   },
 
   {
     id: "ff3-18", modulo: "ff3", tema: "Leão XIV", essencial: false,
-    pergunta: "Qual documento do Papa Leão XIV trata da dignidade da pessoa humana no tempo da inteligência artificial?",
+    pergunta: "Qual documento do Papa Leão XIV, em forma de exortação apostólica, é dedicado ao amor aos pobres?",
     opcoes: [
-      "Dilexi te.",
       "In unitate fidei.",
-      "Spes non confundit.",
-      "Magnifica humanitas."
+      "Magnifica humanitas.",
+      "Dilexi te.",
+      "Spes non confundit."
     ],
-    resposta: 3,
-    explicacao: "Magnifica humanitas, encíclica de 2026, reflete sobre a pessoa humana na era da inteligência artificial; Dilexi te trata do amor aos pobres, In unitate fidei recorda os 1700 anos de Niceia e Spes non confundit é a bula de Francisco que convocou o Jubileu da Esperança.",
+    resposta: 2,
+    explicacao: "Dilexi te, exortação apostólica de Leão XIV (4/10/2025), trata do amor aos pobres, retomando um projeto de Francisco; In unitate fidei recorda os 1700 anos de Niceia, Magnifica humanitas é a encíclica sobre a IA e Spes non confundit é a bula de Francisco que convocou o Jubileu da Esperança.",
     referencia: "Sagrado Magistério — Leão XIV"
   },
 
@@ -5205,7 +5179,7 @@ window.BANCO_PERGUNTAS = [
     opcoes: [
       "É um comentário opcional fora da liturgia, que qualquer pessoa pode fazer sem preparação.",
       "Serve para dar avisos da comunidade e substituir a profissão de fé.",
-      "Faz parte da liturgia, atualiza a Palavra proclamada e conduz à Eucaristia; é normalmente feita pelo sacerdote ou diácono.",
+      "Faz parte da liturgia, atualiza a Palavra proclamada e conduz à Eucaristia; é feita pelo sacerdote ou pelo diácono.",
       "É reservada exclusivamente ao bispo diocesano, mesmo quando ausente."
     ],
     resposta: 2,
@@ -5403,7 +5377,7 @@ window.BANCO_PERGUNTAS = [
     opcoes: [
       "Uniformidade imposta por um líder que concentra as decisões e busca glória para si.",
       "Confiança ilusória de que a técnica sozinha dispensa Deus e protege a cidade.",
-      "Dispersão dos povos como castigo imediato por terem rezado antes de começar a obra.",
+      "Confusão das línguas e dispersão dos povos como consequência do orgulho de construir a cidade sem Deus.",
       "Obra precedida e acompanhada pela oração, com decisões comunitárias e proteção dos pobres."
     ],
     resposta: 3,
@@ -5569,7 +5543,7 @@ window.BANCO_PERGUNTAS = [
     id: "mh-14", modulo: "magnifica", tema: "Dignidade Humana", essencial: true,
     pergunta: "Por que, segundo a Magnifica Humanitas, a dignidade humana não pode depender da produtividade ou da utilidade no mundo da inteligência artificial?",
     opcoes: [
-      "Porque cada pessoa é imagem de Deus, criada por amor; sua dignidade é anterior ao Estado e não depende de produzir, ser útil ou funcionar.",
+      "Porque cada pessoa é imagem de Deus simplesmente por existir, não por produzir ou ser útil; sua dignidade é anterior ao Estado, que deve protegê-la e promovê-la.",
       "Porque o Estado concede dignidade apenas aos cidadãos que contribuem para a economia.",
       "Porque o mercado de trabalho distribui a dignidade conforme o desempenho de cada um.",
       "Porque apenas quem domina as ferramentas de inteligência artificial possui direitos."

@@ -19,14 +19,14 @@
 - **Séculos II-V**: crescimento no Império Romano; Padres da Igreja; concílios ecumênicos (Niceia 325, Constantinopla 381, Éfeso 431, Calcedônia 451); definição do cânon e do Credo.
 - **Idade Média**: evangelização dos povos bárbaros, mosteiros, universidades, cisma com o Oriente cristão (1054).
 - **Idade Moderna**: Reforma Protestante (1517), Concílio de Trento (1545-1563), missões na América, na África e na Ásia.
-- **Século XIX**: Concílio Vaticano I (1869-1870): infabilidade do Papa em matéria de fé e moral; desafios da modernidade.
+- **Século XIX**: Concílio Vaticano I (1869-1870): infalibilidade do Papa em matéria de fé e moral; desafios da modernidade.
 - **Século XX**: Igreja em diálogo com o mundo; Concílio Vaticano II (1962-1965), convocado por João XXIII e concluído por Paulo VI; renovação litúrgica, bíblica, ecumênica e missionária. No Brasil, RCC chega em 1969.
 - **Igreja hoje**: caminho sinodal, "Igreja em saída" (Papa Francisco), nova evangelização.
 
 ## 3. Estrutura e organização da Igreja
 - **Igreja particular (diocese)**: presidida pelo bispo, sucessor dos Apóstolos, em comunhão com o Papa; o presbitério (padres) e os diáconos cooperam com ele.
 - **Paróquia**: comunidade de fiéis confiada a um pároco (presbítero), inserida em uma diocese; é lugar ordinário da vida cristã.
-- **Papa**: Bispo de Roma, sucessor de Pedro, princípio de unidade e sinal visível da comunhão da Igreja; possui o primado; quando fala *ex cathedra* em matéria de fé e moral, goza da infabilidade.
+- **Papa**: Bispo de Roma, sucessor de Pedro, princípio de unidade e sinal visível da comunhão da Igreja; possui o primado; quando fala *ex cathedra* em matéria de fé e moral, goza da infalibilidade.
 - **Colégio dos bispos**: unido ao Papa, exerce o magistério e o governo da Igreja; os concílios ecumênicos expressam essa colegialidade.
 - **Santa Sé**: Papa e organismos da Cúria Romana que o auxiliam no governo da Igreja.
 - **Estado de vida dos fiéis**: **leigos** (fiéis batizados que vivem no mundo), **ministros ordenados** (diáconos, presbíteros, bispos) e **consagrados** (religiosos e religiosas); todos participam da única vocação à santidade e da missão da Igreja.
