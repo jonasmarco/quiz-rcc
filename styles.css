@@ -630,6 +630,10 @@ a.marca:hover .marca-icone {
 [data-mod="fh1"]        { --mod-bg: #dcfce7; --mod-fg: #166534; }
 [data-mod="fh2"]        { --mod-bg: #fce7f3; --mod-fg: #9d174d; }
 [data-mod="retiros"]    { --mod-bg: #f5e6d3; --mod-fg: #7c2d12; }
+[data-mod="processo"]   { --mod-bg: #d1fae5; --mod-fg: #065f46; }
+[data-mod="ff3"]        { --mod-bg: #e0e7ff; --mod-fg: #3730a3; }
+[data-mod="missa"]      { --mod-bg: #fef9c3; --mod-fg: #854d0e; }
+[data-mod="magnifica"]  { --mod-bg: #fae8ff; --mod-fg: #86198f; }
 
 .chip {
   display: inline-flex;

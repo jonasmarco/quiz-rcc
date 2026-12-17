@@ -25,7 +25,11 @@
     igreja: "apostilas/06-igreja.html",
     fh1: "apostilas/07-formacao-humana-1.html",
     fh2: "apostilas/08-formacao-humana-2.html",
-    retiros: "apostilas/09-encontros-formacao-humana.html"
+    retiros: "apostilas/09-encontros-formacao-humana.html",
+    processo: "apostilas/10-processo-formativo.html",
+    ff3: "apostilas/11-sagrado-magisterio.html",
+    missa: "apostilas/12-santa-missa.html",
+    magnifica: "apostilas/13-magnifica-humanitas.html"
   };
 
   const TRILHA_ERROS = {

@@ -44,6 +44,12 @@ Além desses, a RCC Brasil trabalha formações específicas por ministério (m�
 | `07-formacao-humana-1.md` | FH1 — Quem é o homem, vocação à união com Deus, homem novo, mente iluminada |
 | `08-formacao-humana-2.md` | FH2 — Vida fraterna, afetividade, ética e moral, sociedade e caridade |
 | `09-encontros-formacao-humana.md` | Retiros clássicos de FH: Encontro com Deus, comigo mesmo, com os outros |
+| `10-processo-formativo.md` | PF — Processo Formativo da RCC (Cartilha RCC): fundamento, três fases e acompanhamento |
+| `11-sagrado-magisterio.md` | FF3 — Sagrado Magistério: Revelação, Tradição, Magistério, Vaticano II e Papas recentes |
+| `12-santa-missa.md` | SM — A Santa Missa: partes, ano litúrgico, Oração Eucarística, Presença Real e milagres |
+| `13-magnifica-humanitas.md` | MH — Magnifica Humanitas (Papa Leão XIV): IA, Doutrina Social e dignidade humana |
+
+> As notas de FH2, Processo Formativo, Sagrado Magistério, Santa Missa e Magnifica Humanitas têm como referência complementar os subsídios públicos de [Alexandre Costa — Formação Continuada](https://agendaparoquial.com.br/alexandrecosta/), sempre em síntese autoral.
 
 > Observação: o quiz é um instrumento de estudo e revisão. Ele não substitui a leitura das apostilas oficiais nem o acompanhamento da equipe de formação da sua diocese.
 

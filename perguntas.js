@@ -64,6 +64,26 @@ window.MODULOS = {
     "sigla": "RET",
     "nome": "Encontros de Formação Humana",
     "curto": "Encontros (Retiros)"
+  },
+  "processo": {
+    "sigla": "PF",
+    "nome": "Processo Formativo (Cartilha RCC)",
+    "curto": "Processo Formativo"
+  },
+  "ff3": {
+    "sigla": "FF3",
+    "nome": "Formação de Formadores 3 — Sagrado Magistério",
+    "curto": "Sagrado Magistério"
+  },
+  "missa": {
+    "sigla": "SM",
+    "nome": "A Santa Missa",
+    "curto": "Santa Missa"
+  },
+  "magnifica": {
+    "sigla": "MH",
+    "nome": "Magnifica Humanitas (Papa Leão XIV)",
+    "curto": "Magnifica Humanitas"
   }
 };
 
@@ -153,6 +173,38 @@ window.TRILHAS = [
     "sigla": "RET",
     "nome": "Encontros de Formação Humana",
     "descricao": "Encontro com Deus, Encontro comigo mesmo e Encontro com os outros."
+  },
+  {
+    "id": "processo",
+    "tipo": "modulo",
+    "moduloId": "processo",
+    "sigla": "PF",
+    "nome": "Processo Formativo (Cartilha RCC)",
+    "descricao": "Fundamento, três fases — querigmática, catequética e serviço —, Grupo de Perseverança e acompanhamento."
+  },
+  {
+    "id": "ff3",
+    "tipo": "modulo",
+    "moduloId": "ff3",
+    "sigla": "FF3",
+    "nome": "Formação de Formadores 3 — Sagrado Magistério",
+    "descricao": "Revelação, Tradição e Magistério, infalibilidade, Concílio Vaticano II, seus documentos e os Papas recentes."
+  },
+  {
+    "id": "missa",
+    "tipo": "modulo",
+    "moduloId": "missa",
+    "sigla": "SM",
+    "nome": "A Santa Missa",
+    "descricao": "Sentido da Missa, Ritos Iniciais, Liturgia da Palavra, Liturgia Eucarística, Presença Real e milagres eucarísticos."
+  },
+  {
+    "id": "magnifica",
+    "tipo": "modulo",
+    "moduloId": "magnifica",
+    "sigla": "MH",
+    "nome": "Magnifica Humanitas (Papa Leão XIV)",
+    "descricao": "Babel e Jerusalém, método da Igreja, Doutrina Social, riscos da inteligência artificial e dignidade humana."
   }
 ];
 
@@ -3857,5 +3909,1701 @@ window.BANCO_PERGUNTAS = [
     resposta: 1,
     explicacao: "Os três retiros — Encontro com Deus, Encontro comigo mesmo e Encontro com os outros — buscam restaurar o ser humano em sua relação com Deus, consigo mesmo e com os irmãos.",
     referencia: "Encontros de Formação Humana — objetivo dos três retiros"
+  },
+
+  /* ------------------- Ampliação: Jesus, Senhor e Mestre (MB2) ------------------- */
+
+  {
+    id: "je-25", modulo: "jesus", tema: "Senhorio de Jesus", essencial: true,
+    pergunta: "Segundo o Módulo Básico 2 e o Credo de Niceia (325), como se professa a identidade de Jesus Cristo?",
+    opcoes: [
+      "Um profeta enviado por Deus, adotado como Filho na ressurreição e inferior ao Pai em natureza.",
+      "Uma criatura excelsa, gerada pelo Pai antes de todos os séculos, mas não igual a Ele em divindade.",
+      "Verdadeiro Deus e verdadeiro homem, gerado pelo Pai e não criado, participando da mesma natureza divina do Pai.",
+      "Um homem justo elevado à dignidade divina por seus méritos, sem existência eterna junto ao Pai."
+    ],
+    resposta: 2,
+    explicacao: "Jesus é confessado verdadeiro Deus e verdadeiro homem; o Concílio de Niceia (325) o proclama gerado, não criado, consubstancial ao Pai. Crer n'Ele implica reconhecer sua divindade (Jo 12,46).",
+    referencia: "MB2 — Natureza de Jesus"
+  },
+
+  {
+    id: "je-26", modulo: "jesus", tema: "Senhorio de Jesus", essencial: false,
+    pergunta: "O que o uso do título \"Senhor\" (Kyrios) no Antigo e no Novo Testamento revela sobre Jesus?",
+    opcoes: [
+      "No Antigo Testamento, Kyrios traduz o nome divino YHWH; no Novo, chamar tanto o Pai quanto o Filho de Senhor evidencia a divindade de Jesus.",
+      "O título era apenas uma forma cortês de tratar mestres judeus, sem relação com a divindade.",
+      "No Novo Testamento, \"Senhor\" designa somente o Pai; Jesus é chamado apenas de Mestre e Profeta.",
+      "O termo pertencia exclusivamente à linguagem jurídica do Império Romano, aplicada a César."
+    ],
+    resposta: 0,
+    explicacao: "No Antigo Testamento, Kyrios corresponde a YHWH, o Senhor; no Novo, o mesmo título é dado ao Pai e ao Filho, manifestando a divindade de Jesus, a quem os discípulos chamam e pregam como Senhor.",
+    referencia: "MB2 — Senhorio de Jesus"
+  },
+
+  {
+    id: "je-27", modulo: "jesus", tema: "Senhorio de Jesus", essencial: false,
+    pergunta: "O que o Módulo Básico 2 ensina sobre a relação de Jesus com a criação?",
+    opcoes: [
+      "Jesus iniciou a criação apenas depois da encarnação, ao instituir a Igreja.",
+      "A criação é obra exclusiva do Pai, sem qualquer participação do Filho.",
+      "O Filho apenas organizou uma matéria pré-existente que não dependia d'Ele.",
+      "O Verbo eterno participou da criação de todas as coisas: nele tudo foi criado (Jo 1,1-3; Cl 1,16)."
+    ],
+    resposta: 3,
+    explicacao: "O prólogo de João e a carta aos Colossenses afirmam que tudo foi feito por meio do Verbo, que estava junto de Deus. A criação é obra da Trindade, e o Filho nela coopera.",
+    referencia: "MB2 — Participação na criação"
+  },
+
+  {
+    id: "je-28", modulo: "jesus", tema: "Encarnação", essencial: true,
+    pergunta: "Segundo o Módulo Básico 2, por que o Verbo se fez carne?",
+    opcoes: [
+      "Somente para manifestar seu poder e receber a adoração dos homens na terra.",
+      "Para salvar-nos e reconciliar-nos com Deus, revelar o amor do Pai, ser modelo de santidade e tornar-nos participantes da natureza divina.",
+      "Para substituir a Antiga Aliança por um conjunto de normas apenas exteriores.",
+      "Para provar que a carne humana é má e que a salvação se dá apenas no plano espiritual."
+    ],
+    resposta: 1,
+    explicacao: "A encarnação tem como fins a salvação e a reconciliação com Deus, a revelação do amor divino, o exemplo de santidade e a participação na natureza divina.",
+    referencia: "MB2 — Encarnação"
+  },
+
+  {
+    id: "je-29", modulo: "jesus", tema: "Ressurreição e Ascensão", essencial: false,
+    pergunta: "Qual afirmação está de acordo com o que o módulo ensina sobre a ressurreição e a ascensão de Jesus?",
+    opcoes: [
+      "Cristo morreu e reviveu para ser Senhor dos mortos e dos vivos; subiu ao Pai e abriu ao homem o acesso à morada de Deus, que por forças naturais não se alcança.",
+      "Após ressuscitar, Jesus permaneceu apenas espiritualmente presente, sem ascender corporalmente ao Pai.",
+      "A ascensão ocorreu no mesmo dia da ressurreição, como simples volta à vida anterior.",
+      "A subida ao céu foi conquistada pelo esforço humano, que assim abriu por si mesmo a casa do Pai."
+    ],
+    resposta: 0,
+    explicacao: "Rm 14,9 confessa Cristo morto e ressuscitado como Senhor dos vivos e dos mortos; após quarenta dias ele subiu ao Pai, abrindo o caminho que somente Ele podia abrir (CIC 661).",
+    referencia: "MB2 — Ressurreição e Ascensão"
+  },
+
+  {
+    id: "je-30", modulo: "jesus", tema: "Redenção", essencial: false,
+    pergunta: "Segundo o material, qual é o fundamento da redenção que Jesus nos traz?",
+    opcoes: [
+      "O cumprimento rigoroso das tradições dos anciãos, que garante o perdão pelos próprios méritos.",
+      "A intercessão dos profetas antigos, que é suficiente para apagar o pecado do mundo.",
+      "O sangue de Jesus: n'Ele temos a redenção, e nenhum outro nome nos foi dado pelo qual devamos ser salvos (At 4,12).",
+      "O esforço pessoal de cada um para se manter distante do mal, sem necessidade de um salvador."
+    ],
+    resposta: 2,
+    explicacao: "A redenção vem pelo sangue de Jesus; a Escritura afirma que só em seu nome há salvação. Ele é também Senhor da Igreja e permanece nela (CIC 669).",
+    referencia: "MB2 — Jesus Redentor"
+  },
+
+  {
+    id: "je-31", modulo: "jesus", tema: "Discipulado", essencial: true,
+    pergunta: "O que significa, segundo o Módulo Básico 2, assumir Jesus como Mestre?",
+    opcoes: [
+      "Apenas admirar seus ensinamentos e repetir suas palavras sem transformar a própria vida.",
+      "Escutar suas lições e depois escolher livremente quais mandamentos praticar.",
+      "Frequentar a comunidade e receber os sacramentos, sem relação com o modo de agir.",
+      "Acolhê-lo como Mestre, imitá-lo em seu modo de agir e segui-lo, pois seguir Jesus é a primeira vocação do cristão (CIC 2232)."
+    ],
+    resposta: 3,
+    explicacao: "Assumir Jesus como Mestre implica tornar-se discípulo, fazer o que Ele faz e segui-lo; o discipulado se vive na oração, no serviço, no anúncio e no amor ao próximo.",
+    referencia: "MB2 — Jesus, o Mestre"
+  },
+
+  {
+    id: "je-32", modulo: "jesus", tema: "Pecado e Perdão", essencial: true,
+    pergunta: "Sobre o pecado e a restauração da amizade com Cristo, qual afirmação corresponde ao módulo?",
+    opcoes: [
+      "Quem pecou perde para sempre a intimidade com Cristo, pois o perdão não restaura a graça.",
+      "O pecado ofende a Deus e nos afasta d'Ele; resistindo-o pela graça de Cristo, o cristão não é vencido pela concupiscência, e o sacramento da Penitência nos reconduz à graça e à amizade com Ele (CIC 1468).",
+      "Somente os leigos pecam; os ministros ordenados e os santos são preservados de todo pecado na terra.",
+      "A concupiscência é uma força invencível, diante da qual nada pode a graça de Deus."
+    ],
+    resposta: 1,
+    explicacao: "O pecado é sempre ofensa a Deus e entrou no mundo pelo diabo (CIC 2852); todos os membros da Igreja, inclusive os ministros, reconhecem-se pecadores (CIC 827), mas resistem pela graça e são restaurados no sacramento da Penitência.",
+    referencia: "MB2 — Pecado e Perdão"
+  },
+
+  {
+    id: "je-33", modulo: "jesus", tema: "Ação do Espírito Santo", essencial: false,
+    pergunta: "Como o Espírito Santo restaura e edifica o cristão para a vida nova em Cristo?",
+    opcoes: [
+      "Cura as feridas do pecado, renova pela transformação espiritual da mente e ilumina e fortalece para viver na bondade, justiça e verdade (CIC 1695).",
+      "Age somente no momento do Batismo, deixando depois o fiel entregue às próprias forças.",
+      "Substitui a cooperação humana, levando a pessoa a permanecer passiva e dispensada da conversão.",
+      "Concede apenas dons extraordinários, sem qualquer efeito sobre a santidade ou as virtudes cotidianas."
+    ],
+    resposta: 0,
+    explicacao: "O Espírito enviado por Cristo restaura, capacita para a missão e faz participar da paixão de Jesus (CIC 739); a alegria é marca visível de quem está cheio d'Ele (Gl 5,22).",
+    referencia: "MB2 — Ação restauradora do Espírito"
+  },
+
+  {
+    id: "je-34", modulo: "jesus", tema: "Vida no Espírito", essencial: false,
+    pergunta: "O que o módulo ensina sobre a relação entre o agir do homem e o auxílio do Espírito Santo na vida cristã?",
+    opcoes: [
+      "O esforço humano é dispensável, pois basta esperar passivamente que Deus faça tudo.",
+      "O Espírito Santo só ajuda em momentos extraordinários, cabendo ao cristão cumprir sozinho o restante da caminhada.",
+      "Há um movimento recíproco de harmonia entre o esforço do homem e a graça do Espírito — entre a \"embriaguez do Espírito\" e a sobriedade —, e conhecer a doutrina não basta: é preciso praticá-la (Jo 13,17).",
+      "A vida no Espírito consiste apenas em compreender corretamente os ensinamentos, sem necessidade de obediência prática."
+    ],
+    resposta: 2,
+    explicacao: "A vida no Espírito cresce na cooperação entre a ação humana — oração diária, atenção à consciência, renúncia aos desejos da carne, pedido da efusão e sacramentos — e o auxílio de Deus; conhecer exige praticar.",
+    referencia: "MB2 — Vida no Espírito"
+  },
+
+  /* ------------------- Ampliação: Vida de Oração (MB4) ------------------- */
+
+  {
+    id: "or-27", modulo: "oracao", tema: "Oração como dom e comunhão", essencial: true,
+    pergunta: "O que o Módulo Básico 4 ensina sobre a oração como dom e como comunhão?",
+    opcoes: [
+      "É um dever jurídico que o cristão cumpre para merecer a graça de Deus.",
+      "É um dom gratuito — encontro entre a sede de Deus e a nossa (Jo 4,10) — e um hábito de comunhão que nos mantém na presença do Senhor e cultiva a amizade com Ele.",
+      "É uma técnica psicológica de relaxamento que dispensa a graça e a vida sacramental.",
+      "É uma conversa apenas da comunidade reunida, sem dimensão pessoal de intimidade com Deus."
+    ],
+    resposta: 1,
+    explicacao: "A oração é presente de Deus e encontro entre a sede divina e a sede humana; pela oração falamos com Deus e escutamos o que sacia nossa sede. Como comunhão, é estar sempre na presença de Deus, criar hábito e cultivar amizade com Ele.",
+    referencia: "MB4 — Oração como dom e comunhão"
+  },
+
+  {
+    id: "or-28", modulo: "oracao", tema: "Oração de cura", essencial: true,
+    pergunta: "Segundo o subsídio, qual é a chave da oração de cura e o que ela requer de quem ora?",
+    opcoes: [
+      "O perdão: Deus quer a saúde do corpo, da mente e do espírito e, para rezar por alguém, é preciso primeiro perdoar a todos, buscando o perdão de Deus na Confissão.",
+      "O uso de fórmulas fixas e seguidas de comprovada eficácia, que garantem o resultado independentemente da disposição do orante.",
+      "O diagnóstico preciso da doença por meios médicos, que o orante deve comunicar na oração a Deus.",
+      "A cobrança de uma vida sem pecado como condição para que Deus atenda, sem necessidade de perdão nem de reconciliação."
+    ],
+    resposta: 0,
+    explicacao: "O subsídio afirma que Deus quer todos curados e que o perdão é chave da cura, pois atinge a raiz de muitas enfermidades; a Confissão obtém o perdão divino, e quem intercede precisa perdoar a todos.",
+    referencia: "MB4 — Oração de cura"
+  },
+
+  {
+    id: "or-29", modulo: "oracao", tema: "Caminho da oração", essencial: false,
+    pergunta: "O que o subsídio apresenta como o caminho mais simples da oração contínua dirigida a Jesus?",
+    opcoes: [
+      "A repetição de longos discursos preparados com antecedência e palavras eruditas.",
+      "A espera passiva de uma emoção extraordinária antes de começar a rezar.",
+      "A oração apenas nos momentos de crise, quando não há outra saída.",
+      "A invocação do santo nome de Jesus, diante do qual todo joelho se dobra no céu, na terra e sob a terra (Fl 2,10)."
+    ],
+    resposta: 3,
+    explicacao: "A invocação do nome de Jesus é simples e pode manter o coração em oração ao longo do dia; o subsídio recorda ainda que é Jesus quem nos ensina a orar.",
+    referencia: "MB4 — Oração ao Filho"
+  },
+
+  {
+    id: "or-30", modulo: "oracao", tema: "Formas diferentes de orar", essencial: false,
+    pergunta: "Por que a oração vocal é valorizada na vida cristã, segundo o subsídio?",
+    opcoes: [
+      "Porque somente com palavras audíveis Deus escuta o orante, desprezando o silêncio do coração.",
+      "Porque o ser humano é corpo e espírito e precisa expressar exteriormente seus sentimentos; a oração com palavras corresponde também a uma exigência humana (CIC 2702).",
+      "Porque a oração vocal substitui a oração mental e dispensa qualquer atenção interior.",
+      "Porque ela é a única forma de oração agradável a Deus, sendo as demais meras invenções humanas."
+    ],
+    resposta: 1,
+    explicacao: "A oração vocal responde à exigência humana de exteriorizar o que se vive interiormente, pois somos corpo e espírito; não exclui, antes se une à oração mental.",
+    referencia: "MB4 — Oração vocal"
+  },
+
+  {
+    id: "or-31", modulo: "oracao", tema: "Formas diferentes de orar", essencial: false,
+    pergunta: "Qual afirmação distingue corretamente a meditação da contemplação no subsídio?",
+    opcoes: [
+      "A meditação é oração exclusivamente do coração, enquanto a contemplação usa apenas o raciocínio lógico.",
+      "A contemplação depende de boas condições de saúde, tempo livre e estabilidade afetiva para acontecer.",
+      "A meditação envolve pensamento, imaginação, sentimentos e emoções, exigindo cuidado com distração e divagação; a contemplação é oração mais do coração que da mente, para a qual se reserva um tempo, independente das condições de saúde, trabalho ou afetividade.",
+      "Meditação e contemplação são nomes da mesma oração vocal, que se realiza apenas com palavras."
+    ],
+    resposta: 2,
+    explicacao: "A oração mental inclui meditação e contemplação; a primeira mobiliza faculdades mentais e afetivas, a segunda é simplicidade de coração e não se faz por sobra de tempo, mas quando se reserva tempo para Deus.",
+    referencia: "MB4 — Meditação e contemplação"
+  },
+
+  {
+    id: "or-32", modulo: "oracao", tema: "Vida de oração", essencial: false,
+    pergunta: "Qual conjunto reúne dificuldades na oração apontadas pelo subsídio?",
+    opcoes: [
+      "Pecado, falta de perdão, necessidade de reconciliação, incredulidade, distrações, apegos desordenados, aridez e incoerência.",
+      "Excesso de silêncio, falta de palavras, cansaço físico e falta de ambiente adequado apenas.",
+      "Somente a fraqueza dos principiantes, pois os cristãos maduros não enfrentam dificuldades.",
+      "Apenas causas externas, como barulho, falta de tempo e perseguição, sem raízes no coração."
+    ],
+    resposta: 0,
+    explicacao: "As dificuldades listadas vão de obstáculos espirituais e morais — pecado, falta de perdão, incredulidade, apegos — a desafios concretos como distração, aridez e incoerência, que pedem perseverança e retidão de coração.",
+    referencia: "MB4 — Dificuldades na oração"
+  },
+
+  {
+    id: "or-33", modulo: "oracao", tema: "Práticas espirituais", essencial: true,
+    pergunta: "Quais são os momentos da Lectio Divina apresentados no módulo?",
+    opcoes: [
+      "Canto, dança, pregação, intercessão e testemunho.",
+      "Leitura, estudo acadêmico, debate, conclusão e publicação.",
+      "Exame de consciência, confissão, penitência, comunhão e missão.",
+      "Leitura, meditação, oração e contemplação, acrescidas da ação que as complementa."
+    ],
+    resposta: 3,
+    explicacao: "A Lectio Divina é a leitura orante da Bíblia: parte da leitura, passa pela meditação, pela oração e pela contemplação, desembocando na ação, isto é, na vida transformada pela Palavra.",
+    referencia: "MB4 — Lectio Divina"
+  },
+
+  {
+    id: "or-34", modulo: "oracao", tema: "Práticas espirituais", essencial: false,
+    pergunta: "Por que o jejum é apresentado como necessário ao apostolado e quais frutos traz?",
+    opcoes: [
+      "Porque torna a pessoa superior aos demais e garante a resposta automática de Deus aos pedidos.",
+      "Porque aprofunda a intimidade com Deus e potencializa a oração, ajudando no domínio dos vícios, no auxílio às virtudes, na disciplina das emoções e na abertura à inspiração do Espírito.",
+      "Porque substitui os sacramentos e a caridade, consistindo apenas na abstenção de alimentos.",
+      "Porque é uma regra puramente dietética, sem relação com a vida espiritual ou moral."
+    ],
+    resposta: 1,
+    explicacao: "O jejum é necessário para o apostolado porque aumenta a intimidade com Deus e potencializa a oração; seus benefícios alcançam as áreas física, psicológica, moral e a vida de fé, sendo arma contra as tentações.",
+    referencia: "MB4 — Jejum"
+  },
+
+  {
+    id: "or-35", modulo: "oracao", tema: "Rosário", essencial: false,
+    pergunta: "Qual conjunto corresponde aos Mistérios Luminosos do Rosário?",
+    opcoes: [
+      "Anunciação, Visitação, Nascimento, Apresentação no Templo e Perda e Encontro no Templo.",
+      "Agonia no Horto, Flagelação, Coroação de Espinhos, Jesus carrega a Cruz, Crucificação e Morte.",
+      "Batismo no Jordão, Bodas de Caná, Anúncio do Reino, Transfiguração e Instituição da Eucaristia.",
+      "Ressurreição, Ascensão, Pentecostes, Assunção de Nossa Senhora e Coroação de Nossa Senhora."
+    ],
+    resposta: 2,
+    explicacao: "Os Mistérios Luminosos contemplam a vida pública de Jesus: Batismo no Jordão, Bodas de Caná, anúncio do Reino, Transfiguração e instituição da Eucaristia. Ainda que tenha fisionomia mariana, o Rosário é oração cristológica e quase um compêndio do Evangelho.",
+    referencia: "MB4 — Mistérios do Rosário"
+  },
+
+  {
+    id: "or-36", modulo: "oracao", tema: "Oração do Senhor", essencial: true,
+    pergunta: "Quais são os sete pedidos do Pai-Nosso apresentados no subsídio?",
+    opcoes: [
+      "Santificado seja o vosso nome; venha a nós o vosso reino; seja feita a vossa vontade; o pão nosso de cada dia nos dai hoje; perdoai-nos as nossas ofensas; não nos deixeis cair em tentação; livrai-nos do mal.",
+      "Santificado seja o vosso nome; venha a nós o vosso reino; dai-nos força; curai os enfermos; abençoai os nossos projetos; afastai os inimigos; concedei-nos riquezas.",
+      "Pai, revelai-nos o vosso rosto; ensinai-nos a amar; aumentai nossa fé; dai-nos saúde; protegei nossas famílias; guiai a Igreja; apressai o fim dos tempos.",
+      "Santo é o Senhor; adorai o Altíssimo; guardai os mandamentos; buscai a sabedoria; honrai os pais; amai os vizinhos; temei o juízo."
+    ],
+    resposta: 0,
+    explicacao: "Jesus responde ao pedido dos discípulos ensinando o Pai-Nosso, que contém sete pedidos: os três primeiros voltados à glória do Pai e os quatro seguintes às necessidades humanas de pão, perdão e proteção.",
+    referencia: "MB4 — Oração do Senhor"
+  },
+
+  /* ------------------- Ampliação: Carismas (MB5) ------------------- */
+
+  {
+    id: "ca-33", modulo: "carismas", tema: "Carismas: conceito", essencial: false,
+    pergunta: "Segundo o Catecismo citado no módulo, qual é a característica essencial dos carismas?",
+    opcoes: [
+      "São recompensas dadas aos cristãos mais fervorosos em troca de seus méritos pessoais.",
+      "São graças do Espírito Santo com utilidade eclesial: ordenam-se à edificação da Igreja, ao bem dos homens e às necessidades do mundo (CIC 799).",
+      "São dons restritos à hierarquia da Igreja e destinados apenas ao culto público.",
+      "São capacidades naturais que cada pessoa desenvolve pelo estudo e pelo treino."
+    ],
+    resposta: 1,
+    explicacao: "O módulo define os carismas como graças do Espírito Santo que, direta ou indiretamente, servem à edificação da Igreja, ao bem das pessoas e às necessidades do mundo, distribuídas conforme a livre vontade do Espírito (1 Cor 12,11).",
+    referencia: "MB5 — Definição de carisma"
+  },
+
+  {
+    id: "ca-34", modulo: "carismas", tema: "Dons infusos e efusos", essencial: true,
+    pergunta: "Qual é a diferença entre dons infusos e dons efusos, conforme o módulo?",
+    opcoes: [
+      "Os infusos só aparecem em ocasiões extraordinárias; os efusos permanecem sempre ativos na alma.",
+      "Os infusos são recebidos apenas na Confirmação; os efusos, somente no sacramento da Ordem.",
+      "Os infusos são conquistados pelo esforço humano; os efusos, herdados pela família.",
+      "Os infusos são recebidos na iniciação cristã — Batismo e Crisma — e permanecem em ato constante na alma; os efusos manifestam-se pela ação livre do Espírito, para a edificação da comunidade."
+    ],
+    resposta: 3,
+    explicacao: "Os sete dons infusos acompanham o cristão desde a iniciação cristã, confirmando-se na Crisma; os carismas efusos são manifestações gratuitas e livres do Espírito Santo voltadas ao serviço e à edificação da comunidade.",
+    referencia: "MB5 — Dons infusos e efusos"
+  },
+
+  {
+    id: "ca-35", modulo: "carismas", tema: "Sete dons do Espírito Santo", essencial: true,
+    pergunta: "Quais são os sete dons infusos do Espírito Santo estudados no módulo?",
+    opcoes: [
+      "Línguas, profecia, interpretação, ciência, sabedoria, discernimento e cura.",
+      "Fé, cura, milagres, profecia, línguas, interpretação e discernimento dos espíritos.",
+      "Sabedoria, entendimento, conselho, fortaleza, ciência, piedade e temor de Deus.",
+      "Amor, alegria, paz, paciência, bondade, fidelidade e domínio próprio."
+    ],
+    resposta: 2,
+    explicacao: "Os dons infusos são sete: sabedoria, entendimento, conselho, fortaleza, ciência, piedade e temor de Deus; os dons efusos (carismas) formam outra lista, e os frutos do Espírito também não se confundem com eles.",
+    referencia: "MB5 — Sete dons do Espírito Santo"
+  },
+
+  {
+    id: "ca-36", modulo: "carismas", tema: "Sete dons do Espírito Santo", essencial: false,
+    pergunta: "Qual dom infuso é descrito como a luz que o Espírito dá para distinguir o certo do errado e orientar sabiamente a própria vida e a de quem pede conselho?",
+    opcoes: [
+      "Conselho.",
+      "Fortaleza.",
+      "Entendimento.",
+      "Temor de Deus."
+    ],
+    resposta: 0,
+    explicacao: "O dom do conselho ilumina as decisões práticas, ajudando a discernir o verdadeiro do falso e a saber o que convém dizer e fazer nas diversas circunstâncias.",
+    referencia: "MB5 — Dons infusos"
+  },
+
+  {
+    id: "ca-37", modulo: "carismas", tema: "Dons efusos", essencial: true,
+    pergunta: "Como se distribuem os dons efusos nos três grupos apresentados pelo subsídio?",
+    opcoes: [
+      "Inspiração: fé, cura e milagres; Revelação: línguas, profecia e interpretação; Poder: ciência, sabedoria e discernimento.",
+      "Inspiração (elocução): línguas, profecia e interpretação; Revelação: ciência, sabedoria e discernimento dos espíritos; Poder: fé, cura e milagres.",
+      "Inspiração: ciência, fé e profecia; Revelação: cura, línguas e sabedoria; Poder: interpretação, discernimento e milagres.",
+      "Inspiração: sabedoria, milagres e línguas; Revelação: profecia, cura e ciência; Poder: fé, interpretação e discernimento."
+    ],
+    resposta: 1,
+    explicacao: "Os carismas de inspiração ou elocução dizem respeito à palavra (línguas, profecia, interpretação); os de revelação comunicam luz de Deus (ciência, sabedoria, discernimento); os de poder manifestam sua ação transformadora (fé, cura, milagres).",
+    referencia: "MB5 — Grupos de dons efusos"
+  },
+
+  {
+    id: "ca-38", modulo: "carismas", tema: "Ciclo carismático", essencial: false,
+    pergunta: "Qual roteiro corresponde ao ciclo carismático descrito no módulo de Carismas?",
+    opcoes: [
+      "Silêncio, pregação, canto, coleta de intenções, oração final e bênção.",
+      "Louvor, oração vocal apenas, leitura da Palavra, homilia e despedida.",
+      "Oração em vernáculo e louvor; oração em línguas e carismas; silêncio e escuta; profecia, visualização ou palavra de ciência/sabedoria; resposta ao Senhor; efusão do Espírito Santo ou Batismo no Espírito.",
+      "Confissão, penitência, jejum, procissão, adoração e canto mariano."
+    ],
+    resposta: 2,
+    explicacao: "O ciclo carismático organiza a oração comunitária conduzindo do louvor à escuta, à manifestação dos carismas e à resposta confiada a Deus, podendo culminar na efusão do Espírito Santo.",
+    referencia: "MB5 — Ciclo carismático"
+  },
+
+  {
+    id: "ca-39", modulo: "carismas", tema: "Dom das línguas", essencial: true,
+    pergunta: "Qual é a diferença entre glossolalia e xenoglossia?",
+    opcoes: [
+      "A glossolalia é a fala em uma língua estrangeira real nunca aprendida; a xenoglossia é o louvor sem palavras humanas.",
+      "A glossolalia é a oração em línguas por meio de palavras ou sons que não pertencem a um idioma conhecido; a xenoglossia é falar, pelo poder do Espírito, uma língua real que a pessoa nunca aprendeu.",
+      "Ambas são sinônimos exatos e sempre produzem a mesma edificação pública na assembleia.",
+      "A glossolalia é um fenômeno estudado pela psicologia que dispensa a ação do Espírito; a xenoglossia é fruto de aprendizado escolar."
+    ],
+    resposta: 1,
+    explicacao: "A glossolalia edifica espiritualmente quem ora, embora não seja compreendida racionalmente; a xenoglossia é mais rara e tem finalidade missionária, como quando os apóstolos foram entendidos por pessoas de diversas nações em Pentecostes (At 2,6-8).",
+    referencia: "MB5 — Glossolalia e xenoglossia"
+  },
+
+  {
+    id: "ca-40", modulo: "carismas", tema: "Dom de profecia", essencial: false,
+    pergunta: "Quantos e quais tipos de mensagens proféticas são mencionados, além da profecia verdadeira?",
+    opcoes: [
+      "Quatro tipos: não profecia (origem humana e emocional), falsa profecia (influência do mal), profecias longas/confusas/repetitivas e profecias influenciadas por devoções pessoais.",
+      "Apenas dois: profecias bíblicas e profecias modernas.",
+      "Somente a falsa profecia, influenciada pelo demônio, e as demais são sempre autênticas.",
+      "Três tipos: profecias cantadas, profecias escritas e profecias silenciosas."
+    ],
+    resposta: 0,
+    explicacao: "O subsídio alerta que nem toda manifestação é profecia verdadeira: há mensagens nascidas do sentimento humano, influências demoníacas, acréscimos repetitivos e motivações devocionais pessoais; por isso é necessário discernir.",
+    referencia: "MB5 — Tipos de profecia"
+  },
+
+  {
+    id: "ca-41", modulo: "carismas", tema: "Fé carismática", essencial: false,
+    pergunta: "Quais são as três formas de fé apresentadas no módulo, e o que caracteriza a fé carismática?",
+    opcoes: [
+      "Fé inicial, fé madura e fé perfeita; a carismática é a que se vive apenas no céu.",
+      "Fé infantil, fé racional e fé mística; a carismática dispensa a oração e os sacramentos.",
+      "Fé natural, fé filosófica e fé científica; a carismática é adquirida pelo estudo das leis da natureza.",
+      "Fé teologal/doutrinal (acredita nas verdades reveladas), fé virtude/fruto do Espírito (confia na providência) e fé carismática (expectante), que é a confiança íntima de que Deus age aqui e agora, levando a orar e agir conforme essa certeza."
+    ],
+    resposta: 3,
+    explicacao: "A fé carismática é um dom gratuito que suscita confiança atual na ação de Deus, produzindo oração convicta, decisões e atos que liberam sua bênção; as três formas se complementam na vida cristã.",
+    referencia: "MB5 — Fé carismática"
+  },
+
+  {
+    id: "ca-42", modulo: "carismas", tema: "Discernimento dos espíritos", essencial: false,
+    pergunta: "Por que o discernimento dos espíritos é chamado de \"Pai dos Dons\"?",
+    opcoes: [
+      "Porque é o único carisma que produz frutos de santidade e os demais são dispensáveis.",
+      "Porque se identifica com o bom senso natural e dispensa a luz da Escritura e da doutrina da Igreja.",
+      "Porque permite julgar rapidamente as pessoas e condenar suas intenções ocultas.",
+      "Porque guarda e protege os outros dons, ajudando a distinguir o que vem de Deus do que é humano ou maligno, e aumenta a margem de acerto no serviço."
+    ],
+    resposta: 3,
+    explicacao: "O discernimento dos espíritos é precioso para quem exerce um ministério: protege os outros carismas, ajuda a descobrir a vontade de Deus manifesta por meio deles e ilumina o que é de Deus, da natureza humana ou do maligno.",
+    referencia: "MB5 — Discernimento dos espíritos"
+  },
+
+  {
+    id: "ca-43", modulo: "carismas", tema: "Palavra de ciência", essencial: false,
+    pergunta: "Qual afirmação sobre a palavra de ciência está de acordo com o módulo?",
+    opcoes: [
+      "É uma revelação que depende do conhecimento teológico, da cultura ou da capacidade de raciocínio de quem a recebe.",
+      "É idêntica ao dom infuso da ciência e serve principalmente para decidir questões doutrinais.",
+      "É uma revelação particular e momentânea — uma espécie de diagnóstico de Deus — que pode manifestar-se na oração pessoal, na imposição de mãos e na reunião de oração, tendo por finalidade primeira a cura de lembranças dolorosas.",
+      "É uma previsão matemática do futuro, obtida pelo estudo e pela observação dos acontecimentos."
+    ],
+    resposta: 2,
+    explicacao: "A palavra de ciência revela algo que Deus conhece e que é necessário saber naquele momento, sem depender de preparo ou bagagem cultural; deve ser usada com sigilo, prudência e discernimento, servindo a outros dons.",
+    referencia: "MB5 — Palavra de ciência"
+  },
+
+  {
+    id: "ca-44", modulo: "carismas", tema: "Cura e oração de cura", essencial: true,
+    pergunta: "Quais dimensões abrange o exercício do dom da cura, segundo o módulo?",
+    opcoes: [
+      "Corpo (cura física), alma (cura interior), mente (cura psíquica) e espírito (libertação).",
+      "Apenas o corpo físico, pois a oração de cura não se ocupa das feridas emocionais ou espirituais.",
+      "Somente a mente, com técnicas de aconselhamento psicológico, sem relação com a ação do Espírito.",
+      "Apenas o espírito, uma vez que as doenças do corpo são sempre consequência direta do pecado pessoal."
+    ],
+    resposta: 0,
+    explicacao: "A cura é a restauração do equilíbrio e da harmonia do plano de Deus para o ser humano integral; por isso a oração de cura pode abranger o corpo, a alma, a mente e o espírito. Cabe ao Senhor curar segundo a sua vontade (2 Cor 12,9).",
+    referencia: "MB5 — Oração de cura"
+  },
+
+  /* ------------------- Ampliação: Formação Humana 2 ------------------- */
+
+  {
+    id: "fh2-33", modulo: "fh2", tema: "Vida Fraterna", essencial: true,
+    pergunta: "Na Vivência 1 de FH2, o Cardeal Suenens apresenta três dimensões que sustentam a vida fraterna. Quais são elas?",
+    opcoes: [
+      "Kerygma (anúncio), didaché (ensino) e profecia (carismas extraordinários).",
+      "Oração (louvor), jejum (penitência) e esmola (partilha apenas material).",
+      "Koinonia (comunhão), martyrion (testemunho) e diaconia (serviço aos irmãos, sobretudo aos mais necessitados).",
+      "Ensino (doutrina), governo (autoridade) e santificação (sacramentos)."
+    ],
+    resposta: 2,
+    explicacao: "A vida fraterna se apoia em três dimensões: a comunhão entre irmãos que confessam o mesmo Senhor, o testemunho de vida que pode chegar até o martírio e o serviço concreto aos necessitados.",
+    referencia: "FH2 — Vida Fraterna"
+  },
+
+  {
+    id: "fh2-34", modulo: "fh2", tema: "Correção Fraterna", essencial: false,
+    pergunta: "Qual alternativa reúne corretamente o espírito, os princípios e os frutos da correção fraterna ensinada na Vivência 1?",
+    opcoes: [
+      "Repreensão pública para dar exemplo à comunidade, com severidade e sem necessidade de oração, cujo fruto é o temor.",
+      "Caridade e humildade, correção em particular e na oração, buscando o bem do irmão; frutos de paz, conversão e crescimento na unidade.",
+      "Silêncio diante das faltas para não ferir ninguém e, quando inevitável, correção em tom de brincadeira.",
+      "Correção apenas quando a falta é contra mim, para que eu seja ressarcido e a verdade prevaleça sobre o perdão."
+    ],
+    resposta: 1,
+    explicacao: "A correção fraterna nasce da caridade, ama o pecador e rejeita o pecado, e costuma ser feita em particular; se a falta foi contra mim, o primeiro passo é perdoar. Ela produz alegria, paz e misericórdia e fortalece a unidade.",
+    referencia: "FH2 — Correção Fraterna"
+  },
+
+  {
+    id: "fh2-35", modulo: "fh2", tema: "Afetividade", essencial: true,
+    pergunta: "Na Vivência 2A, como se distinguem eros, philia e ágape?",
+    opcoes: [
+      "Eros é o amor de paixão e desejo dirigido a uma única pessoa; philia é a amizade que elege alguns por afinidade; ágape é o amor gratuito e universal, que se estende até aos inimigos.",
+      "Eros é o amor gratuito para com todos; philia é o amor conjugal exclusivo; ágape é o amor de amizade restrito ao grupo.",
+      "Eros, philia e ágape são apenas graus diferentes do mesmo sentimento romântico, sem distinção de finalidade.",
+      "Eros é a amizade leal; philia é a paixão passageira; ágape é o apego afetivo que busca retribuição."
+    ],
+    resposta: 0,
+    explicacao: "A tradição apresenta três rostos do amor: eros para um, philia para alguns e ágape para todos. O ágape é o amor gratuito que Jesus nos convida a viver e que assume e purifica os demais amores.",
+    referencia: "FH2 — Afetividade"
+  },
+
+  {
+    id: "fh2-36", modulo: "fh2", tema: "Afetividade", essencial: false,
+    pergunta: "Qual afirmação sobre emoção, sentimento, temperamento e caráter está de acordo com a Vivência 2A?",
+    opcoes: [
+      "O temperamento é construído por hábitos e escolhas, enquanto o caráter é recebido como base biológica imutável.",
+      "A emoção passa pelo pensamento e pode ser controlada, enquanto o sentimento é uma reação química involuntária.",
+      "Sentimento e emoção são sinônimos perfeitos, e ambos dependem apenas da vontade pessoal.",
+      "A emoção é uma reação involuntária do organismo; o sentimento é a interpretação que fazemos dela; o temperamento é recebido com base biológica, e o caráter se constrói por escolhas repetidas."
+    ],
+    resposta: 3,
+    explicacao: "A emoção é química e escapa ao controle, mas o sentimento nasce quando nomeamos e interpretamos o que sentimos. O temperamento recebemos; o caráter construímos, por isso sempre é possível fazer diferente com a graça de Deus.",
+    referencia: "FH2 — Afetividade"
+  },
+
+  {
+    id: "fh2-37", modulo: "fh2", tema: "Afetividade", essencial: false,
+    pergunta: "Como a Vivência 2A caracteriza a carência afetiva e qual é a resposta de uma comunidade madura diante dela?",
+    opcoes: [
+      "É a busca saudável de proximidade para cultivar amizades; a comunidade deve incentivar o apego aos líderes.",
+      "É apenas falta de recursos materiais; a comunidade resolve o problema com ajuda financeira e distribuição de tarefas.",
+      "É uma necessidade excessiva de proximidade e demonstrações de carinho, que pode gerar controle e dependência; a comunidade madura acolhe, partilha e ama sem possuir.",
+      "É uma fraqueza espiritual que deve ser escondida na comunidade, para que ninguém seja motivo de escândalo."
+    ],
+    resposta: 2,
+    explicacao: "A carência afetiva pode levar a cobranças, ciúmes e controle, e só Deus preenche o vazio do coração. A comunidade fraterna é o primeiro remédio quando ama com gratuidade, acolhe e partilha temores, alegrias e esperanças.",
+    referencia: "FH2 — Afetividade"
+  },
+
+  {
+    id: "fh2-38", modulo: "fh2", tema: "Sexualidade", essencial: true,
+    pergunta: "Viktor Frankl descreve três atitudes progressivas perante a sexualidade. Qual é a sequência correta?",
+    opcoes: [
+      "Atitude do amor (instinto), atitude sexual (paixão) e atitude erótica (encontro espiritual).",
+      "Atitude sexual (instinto e atração corporal), atitude erótica (enamoramento e paixão) e atitude do amor (encontro com a pessoa espiritual do amado).",
+      "Atitude erótica (instinto), atitude sexual (paixão) e atitude do amor (amizade).",
+      "Atitude espiritual (contemplação), atitude psíquica (sentimento) e atitude biológica (instinto)."
+    ],
+    resposta: 1,
+    explicacao: "Para Frankl, a sexualidade amadurece do plano instintivo e corporal para o enamoramento e, por fim, para o amor, que se dirige à pessoa espiritual do outro, captada como única e insubstituível.",
+    referencia: "FH2 — Sexualidade"
+  },
+
+  {
+    id: "fh2-39", modulo: "fh2", tema: "Sexualidade", essencial: false,
+    pergunta: "Qual alternativa apresenta corretamente o que é a castidade e o que a ofende, segundo a Vivência 2B?",
+    opcoes: [
+      "A castidade integra a sexualidade e liberta para o dom de si; ofendem-na, entre outros, luxúria, masturbação, fornicação, pornografia, prostituição e estupro.",
+      "A castidade é a repressão de toda a sexualidade; ofende-a qualquer manifestação de afeto, inclusive o abraço.",
+      "A castidade diz respeito apenas aos celibatários; aos casados é permitido qualquer ato que lhes dê prazer, sem limites.",
+      "A castidade se resume à abstinência sexual; ofende-a somente o estupro, enquanto os demais comportamentos são indiferentes."
+    ],
+    resposta: 0,
+    explicacao: "A castidade não reprime: integra a sexualidade com dignidade e ensina o domínio de si. É vivida por todos os estados de vida, e a Igreja chama também à acolhida respeitosa e à castidade as pessoas com atração homossexual.",
+    referencia: "FH2 — Sexualidade"
+  },
+
+  {
+    id: "fh2-40", modulo: "fh2", tema: "Teologia do Corpo", essencial: true,
+    pergunta: "Segundo a Teologia do Corpo de São João Paulo II apresentada na Vivência 2B, qual afirmação é correta?",
+    opcoes: [
+      "O corpo é apenas um invólucro passageiro, sem relação com o mistério de Deus.",
+      "O sentido esponsal do corpo diz respeito apenas aos casados, nada tendo a dizer aos celibatários e consagrados.",
+      "A sexualidade humana é um mal a ser tolerado e corrigido pela graça.",
+      "O corpo, criado à imagem de Deus, torna visível o invisível e tem sentido esponsal: o ser humano é feito para o dom de si, não para si mesmo."
+    ],
+    resposta: 3,
+    explicacao: "Pela encarnação, o corpo entrou pela porta principal na teologia: é imagem de Deus e revela o mistério do amor. O sentido esponsal — dom de si — realiza-se em todos os estados de vida, tendo Cristo como modelo.",
+    referencia: "FH2 — Teologia do Corpo"
+  },
+
+  {
+    id: "fh2-41", modulo: "fh2", tema: "Ética e Liberdade", essencial: true,
+    pergunta: "Qual é a diferença entre liberdade e livre-arbítrio apresentada na Vivência 3?",
+    opcoes: [
+      "Liberdade e livre-arbítrio são sinônimos: ambos significam fazer tudo o que se deseja, sem limites.",
+      "O livre-arbítrio é a força que vem da graça, e a liberdade é a simples capacidade de escolher sem ajuda de Deus.",
+      "O livre-arbítrio é a capacidade de escolher entre o bem e o mal; a liberdade é o domínio de si que permite doar-se ao bem, e o pecado a escraviza.",
+      "A liberdade é a capacidade de escolher entre o bem e o mal; o livre-arbítrio é a autonomia plena para amar a Deus sem graça."
+    ],
+    resposta: 2,
+    explicacao: "O livre-arbítrio é o poder de escolher; a liberdade é o domínio de si para o dom, que cresce na graça e na verdade. Ao pecar, o homem se torna escravo do pecado e precisa da lei como guia e da graça como força.",
+    referencia: "FH2 — Ética e Liberdade"
+  },
+
+  {
+    id: "fh2-42", modulo: "fh2", tema: "Ética e Moral", essencial: false,
+    pergunta: "Segundo o Catecismo citado na Vivência 3, o que torna um ato moral bom?",
+    opcoes: [
+      "Apenas a intenção sincera da pessoa, independentemente do que faz ou das circunstâncias.",
+      "Que sejam bons ao mesmo tempo o objeto do ato, a intenção e as circunstâncias.",
+      "Apenas o resultado prático e a aprovação da sociedade diante da ação realizada.",
+      "Que o ato seja legalmente permitido e bem visto pelas pessoas de bem."
+    ],
+    resposta: 1,
+    explicacao: "Uma ação é boa quando objeto, intenção e circunstâncias são bons ao mesmo tempo; se um deles se corrompe, o ato fica corrompido. Por isso é preciso uma liberdade plena para realizar um ato que verdadeiramente louve a Deus.",
+    referencia: "FH2 — Ética e Moral"
+  },
+
+  {
+    id: "fh2-43", modulo: "fh2", tema: "Ética e Moral", essencial: false,
+    pergunta: "Como a Vivência 3 caracteriza os dois tipos de hipócrita?",
+    opcoes: [
+      "O rigorista idolatra a lei e despreza a graça, julgando-se dono da verdade; o laxista cria a própria lei e procura justificar seus desvios.",
+      "O rigorista vive sem limites e justifica seus desvios; o laxista é escrupuloso e vê pecado em tudo.",
+      "O rigorista é humilde e acolhedor; o laxista é exigente e zeloso da doutrina.",
+      "O rigorista nega a existência do pecado; o laxista só reconhece o pecado dos outros."
+    ],
+    resposta: 0,
+    explicacao: "O hipócrita é o ator que passa a crer na própria encenação. O rigorista faz da lei um ídolo e não vê o cisco no próprio olho; o laxista escolhe na Escritura apenas o que lhe convém. O antídoto é o mandamento novo: amar como Jesus amou.",
+    referencia: "FH2 — Ética e Moral"
+  },
+
+  {
+    id: "fh2-44", modulo: "fh2", tema: "Atividade Humana no Mundo", essencial: false,
+    pergunta: "Segundo a Vivência 4 e a Fratelli Tutti, qual afirmação sobre a política está correta?",
+    opcoes: [
+      "A política é assunto exclusivo dos que detêm poder, e o cristão deve limitar-se à vida privada e à oração.",
+      "A caridade política se reduz à assistência individual a pessoas necessitadas, sem buscar transformações sociais.",
+      "A política é uma sublime vocação e uma das formas mais preciosas da caridade, pois busca o bem comum; o leigo é chamado a participar da vida pública, não apenas a votar.",
+      "Estado e Igreja devem confundir-se, de modo que a autoridade civil imponha a fé a todos os cidadãos."
+    ],
+    resposta: 2,
+    explicacao: "O bem comum move a caridade política. O leigo é chamado a animar cristãmente as realidades temporais, cultivar o diálogo respeitoso e valorizar as instituições, respeitando a distinção entre o que é de César e o que é de Deus.",
+    referencia: "FH2 — Atividade Humana no Mundo"
+  },
+
+  {
+    id: "fh2-45", modulo: "fh2", tema: "Atividade Humana no Mundo", essencial: false,
+    pergunta: "Qual afirmação sobre trabalho e educação está de acordo com a Vivência 4 e a Doutrina Social da Igreja?",
+    opcoes: [
+      "O homem existe para o trabalho, de modo que o lucro e a produtividade podem sobrepor-se à dignidade do trabalhador.",
+      "A educação deve visar apenas a formação técnica para o mercado, deixando as virtudes para a vida privada.",
+      "O salário justo é uma concessão do empregador, e o Estado não deve intervir nas relações de trabalho.",
+      "O trabalho é para o homem, e não o homem para o trabalho, e exige salário justo; a educação, que começa na família, deve formar virtudes e conduzir a pessoa a sair de si para o bem comum."
+    ],
+    resposta: 3,
+    explicacao: "A Doutrina Social, iniciada com a Rerum Novarum, ensina que o trabalho serve ao homem e à colaboração com a criação, em busca do bem comum. Educar (ex-ducere) é conduzir a pessoa a sair de si e desenvolver virtudes, não apenas técnica.",
+    referencia: "FH2 — Atividade Humana no Mundo"
+  },
+
+  {
+    id: "fh2-46", modulo: "fh2", tema: "Caridade na Vida Fraterna", essencial: false,
+    pergunta: "Segundo a Vivência 5 e a Amoris Laetitia, como se entendem a caridade conjugal e a ternura?",
+    opcoes: [
+      "A caridade conjugal é apenas amizade sem paixão, e a ternura deve ser reservada aos momentos de romantismo.",
+      "A caridade conjugal é o amor santificado pelo sacramento, que reúne a ternura da amizade e a paixão erótica, subsistindo mesmo quando a paixão enfraquece; a ternura busca o bem do outro sem possessividade.",
+      "A caridade conjugal depende do sentimento do momento e se desfaz quando a paixão se esfria; a ternura é apenas uma técnica de relacionamento.",
+      "A ternura é o desejo de possuir o outro para si, e a caridade conjugal se limita ao cumprimento de deveres exteriores."
+    ],
+    resposta: 1,
+    explicacao: "A caridade conjugal é iluminada pela graça do matrimônio e reflete a aliança de Cristo com a humanidade. A ternura liberta-se da posse egoísta e procura o bem do outro, mesmo diante dos 'calos' relacionais, sem deixar que o sol se ponha sobre o ressentimento.",
+    referencia: "FH2 — Caridade na Vida Fraterna"
+  },
+
+  {
+    id: "fh2-47", modulo: "fh2", tema: "Caridade e Missão", essencial: true,
+    pergunta: "Na Vivência 5, qual é a relação entre caridade e missão?",
+    opcoes: [
+      "Antes do 'ide', o discípulo é chamado a estar com Jesus, que o ama, ensina, cura e envia; a missão nasce desse encontro e o testemunho se dá na caridade, deixando a vida evangelizar mais que as palavras.",
+      "A missão antecede a caridade: primeiro se anunciam verdades e depois, se houver tempo, se ama o próximo.",
+      "Sem caridade, a pregação e os dons continuam plenamente fecundos, pois o que importa é a eficácia das ações.",
+      "A missão é tarefa exclusiva dos ministros ordenados; o leigo apenas colabora com recursos materiais."
+    ],
+    resposta: 0,
+    explicacao: "Sem caridade, pregamos a nós mesmos e somos como címbalo que retine. Jesus chama primeiro para o relacionamento com Ele e só depois envia; o Grupo de Oração é chamado a ser sinal do amor de Deus, com ousadia que vem do Batismo no Espírito Santo.",
+    referencia: "FH2 — Caridade e Missão"
+  },
+
+  {
+    id: "fh2-48", modulo: "fh2", tema: "Oração de Renúncia", essencial: false,
+    pergunta: "Qual sequência corresponde aos passos da Oração de Renúncia da Afetividade e Sexualidade apresentada em FH2?",
+    opcoes: [
+      "Abertura, leitura do Evangelho, exame de consciência, Confissão sacramental e despedida, sem sinais ou gestos.",
+      "Renúncia, ação de graças, libertação, autoridade, espada do Espírito e abertura, nesta ordem invertida.",
+      "Renúncia aos pecados da própria comunidade, acusação dos culpados, jejum severo e promessa de nunca mais falar do assunto.",
+      "Abertura e renúncia, espada do Espírito que corta os laços de alma, autoridade sobre si e selo pelo sangue de Jesus, libertação, ação de graças, Credo e pedido de plenitude do Espírito."
+    ],
+    resposta: 3,
+    explicacao: "A oração é rezada no momento individual da Vivência 2, com fé e sem escrúpulo, e inclui a renúncia aos laços e acordos que afastaram de Deus, a entrega das áreas da vida ao senhorio de Jesus e o pedido de plenitude do Espírito. Depois dela, a comunidade reza a cura interior, e recomenda-se acompanhamento espiritual, Confissão e Eucaristia.",
+    referencia: "FH2 — Oração de Renúncia"
+  },
+
+  /* ------------------- Processo Formativo (Cartilha RCC) ------------------- */
+
+  {
+    id: "pf-01", modulo: "processo", tema: "Fundamento", essencial: true,
+    pergunta: "Segundo a Cartilha do Processo Formativo, qual é o propósito da formação na RCC?",
+    opcoes: [
+      "Preparar exclusivamente os fiéis para assumir cargos de coordenação paroquial.",
+      "Substituir a participação nos sacramentos por um percurso de estudos doutrinais.",
+      "Ajudar cada pessoa a viver guiada pelo Espírito Santo, amadurecer como discípula de Jesus e realizar sua missão na Igreja e no mundo com estilo carismático.",
+      "Garantir que todos os membros concluam cursos acadêmicos de teologia."
+    ],
+    resposta: 2,
+    explicacao: "A formação existe para conduzir cada pessoa ao encontro com Cristo e ao discipulado maduro, de modo que viva no Espírito e exerça sua missão de forma carismática.",
+    referencia: "Processo Formativo — Fundamento"
+  },
+
+  {
+    id: "pf-02", modulo: "processo", tema: "Fundamento", essencial: false,
+    pergunta: "Qual destas finalidades NÃO faz parte dos objetivos da formação apresentados pela Cartilha?",
+    opcoes: [
+      "Assegurar que cada participante ocupe um ministério específico logo no início do caminho.",
+      "Apresentar a Pessoa de Cristo e conduzir ao seu encontro pessoal.",
+      "Alicerçar e aprofundar a prática dos carismas.",
+      "Inserir solidamente os participantes na comunidade eclesial."
+    ],
+    resposta: 0,
+    explicacao: "Entre os objetivos estão o encontro com Cristo, o discipulado perseverante, a conversão, a prática dos carismas, a formação de líderes-missionários e a inserção eclesial; a pressa em ocupar um ministério não é objetivo do processo.",
+    referencia: "Processo Formativo — Fundamento"
+  },
+
+  {
+    id: "pf-03", modulo: "processo", tema: "Antes do Processo", essencial: true,
+    pergunta: "Qual é o papel dos eventos de evangelização como Rebanhão, Pesca e Encontro de Cura e Libertação no caminho de entrada na RCC?",
+    opcoes: [
+      "Eles constituem a etapa inicial obrigatória do Módulo Básico.",
+      "São porta de entrada e primeiro passo para despertar o interesse e convidar as pessoas a frequentar o Grupo de Oração, mas não substituem o Processo Formativo.",
+      "Eles substituem o Seminário de Vida no Espírito Santo quando o participante já é batizado.",
+      "São encontros fechados para membros antigos que já concluíram a Fase Serviço."
+    ],
+    resposta: 1,
+    explicacao: "Esses encontros são abertos a quem ainda está fora do Grupo de Oração; ajudam a despertar a fé, mas são apenas o começo, não o próprio caminho formativo.",
+    referencia: "Processo Formativo — Antes do Processo"
+  },
+
+  {
+    id: "pf-04", modulo: "processo", tema: "Antes do Processo", essencial: true,
+    pergunta: "Qual sequência corresponde à ordem correta indicada pela Cartilha para quem chega à Renovação?",
+    opcoes: [
+      "Início no Módulo Básico, participação no Grupo de Oração e, por fim, convite a um evento de evangelização.",
+      "Participação semanal no Grupo de Oração, retiro de Introdução aos Dons e, depois, evento de Pesca.",
+      "Inscrição direta na Formação Específica, seguida do Seminário de Vida no Espírito Santo.",
+      "Participação em um evento de evangelização, convite para frequentar o Grupo de Oração e, só então, ingresso no Processo Formativo."
+    ],
+    resposta: 3,
+    explicacao: "A Cartilha alerta que não basta despertar a fé ou proporcionar a experiência de Pentecostes: é preciso conduzir a pessoa ao crescimento, introduzindo-a no processo somente após o convite e a frequência ao Grupo de Oração.",
+    referencia: "Processo Formativo — Antes do Processo"
+  },
+
+  {
+    id: "pf-05", modulo: "processo", tema: "Estrutura Geral", essencial: true,
+    pergunta: "Quais são as três fases do Processo Formativo, na ordem apresentada pela Cartilha?",
+    opcoes: [
+      "Querigmática, Catequética e Serviço.",
+      "Catequética, Querigmática e Serviço.",
+      "Serviço, Catequética e Querigmática.",
+      "Querigmática, Serviço e Catequética."
+    ],
+    resposta: 0,
+    explicacao: "O processo inicia com o anúncio querigmático e a iniciação no Espírito, aprofunda-se na catequese e culmina na formação para o serviço e o ministério.",
+    referencia: "Processo Formativo — Estrutura Geral"
+  },
+
+  {
+    id: "pf-06", modulo: "processo", tema: "Estrutura Geral", essencial: false,
+    pergunta: "Por que a Cartilha insiste em não pular etapas do Processo Formativo?",
+    opcoes: [
+      "Porque as fases são independentes e cada uma pode ser escolhida conforme a preferência do participante.",
+      "Porque somente a fase Catequética é obrigatória para quem deseja permanecer no Grupo de Oração.",
+      "Porque o caminho é progressivo e integrado, e cada etapa prepara a seguinte; a pressa pode comprometer os frutos.",
+      "Porque a fase Querigmática precisa ser repetida antes de cada nova apostila do Módulo Básico."
+    ],
+    resposta: 2,
+    explicacao: "Cada fase foi pensada como preparação para a próxima; por isso o coordenador deve respeitar o ritmo, aplicar cada etapa sem adaptações indevidas e evitar grandes intervalos.",
+    referencia: "Processo Formativo — Estrutura Geral"
+  },
+
+  {
+    id: "pf-07", modulo: "processo", tema: "Fase Querigmática", essencial: true,
+    pergunta: "O que caracteriza a Fase Querigmática do Processo Formativo?",
+    opcoes: [
+      "Um estudo sistemático da doutrina da Igreja, com avaliações e aprofundamento teológico.",
+      "O anúncio básico e poderoso do Evangelho, no poder do Espírito, que leva a uma decisão e adesão pessoal a Jesus como Senhor e Salvador.",
+      "A capacitação técnica para atuar em um ministério específico do Grupo de Oração.",
+      "Um período de acompanhamento individual reservado aos coordenadores já formados."
+    ],
+    resposta: 1,
+    explicacao: "A primeira fase não é formação sistemática, mas evangelização querigmática: anunciar Cristo de modo que cada pessoa responda livremente ao chamado da conversão e se ligue a Ele.",
+    referencia: "Processo Formativo — Fase Querigmática"
+  },
+
+  {
+    id: "pf-08", modulo: "processo", tema: "Fase Querigmática", essencial: false,
+    pergunta: "Como está organizado o Seminário de Vida no Espírito Santo (SVE)?",
+    opcoes: [
+      "Um único retiro de fim de semana, realizado após a Experiência de Oração.",
+      "Seis encontros mensais em formato online, sem grupos de partilha.",
+      "Um curso de doze semanas dedicado exclusivamente aos dons carismáticos.",
+      "Nove semanas consecutivas, com meditações bíblicas diárias, partilha em grupo e pregação querigmática."
+    ],
+    resposta: 3,
+    explicacao: "O SVE se estende por nove semanas seguidas e trabalha temas como o Semeador, o amor de Deus, pecado e salvação, senhorio de Jesus, batismo no Espírito e testemunho do poder de Deus.",
+    referencia: "Processo Formativo — Fase Querigmática"
+  },
+
+  {
+    id: "pf-09", modulo: "processo", tema: "Fase Querigmática", essencial: false,
+    pergunta: "Qual é o objetivo da Experiência de Oração?",
+    opcoes: [
+      "Proporcionar um encontro pessoal com Jesus por meio do Batismo no Espírito Santo, geralmente em um retiro de fim de semana.",
+      "Estudar o Catecismo da Igreja Católica em profundidade.",
+      "Introduzir os participantes na estrutura do Núcleo de Serviço.",
+      "Substituir o Seminário de Vida no Espírito Santo para os que já foram batizados."
+    ],
+    resposta: 0,
+    explicacao: "A Experiência de Oração é um retiro preferencialmente fechado, com oração, adoração, cenáculos, cura interior e momento mariano, visando a renovação da vida no Espírito.",
+    referencia: "Processo Formativo — Fase Querigmática"
+  },
+
+  {
+    id: "pf-10", modulo: "processo", tema: "Fase Querigmática", essencial: false,
+    pergunta: "Qual é o pré-requisito para participar do retiro de Introdução aos Dons?",
+    opcoes: [
+      "Ter concluído a Formação Específica de Ministérios.",
+      "Ter participado apenas do encontro de Pesca.",
+      "Ter participado do Seminário de Vida no Espírito Santo e da Experiência de Oração.",
+      "Ter concluído o Módulo Básico completo."
+    ],
+    resposta: 2,
+    explicacao: "A Introdução aos Dons vem depois do SVE e da Experiência de Oração; é um retiro de fim de semana cujo elemento central são as oficinas práticas sobre os dons infusos e carismáticos.",
+    referencia: "Processo Formativo — Fase Querigmática"
+  },
+
+  {
+    id: "pf-11", modulo: "processo", tema: "Fase Catequética", essencial: true,
+    pergunta: "Qual é o objetivo da Formação Humana 1, primeira etapa da Fase Catequética?",
+    opcoes: [
+      "Preparar os participantes para coordenar o Núcleo de Serviço.",
+      "Apresentar os documentos do Concílio Vaticano II.",
+      "Ensinar a estrutura e o funcionamento dos ministérios da RCC.",
+      "Levar os participantes a redescobrir sua identidade de filhos amados de Deus, criados à sua imagem e semelhança."
+    ],
+    resposta: 3,
+    explicacao: "A FH1 é um retiro de fim de semana que aprofunda quem é o homem, a dignidade da imagem divina, a liberdade e a vocação à união com Deus; é apresentada como base para toda a formação seguinte.",
+    referencia: "Processo Formativo — Fase Catequética"
+  },
+
+  {
+    id: "pf-12", modulo: "processo", tema: "Fase Catequética", essencial: false,
+    pergunta: "Que orientação a Cartilha dá sobre o ritmo de aplicação das seis apostilas do Módulo Básico?",
+    opcoes: [
+      "Devem ser aplicadas em uma única noite, para não dispersar o grupo.",
+      "O formato é flexível — fins de semana, sábados/domingos ou encontros semanais noturnos —, mas é preciso manter a continuidade e evitar intervalos longos.",
+      "Cada apostila deve ser estudada individualmente, sem encontros presenciais.",
+      "Só podem ser usadas após a conclusão da Fase Serviço."
+    ],
+    resposta: 1,
+    explicacao: "O Módulo Básico pode ser desenvolvido em diferentes formatos, conforme a realidade do grupo; o essencial é garantir continuidade e pastoreio ao longo do caminho.",
+    referencia: "Processo Formativo — Fase Catequética"
+  },
+
+  {
+    id: "pf-13", modulo: "processo", tema: "Fase Catequética", essencial: false,
+    pergunta: "Qual é a ênfase da Formação Humana 2?",
+    opcoes: [
+      "Compreender que em Cristo somos um só corpo e viver as relações com os outros a partir da relação com Deus.",
+      "Aprender técnicas de pregação e de música para a Reunião de Oração.",
+      "Estudar a história da Igreja desde os primeiros séculos até hoje.",
+      "Aprofundar exclusivamente o dom das línguas e da profecia."
+    ],
+    resposta: 0,
+    explicacao: "A FH2 é um retiro de fim de semana sobre a vida fraterna, a afetividade, a ética e a moral, a caridade e a presença cristã na sociedade, partindo da filiação divina que nos torna irmãos.",
+    referencia: "Processo Formativo — Fase Catequética"
+  },
+
+  {
+    id: "pf-14", modulo: "processo", tema: "Fase Serviço", essencial: true,
+    pergunta: "O que é o conteúdo 'Orientações para o Serviço na RCC'?",
+    opcoes: [
+      "Um módulo opcional voltado apenas aos bispos e sacerdotes da diocese.",
+      "A primeira apostila do Módulo Básico, aplicada antes do SVE.",
+      "Uma formação específica de música e artes oferecida pela coordenação nacional.",
+      "O primeiro conteúdo trabalhado com quem ingressa na equipe de serviço, alinhando espiritualidade e prática ministerial."
+    ],
+    resposta: 3,
+    explicacao: "As Orientações preparam a pessoa para servir na célula principal do Movimento, que é o Grupo de Oração; exigem a conclusão do Módulo Básico e abordam as atitudes do servo e o funcionamento do Núcleo de Serviço.",
+    referencia: "Processo Formativo — Fase Serviço"
+  },
+
+  {
+    id: "pf-15", modulo: "processo", tema: "Fase Serviço", essencial: false,
+    pergunta: "Sobre a Formação Específica de Ministérios, qual afirmação está de acordo com a Cartilha?",
+    opcoes: [
+      "É ministrada pela Coordenação Nacional sem participação do ministério local.",
+      "Dispensa a passagem pela Formação de Formadores para os que ensinam em ministérios.",
+      "Cada ministério promove sua própria formação, em comunhão com as orientações nacional e arquidiocesana, e seus formadores devem ter passado pela Formação de Formadores.",
+      "Substitui as Orientações para o Serviço e pode ser cursada antes do Módulo Básico."
+    ],
+    resposta: 2,
+    explicacao: "A Formação Específica é responsabilidade de cada ministério, sempre alinhada às coordenações e precedida das Orientações para o Serviço; quem forma formadores precisa da devida capacitação.",
+    referencia: "Processo Formativo — Fase Serviço"
+  },
+
+  {
+    id: "pf-16", modulo: "processo", tema: "Grupo de Perseverança", essencial: true,
+    pergunta: "Quais são os três momentos de cada encontro do Grupo de Perseverança?",
+    opcoes: [
+      "Louvor, pregação e encerramento com bênção.",
+      "Oração (ciclo carismático), formação (ensino) e partilha de vida.",
+      "Leitura de documentos, avaliação e votação de metas.",
+      "Estudo individual, prova escrita e correção."
+    ],
+    resposta: 1,
+    explicacao: "O Grupo de Perseverança caminha junto com o Processo Formativo sem substituí-lo; seus encontros, realizados semanalmente ou a cada quinze dias em dia e horário diferentes do Grupo de Oração, unem oração carismática, ensino e partilha.",
+    referencia: "Processo Formativo — Grupo de Perseverança"
+  },
+
+  {
+    id: "pf-17", modulo: "processo", tema: "Grupo de Perseverança", essencial: false,
+    pergunta: "O que se oferece aos novatos que aguardam o início das etapas de retiro?",
+    opcoes: [
+      "Nada é oferecido até o início do Seminário de Vida no Espírito Santo.",
+      "A Formação Específica do Ministério escolhido.",
+      "A Formação de Formadores, em caráter antecipado.",
+      "O Grupo de Perseverança — Crescimento, com conteúdos de introdução espiritual."
+    ],
+    resposta: 3,
+    explicacao: "Enquanto esperam o começo dos retiros, os novatos são acompanhados com um itinerário próprio do Grupo de Perseverança, voltado à introdução espiritual e ao crescimento na fé.",
+    referencia: "Processo Formativo — Grupo de Perseverança"
+  },
+
+  {
+    id: "pf-18", modulo: "processo", tema: "Acompanhamento", essencial: false,
+    pergunta: "Qual atitude está alinhada às orientações da Cartilha para o coordenador do Processo Formativo?",
+    opcoes: [
+      "Mapear os participantes para saber em que etapa cada um está e cuidar do pastoreio efetivo ao longo do caminho.",
+      "Realizar o processo inteiramente à distância, substituindo os retiros presenciais por vídeos.",
+      "Adaptar livremente cada etapa conforme a preferência do grupo e apressar os encontros.",
+      "Deixar longos intervalos entre as etapas para que o grupo descanse."
+    ],
+    resposta: 0,
+    explicacao: "O coordenador deve acompanhar individualmente cada participante, conhecer a etapa de cada um, valorizar os encontros presenciais e não encurtar nem pular as etapas.",
+    referencia: "Processo Formativo — Acompanhamento"
+  },
+
+  /* ------------------- Formação de Formadores 3 — Sagrado Magistério ------------------- */
+
+  {
+    id: "ff3-01", modulo: "ff3", tema: "Revelação e Tradição", essencial: true,
+    pergunta: "O que significa dizer que, em Jesus, a Revelação está completa, mas ainda não plenamente explicitada?",
+    opcoes: [
+      "Que a Igreja ainda pode acrescentar novas verdades essenciais ao depósito da fé.",
+      "Que Deus já disse tudo em seu Filho, mas a compreensão da fé se amplia ao longo dos séculos sob a ação do Espírito Santo.",
+      "Que a Sagrada Escritura foi encerrada no século XX, quando a doutrina foi toda sistematizada.",
+      "Que as aparições particulares substituem a Revelação pública até a volta do Senhor."
+    ],
+    resposta: 1,
+    explicacao: "A Revelação pública está completa em Cristo e não haverá outra antes de sua vinda gloriosa; contudo, o Espírito Santo ajuda a Igreja a absorver cada vez mais o seu alcance (cf. CIC 65-66).",
+    referencia: "Sagrado Magistério — Revelação e Tradição"
+  },
+
+  {
+    id: "ff3-02", modulo: "ff3", tema: "Revelação e Tradição", essencial: false,
+    pergunta: "Qual é o valor das revelações privadas reconhecidas pela Igreja, como as ligadas a Santa Margarida Maria e Santa Faustina?",
+    opcoes: [
+      "Elas completam o depósito da fé, acrescentando doutrinas novas.",
+      "Elas substituem a Sagrada Escritura na vida de oração dos fiéis.",
+      "Elas são obrigatórias para todos os católicos e devem constar no Credo.",
+      "Elas não completam a Revelação, mas ajudam os fiéis a vivenciá-la melhor."
+    ],
+    resposta: 3,
+    explicacao: "A Revelação pública, transmitida pelos Apóstolos e seus sucessores, é o depósito da fé; as revelações privadas, quando reconhecidas, são auxílios para a vida cristã, não novas fontes de doutrina.",
+    referencia: "Sagrado Magistério — Revelação e Tradição"
+  },
+
+  {
+    id: "ff3-03", modulo: "ff3", tema: "Revelação e Tradição", essencial: true,
+    pergunta: "Como a Dei Verbum descreve a relação entre Sagrada Escritura, Sagrada Tradição e Sagrado Magistério?",
+    opcoes: [
+      "Estão tão unidos que nenhum subsiste sem os outros, e juntos cooperam para a salvação.",
+      "A Escritura é a única fonte, e a Tradição e o Magistério têm valor apenas histórico.",
+      "O Magistério está acima da Palavra de Deus e pode definir novos conteúdos de fé.",
+      "Cada pilar atua de modo independente, sem necessidade de comunhão entre eles."
+    ],
+    resposta: 0,
+    explicacao: "A Tradição, a Escritura e o Magistério brotam da mesma fonte divina e formam um só depósito da Palavra de Deus; por isso são inseparáveis na vida da Igreja (DV 9-10).",
+    referencia: "Sagrado Magistério — Revelação e Tradição"
+  },
+
+  {
+    id: "ff3-04", modulo: "ff3", tema: "Sagrado Magistério", essencial: true,
+    pergunta: "O que é o Sagrado Magistério?",
+    opcoes: [
+      "O conjunto de teólogos aprovados que elaboram pareceres para o Papa.",
+      "A função de governar a Igreja, exercida exclusivamente pelos cardeais.",
+      "A função de ensinar própria da autoridade da Igreja, exercida pelo Papa e pelos bispos em comunhão com ele.",
+      "O tribunal eclesiástico responsável por julgar questões disciplinares."
+    ],
+    resposta: 2,
+    explicacao: "O Magistério é confiado ao sucessor de Pedro e aos sucessores dos Apóstolos unidos a ele, que recebem a missão de interpretar autenticamente a Palavra de Deus (cf. Lc 10,16).",
+    referencia: "Sagrado Magistério — Sagrado Magistério"
+  },
+
+  {
+    id: "ff3-05", modulo: "ff3", tema: "Infalibilidade", essencial: true,
+    pergunta: "Em que situação o Magistério é exercido de forma extraordinária e infalível?",
+    opcoes: [
+      "Sempre que o Papa publica uma encíclica destinada a toda a Igreja.",
+      "Em um Concílio Ecumênico ou quando o Papa define uma doutrina ex cathedra em matéria de fé e costumes.",
+      "Quando uma conferência episcopal publica uma nota pastoral sobre questões sociais.",
+      "Quando o Papa concede uma entrevista ou escreve um artigo pessoal."
+    ],
+    resposta: 1,
+    explicacao: "O Magistério ordinário se dá no exercício contínuo do Papa e dos bispos; o extraordinário ocorre em definições solenes, como nos concílios ecumênicos ou em pronunciamentos ex cathedra, que são infalíveis em fé e moral (cf. LG 25).",
+    referencia: "Sagrado Magistério — Infalibilidade"
+  },
+
+  {
+    id: "ff3-06", modulo: "ff3", tema: "Sagrado Magistério", essencial: false,
+    pergunta: "O que significa afirmar que o Magistério está a serviço da Palavra de Deus?",
+    opcoes: [
+      "Que ele pode alterar a Escritura quando necessário para atualizá-la.",
+      "Que ele cria a Tradição a partir de suas próprias decisões.",
+      "Que ele não precisa ouvir o que o Espírito Santo transmite à Igreja.",
+      "Que ele não está acima da Palavra, mas a escuta, guarda e expõe fielmente com a assistência do Espírito."
+    ],
+    resposta: 3,
+    explicacao: "O Magistério ensina apenas o que foi transmitido; não governa a Palavra, mas se coloca sob ela, ouvindo-a piedosamente, guardando-a santamente e explicando-a fielmente (cf. CIC 86).",
+    referencia: "Sagrado Magistério — Sagrado Magistério"
+  },
+
+  {
+    id: "ff3-07", modulo: "ff3", tema: "Documentos do Magistério", essencial: false,
+    pergunta: "Qual tipo de documento do Magistério é definido como ato de iniciativa própria do Papa, como a carta Porta fidei?",
+    opcoes: [
+      "Motu Proprio.",
+      "Encíclica.",
+      "Exortação Apostólica.",
+      "Bula."
+    ],
+    resposta: 0,
+    explicacao: "O Motu Proprio nasce de iniciativa do próprio Pontífice; a encíclica é carta circular a toda a Igreja, a exortação apostólica costuma seguir um sínodo, e a bula é um documento solene que toma nome do selo de chumbo (bulla).",
+    referencia: "Sagrado Magistério — Documentos do Magistério"
+  },
+
+  {
+    id: "ff3-08", modulo: "ff3", tema: "Concílios", essencial: false,
+    pergunta: "Qual Concílio Ecumênico proclamou Maria como Theotókos, Mãe de Deus, contra a heresia de Nestório?",
+    opcoes: [
+      "Concílio de Niceia I (325).",
+      "Concílio de Constantinopla I (381).",
+      "Concílio de Éfeso (431).",
+      "Concílio de Calcedônia (451)."
+    ],
+    resposta: 2,
+    explicacao: "Éfeso (431) defendeu a unidade da pessoa de Cristo ao chamar Maria de Mãe de Deus; Calcedônia, em 451, precisou que em Cristo há duas naturezas, humana e divina, em uma única pessoa.",
+    referencia: "Sagrado Magistério — Concílios"
+  },
+
+  {
+    id: "ff3-09", modulo: "ff3", tema: "Concílio Vaticano II", essencial: true,
+    pergunta: "O que o Vaticano II entende por aggiornamento?",
+    opcoes: [
+      "A adoção da mentalidade do mundo contemporâneo como critério de fé.",
+      "A renovação da Igreja para escutar e ir ao encontro do mundo, atenta aos sinais dos tempos, sem se conformar a ele.",
+      "O fim das estruturas eclesiais e de toda autoridade na Igreja.",
+      "A tradução dos documentos conciliares para as línguas modernas."
+    ],
+    resposta: 1,
+    explicacao: "Aggiornamento significa atualizar, rejuvenescer e renovar: a Igreja se abre ao diálogo com o mundo para anunciar melhor o Evangelho, sem se amoldar ao espírito do mundo (cf. Rm 12,2).",
+    referencia: "Sagrado Magistério — Concílio Vaticano II"
+  },
+
+  {
+    id: "ff3-10", modulo: "ff3", tema: "Documentos do Vaticano II", essencial: true,
+    pergunta: "Como se compõem os 16 documentos do Concílio Vaticano II?",
+    opcoes: [
+      "12 constituições, 2 decretos e 2 declarações.",
+      "6 constituições, 6 decretos e 4 declarações.",
+      "4 constituições, 4 decretos e 8 declarações.",
+      "4 constituições, 9 decretos e 3 declarações."
+    ],
+    resposta: 3,
+    explicacao: "São quatro constituições (Dei Verbum, Lumen Gentium, Sacrosanctum Concilium e Gaudium et Spes), nove decretos e três declarações (Gravissimum educationis, Nostra aetate e Dignitatis humanae).",
+    referencia: "Sagrado Magistério — Documentos do Vaticano II"
+  },
+
+  {
+    id: "ff3-11", modulo: "ff3", tema: "Documentos do Vaticano II", essencial: true,
+    pergunta: "Qual das associações entre constituição conciliar e seu tema está correta?",
+    opcoes: [
+      "Gaudium et Spes — a Igreja no mundo contemporâneo.",
+      "Dei Verbum — a Sagrada Liturgia.",
+      "Lumen Gentium — a Revelação Divina.",
+      "Sacrosanctum Concilium — a Igreja e os leigos."
+    ],
+    resposta: 0,
+    explicacao: "As quatro constituições tratam da Revelação (Dei Verbum), da Igreja (Lumen Gentium), da Liturgia (Sacrosanctum Concilium) e da Igreja no mundo (Gaudium et Spes, de caráter pastoral).",
+    referencia: "Sagrado Magistério — Documentos do Vaticano II"
+  },
+
+  {
+    id: "ff3-12", modulo: "ff3", tema: "Documentos do Vaticano II", essencial: false,
+    pergunta: "Qual decreto do Vaticano II é dedicado especificamente ao apostolado dos leigos?",
+    opcoes: [
+      "Ad gentes.",
+      "Unitatis redintegratio.",
+      "Apostolicam actuositatem.",
+      "Christus Dominus."
+    ],
+    resposta: 2,
+    explicacao: "Apostolicam actuositatem trata do apostolado dos leigos; Ad gentes aborda a missão, Unitatis redintegratio o ecumenismo e Christus Dominus os bispos.",
+    referencia: "Sagrado Magistério — Documentos do Vaticano II"
+  },
+
+  {
+    id: "ff3-13", modulo: "ff3", tema: "Paulo VI e João Paulo II", essencial: true,
+    pergunta: "Quais são as três vias de evangelização destacadas por São Paulo VI na Evangelii Nuntiandi?",
+    opcoes: [
+      "Campanhas publicitárias, redes sociais e grandes shows.",
+      "Testemunho de vida, pregação e contato pessoal.",
+      "Estudo acadêmico da teologia, debate público e caridade institucional.",
+      "Somente a oração litúrgica e a administração dos sacramentos."
+    ],
+    resposta: 1,
+    explicacao: "A Evangelii Nuntiandi recorda que o primeiro meio é o testemunho de vida, unido à pregação da Palavra e ao contato pessoal, pois a fé nasce também do encontro entre pessoas.",
+    referencia: "Sagrado Magistério — Paulo VI e João Paulo II"
+  },
+
+  {
+    id: "ff3-14", modulo: "ff3", tema: "Paulo VI e João Paulo II", essencial: false,
+    pergunta: "Como São João Paulo II descreve a fé e a razão na encíclica Fides et Ratio?",
+    opcoes: [
+      "Como caminhos opostos que nunca podem dialogar.",
+      "Como realidades em que a razão deve substituir a fé no mundo atual.",
+      "Como duas dimensões independentes, cada uma suficiente para alcançar a verdade plena.",
+      "Como duas asas que elevam o espírito humano à contemplação da verdade."
+    ],
+    resposta: 3,
+    explicacao: "A Fides et Ratio defende que fé e razão se apoiam e se iluminam mutuamente, respondendo ao relativismo, ao agnosticismo e ao ceticismo; a cruz de Cristo oferece à razão a resposta que ela busca.",
+    referencia: "Sagrado Magistério — Paulo VI e João Paulo II"
+  },
+
+  {
+    id: "ff3-15", modulo: "ff3", tema: "Bento XVI e Francisco", essencial: false,
+    pergunta: "Qual encíclica de Bento XVI trata de Deus como amor, apresentando eros e ágape e a caridade como essencial à Igreja?",
+    opcoes: [
+      "Deus caritas est (2005).",
+      "Spe salvi (2007).",
+      "Caritas in veritate (2009).",
+      "Lumen fidei (2013)."
+    ],
+    resposta: 0,
+    explicacao: "Deus caritas est reflete sobre o amor humano e divino e recorda que a caridade é constitutiva da Igreja; Spe salvi trata da esperança e Caritas in veritate do desenvolvimento humano integral.",
+    referencia: "Sagrado Magistério — Bento XVI e Francisco"
+  },
+
+  {
+    id: "ff3-16", modulo: "ff3", tema: "Bento XVI e Francisco", essencial: false,
+    pergunta: "Na exortação Gaudete et Exsultate, qual é o ensinamento central do Papa Francisco sobre a santidade?",
+    opcoes: [
+      "A santidade é reservada aos sacerdotes, religiosos e religiosas.",
+      "A santidade exige abandonar as tarefas cotidianas e retirar-se do mundo.",
+      "Todos são chamados à santidade, vivida com amor nas ocupações de cada dia — a santidade 'ao pé da porta'.",
+      "A santidade depende de grandes obras extraordinárias e de reconhecimento público."
+    ],
+    resposta: 2,
+    explicacao: "Gaudete et exsultate sublinha que pais, trabalhadores, doentes e consagrados podem ser santos no cotidiano, por meio de pequenos gestos de amor e do discernimento no combate espiritual.",
+    referencia: "Sagrado Magistério — Bento XVI e Francisco"
+  },
+
+  {
+    id: "ff3-17", modulo: "ff3", tema: "CELAM", essencial: false,
+    pergunta: "Qual foi o tema da V Conferência Geral do Episcopado Latino-Americano e do Caribe, realizada em Aparecida em 2007?",
+    opcoes: [
+      "A Igreja na atual transformação da América Latina à luz do Concílio.",
+      "Discípulos e missionários de Jesus Cristo, para que nele nossos povos tenham vida.",
+      "Nova evangelização, promoção humana e cultura cristã.",
+      "A evangelização no presente e no futuro da América Latina."
+    ],
+    resposta: 1,
+    explicacao: "Em Aparecida (2007), presidida na abertura por Bento XVI e com o Cardeal Bergoglio na comissão de redação, o tema foi 'Discípulos e missionários de Jesus Cristo, para que nele nossos povos tenham vida'. As demais opções correspondem a Medellín, Santo Domingo e Puebla.",
+    referencia: "Sagrado Magistério — CELAM"
+  },
+
+  {
+    id: "ff3-18", modulo: "ff3", tema: "Leão XIV", essencial: false,
+    pergunta: "Qual documento do Papa Leão XIV trata da dignidade da pessoa humana no tempo da inteligência artificial?",
+    opcoes: [
+      "Dilexi te.",
+      "In unitate fidei.",
+      "Spes non confundit.",
+      "Magnifica humanitas."
+    ],
+    resposta: 3,
+    explicacao: "Magnifica humanitas, encíclica de 2026, reflete sobre a pessoa humana na era da inteligência artificial; Dilexi te trata do amor aos pobres, In unitate fidei recorda os 1700 anos de Niceia e Spes non confundit é a bula de Francisco que convocou o Jubileu da Esperança.",
+    referencia: "Sagrado Magistério — Leão XIV"
+  },
+
+  /* ------------------- A Santa Missa ------------------- */
+
+  {
+    id: "sm-01", modulo: "missa", tema: "Sentido da Missa", essencial: true,
+    pergunta: "De onde vem a palavra “Missa” e o que ela diz sobre o sentido da celebração?",
+    opcoes: [
+      "Do grego eucharistia, que significa apenas “sacrifício cruento”.",
+      "Do latim missa, ligada à despedida e ao envio; recorda que a celebração desemboca na missão.",
+      "Do hebraico aleluia, que designa exclusivamente o canto de entrada.",
+      "Do latim calix, que indica apenas o cálice consagrado."
+    ],
+    resposta: 1,
+    explicacao: "O nome vem do latim missa, relacionado a dimissio (despedida) e missio (envio): a celebração termina e a missão começa.",
+    referencia: "Santa Missa — Sentido da Missa"
+  },
+
+  {
+    id: "sm-02", modulo: "missa", tema: "Sentido da Missa", essencial: true,
+    pergunta: "Como a Igreja entende a Santa Missa em relação ao sacrifício da cruz?",
+    opcoes: [
+      "A Missa repete o Calvário novamente, oferecendo um novo sacrifício além do de Cristo.",
+      "A Missa é apenas uma lembrança subjetiva da Paixão, sem presença do sacrifício redentor.",
+      "A Missa torna presente de modo sacramental o único sacrifício da cruz, sem repeti-lo, e comunica seus frutos.",
+      "A Missa substitui a necessidade de os fiéis unirem suas vidas ao sacrifício de Cristo."
+    ],
+    resposta: 2,
+    explicacao: "É memorial no sentido sacramental: não acrescenta nem repete o Calvário (Hb 7,27; 9,26-28), mas torna presente o sacrifício redentor e aplica seus frutos — adoração, ação de graças, reparação e súplica.",
+    referencia: "Santa Missa — Sentido da Missa"
+  },
+
+  {
+    id: "sm-03", modulo: "missa", tema: "Ritos Iniciais", essencial: true,
+    pergunta: "Qual é a finalidade principal dos Ritos Iniciais da Missa?",
+    opcoes: [
+      "Reunir a comunidade e dispô-la para escutar a Palavra e celebrar dignamente a Eucaristia.",
+      "Conceder a absolvição sacramental dos pecados graves antes da comunhão.",
+      "Substituir a procissão de entrada e a Liturgia da Palavra nas celebrações dominicais.",
+      "Apresentar os avisos paroquiais e recolher as oferendas dos fiéis."
+    ],
+    resposta: 0,
+    explicacao: "Os Ritos Iniciais constituem a assembleia e a preparam interiormente para ouvir Deus e celebrar o memorial da salvação (IGMR 46).",
+    referencia: "Santa Missa — Ritos Iniciais"
+  },
+
+  {
+    id: "sm-04", modulo: "missa", tema: "Ritos Iniciais", essencial: false,
+    pergunta: "Qual afirmação sobre a monição ambiental e a acolhida nos Ritos Iniciais está correta?",
+    opcoes: [
+      "O comentarista deve dizer que a assembleia vai acolher o celebrante e a procissão de entrada.",
+      "A monição deve ser longa e improvisada para prender a atenção antes da liturgia.",
+      "Quem é acolhida é a comunidade, e quem a recebe é o próprio Cristo; a monição deve ser breve e preparada.",
+      "A monição substitui o silêncio inicial e deve ser seguida imediatamente pelo canto do Glória."
+    ],
+    resposta: 2,
+    explicacao: "A monição serve à celebração, ajuda o povo a entrar no mistério, deve ser breve e preparada, sendo seguida de silêncio; quem acolhe é Cristo.",
+    referencia: "Santa Missa — Ritos Iniciais"
+  },
+
+  {
+    id: "sm-05", modulo: "missa", tema: "Ritos Iniciais", essencial: true,
+    pergunta: "Sobre o ato penitencial da Missa, qual afirmação é correta?",
+    opcoes: [
+      "Tem a mesma eficácia do sacramento da Penitência e absolve qualquer pecado, inclusive os graves.",
+      "É apenas um gesto simbólico sem relação com o perdão dos pecados veniais.",
+      "Pode ser sempre omitido, em qualquer circunstância, durante todo o ano litúrgico.",
+      "Não é sacramento e não substitui a Confissão; com contrição, ajuda a obter perdão dos pecados veniais, e o pecado grave exige confissão antes da comunhão."
+    ],
+    resposta: 3,
+    explicacao: "O ato penitencial não tem eficácia sacramental; com contrição alcança o perdão dos pecados veniais, mas quem tem consciência de pecado grave deve recorrer à Penitência antes de comungar (CIC 1385, 1415).",
+    referencia: "Santa Missa — Ritos Iniciais"
+  },
+
+  {
+    id: "sm-06", modulo: "missa", tema: "Ritos Iniciais", essencial: false,
+    pergunta: "Qual conjunto de informações sobre o Glória na Missa está correto?",
+    opcoes: [
+      "É um hino de louvor ao Pai e a Cristo, Cordeiro de Deus, inspirado no canto dos anjos em Belém; é omitido no Advento e na Quaresma.",
+      "É uma oração penitencial que pede perdão pelos pecados e só se reza na Quaresma.",
+      "Pode ser substituído por qualquer canto escolhido pela equipe de liturgia.",
+      "É cantado apenas nas Missas feriais, sem valor especial nos domingos e solenidades."
+    ],
+    resposta: 0,
+    explicacao: "O Glória é hino de louvor cristológico (cf. Lc 2,14), entoado em domingos, festas e solenidades, exceto no Advento e na Quaresma; seu texto não pode ser trocado por outro.",
+    referencia: "Santa Missa — Ritos Iniciais"
+  },
+
+  {
+    id: "sm-07", modulo: "missa", tema: "Liturgia da Palavra", essencial: true,
+    pergunta: "Na Liturgia da Palavra, o que a Igreja professa sobre a leitura das Escrituras?",
+    opcoes: [
+      "Que a leitura é apenas um momento informativo, sem relação direta com a voz de Deus.",
+      "Que é o próprio Deus quem fala ao seu povo, e Cristo está presente na sua Palavra.",
+      "Que a Palavra só se torna viva quando o sacerdote a explica na homilia.",
+      "Que os leitores leigos tornam a Palavra presente por mérito próprio, independentemente de Cristo."
+    ],
+    resposta: 1,
+    explicacao: "Quando a Escritura é lida na assembleia, Deus fala ao seu povo e Cristo, presente na Palavra, anuncia o Evangelho (SC 7; IGMR 29).",
+    referencia: "Santa Missa — Liturgia da Palavra"
+  },
+
+  {
+    id: "sm-08", modulo: "missa", tema: "Liturgia da Palavra", essencial: false,
+    pergunta: "Sobre a homilia, qual afirmação está conforme a liturgia da Igreja?",
+    opcoes: [
+      "É um comentário opcional fora da liturgia, que qualquer pessoa pode fazer sem preparação.",
+      "Serve para dar avisos da comunidade e substituir a profissão de fé.",
+      "Faz parte da liturgia, atualiza a Palavra proclamada e conduz à Eucaristia; é normalmente feita pelo sacerdote ou diácono.",
+      "É reservada exclusivamente ao bispo diocesano, mesmo quando ausente."
+    ],
+    resposta: 2,
+    explicacao: "A homilia integra a Liturgia da Palavra e é como que sua continuação (SC 52), conduzindo os fiéis ao mistério eucarístico.",
+    referencia: "Santa Missa — Liturgia da Palavra"
+  },
+
+  {
+    id: "sm-09", modulo: "missa", tema: "Liturgia da Palavra", essencial: false,
+    pergunta: "O que se deve observar a respeito do salmo responsorial?",
+    opcoes: [
+      "É a resposta de louvor à primeira leitura e não pode ser substituído por outro canto; de preferência, deve ser cantado nos domingos e solenidades.",
+      "É facultativo durante todo o ano, podendo ser trocado por um canto de meditação escolhido pela equipe.",
+      "Só é proclamado nas Missas feriais, quando não há segunda leitura.",
+      "É lido pelo sacerdote do ambão depois do Evangelho."
+    ],
+    resposta: 0,
+    explicacao: "O salmo é resposta orante à Palavra e parte do Lecionário do dia; a substituição por outro canto não é permitida.",
+    referencia: "Santa Missa — Liturgia da Palavra"
+  },
+
+  {
+    id: "sm-10", modulo: "missa", tema: "Ano Litúrgico e Lecionário", essencial: true,
+    pergunta: "No ciclo dominical do Lecionário, como se distribuem os Evangelhos nos anos A, B e C?",
+    opcoes: [
+      "Ano A: Marcos; Ano B: Lucas; Ano C: Mateus, com João em todos os domingos.",
+      "Ano A: Mateus; Ano B: Marcos; Ano C: Lucas, com João proclamado em tempos fortes, como a Páscoa.",
+      "Ano A: Lucas; Ano B: Mateus; Ano C: Marcos, sem leitura de João.",
+      "Os três anos usam apenas o Evangelho de João, variando somente as leituras do Antigo Testamento."
+    ],
+    resposta: 1,
+    explicacao: "No domingo, o Lecionário propõe três anos: A (Mateus), B (Marcos) e C (Lucas); João aparece em tempos fortes, como o Tempo Pascal e o discurso do Pão da Vida.",
+    referencia: "Santa Missa — Ano Litúrgico e Lecionário"
+  },
+
+  {
+    id: "sm-11", modulo: "missa", tema: "Ano Litúrgico e Lecionário", essencial: false,
+    pergunta: "Qual é o significado litúrgico da cor vermelha e em que ocasiões ela é usada?",
+    opcoes: [
+      "Simboliza esperança e fé; é usada nas Missas do Tempo Comum.",
+      "Simboliza contrição e penitência; é usada apenas no Advento e na Quaresma.",
+      "Simboliza luz, alegria e glória; é usada no Natal e no Tempo Pascal.",
+      "Simboliza o fogo do Espírito, o martírio e o Sangue de Cristo; é usada em Pentecostes, nos Ramos, na Sexta-feira Santa e nas festas de apóstolos e mártires."
+    ],
+    resposta: 3,
+    explicacao: "O vermelho recorda o Espírito Santo, o sangue dos mártires e a Paixão do Senhor; as demais cores correspondem a outros tempos e mistérios.",
+    referencia: "Santa Missa — Ano Litúrgico e Lecionário"
+  },
+
+  {
+    id: "sm-12", modulo: "missa", tema: "Liturgia Eucarística", essencial: true,
+    pergunta: "Quais quatro ações de Jesus na Última Ceia estruturam a Liturgia Eucarística?",
+    opcoes: [
+      "Tomou o pão e o cálice, deu graças, partiu o pão e o deu aos discípulos.",
+      "Leu a Escritura, cantou um salmo, pronunciou a bênção e despediu os discípulos.",
+      "Lavou os pés, instituiu a caridade, anunciou a Paixão e prometeu o Espírito.",
+      "Rezou o Pai-Nosso, partiu o pão, derramou o vinho e enviou os apóstolos às nações."
+    ],
+    resposta: 0,
+    explicacao: "A Igreja organiza a Liturgia Eucarística conforme o gesto de Cristo: preparação das oferendas, ação de graças, fração do pão e comunhão (Lc 22,19-20; IGMR 72).",
+    referencia: "Santa Missa — Liturgia Eucarística"
+  },
+
+  {
+    id: "sm-13", modulo: "missa", tema: "Liturgia Eucarística", essencial: false,
+    pergunta: "Na preparação das oferendas, o que significa a gota de água colocada no vinho?",
+    opcoes: [
+      "Indica a quantidade de água necessária para diluir o vinho antes da consagração.",
+      "Representa os pecados da assembleia que serão apagados no cálice.",
+      "Expressa a união da humanidade com a divindade de Cristo.",
+      "Simboliza apenas o batismo das crianças durante a Missa."
+    ],
+    resposta: 2,
+    explicacao: "Ao misturar água e vinho, a Igreja recorda a união entre a humanidade e a divindade de Jesus, que se fez homem por nós.",
+    referencia: "Santa Missa — Liturgia Eucarística"
+  },
+
+  {
+    id: "sm-14", modulo: "missa", tema: "Oração Eucarística", essencial: true,
+    pergunta: "O que é a epíclese dentro da Oração Eucarística?",
+    opcoes: [
+      "O relato da instituição da Eucaristia com as palavras de Jesus sobre o pão e o cálice.",
+      "A oração que o sacerdote faz em silêncio durante o rito da paz.",
+      "O hino dos anjos que proclama a santidade de Deus no início da anáfora.",
+      "A invocação do Espírito Santo sobre o pão, o vinho e a assembleia, para que se tornem Corpo e Sangue de Cristo e um só corpo nele."
+    ],
+    resposta: 3,
+    explicacao: "Na epíclese pede-se ao Pai que envie o Espírito sobre as oferendas e sobre os comungantes; é o momento em que a Missa se mostra como um Pentecostes cotidiano (CIC 1105-1106).",
+    referencia: "Santa Missa — Oração Eucarística"
+  },
+
+  {
+    id: "sm-15", modulo: "missa", tema: "Oração Eucarística", essencial: false,
+    pergunta: "O que significa a anamnese na Oração Eucarística?",
+    opcoes: [
+      "É uma recordação apenas mental e afetiva da Paixão, sem eficácia sacramental.",
+      "É o memorial bíblico, que torna presente o evento salvador de Cristo, sua Paixão, Morte, Ressurreição e vinda gloriosa.",
+      "É a lista das intenções pelos vivos e pelos falecidos apresentada ao Pai.",
+      "É a assinatura da assembleia que confirma a consagração já realizada."
+    ],
+    resposta: 1,
+    explicacao: "A anamnese não é simples lembrança: no sentido bíblico do memorial, proclama e atualiza o mistério pascal que nos reconcilia com o Pai (CIC 1362-1367).",
+    referencia: "Santa Missa — Oração Eucarística"
+  },
+
+  {
+    id: "sm-16", modulo: "missa", tema: "Presença Real", essencial: true,
+    pergunta: "O que afirma a doutrina da transubstanciação?",
+    opcoes: [
+      "Que as aparências sensíveis do pão e do vinho deixam de existir ao serem consagrados.",
+      "Que Cristo se faz presente apenas espiritualmente na comunidade reunida, sem mudança das oferendas.",
+      "Que, pela consagração, a substância do pão e do vinho se torna o Corpo e o Sangue de Cristo, permanecendo as espécies sensíveis.",
+      "Que o pão e o vinho continuam sendo substancialmente pão e vinho, mas recebem um novo significado simbólico."
+    ],
+    resposta: 2,
+    explicacao: "O termo, afirmado pelo Concílio de Trento (CIC 1376), designa a mudança da realidade profunda das oferendas, enquanto cor, sabor e textura permanecem.",
+    referencia: "Santa Missa — Presença Real"
+  },
+
+  {
+    id: "sm-17", modulo: "missa", tema: "Presença Real", essencial: false,
+    pergunta: "Sobre a Presença Real de Cristo na Eucaristia, qual afirmação é correta?",
+    opcoes: [
+      "Cristo está presente verdadeira, real e substancialmente nas espécies eucarísticas, com Corpo, Sangue, Alma e Divindade, e essa presença permanece enquanto subsistem as espécies.",
+      "A presença de Cristo termina abruptamente no fim do rito da comunhão, mesmo que as hóstias consagradas permaneçam no sacrário.",
+      "A Eucaristia é apenas um sinal memorial da presença espiritual de Jesus no meio dos fiéis.",
+      "A presença real é fruto da fé de quem comunga, e não das palavras da consagração."
+    ],
+    resposta: 0,
+    explicacao: "A Igreja professa a presença real e substancial (CIC 1374) e sua permanência nas espécies guardadas, base da adoração eucarística e da visita ao Santíssimo (CIC 1377).",
+    referencia: "Santa Missa — Presença Real"
+  },
+
+  {
+    id: "sm-18", modulo: "missa", tema: "Milagres Eucarísticos", essencial: false,
+    pergunta: "Qual afirmação sobre os milagres eucarísticos está de acordo com a prudência da Igreja?",
+    opcoes: [
+      "Todo católico é obrigado a crer em cada milagre eucarístico particular como artigo de fé.",
+      "Os milagres eucarísticos substituem o dogma da presença real quando os relatos são bem documentados.",
+      "Os milagres eucarísticos são invenções devocionais sem qualquer relação com a fé da Igreja.",
+      "Os milagres reconhecidos pela autoridade eclesiástica fortalecem a fé, mas ninguém é obrigado a crer em um fato particular; o dogma da presença real é que vincula a fé."
+    ],
+    resposta: 3,
+    explicacao: "A fé na Eucaristia não depende de milagres: eles são sinais que confirmam a fé quando a Igreja os reconhece, nunca substituem o dogma (ex.: Lanciano, Bolsena-Orvieto, Buenos Aires).",
+    referencia: "Santa Missa — Milagres Eucarísticos"
+  },
+
+  {
+    id: "sm-19", modulo: "missa", tema: "Espaço Sagrado", essencial: false,
+    pergunta: "No presbitério, qual é a função do ambão?",
+    opcoes: [
+      "É o lugar reservado ao sacerdote presidente para presidir a celebração.",
+      "É a mesa de apoio para as alfaias e os vasos sagrados.",
+      "É o lugar da reserva eucarística e da adoração silenciosa dos fiéis.",
+      "É a mesa da Palavra, reservada à proclamação das leituras, do salmo e do Evangelho, e digna de honra como a mesa do Pão."
+    ],
+    resposta: 3,
+    explicacao: "O ambão é a mesa da Palavra e deve ser reservado a ela; a sede da presidência, a credência e o sacrário têm outras funções no presbitério (SC 51; DV 21).",
+    referencia: "Santa Missa — Espaço Sagrado"
+  },
+
+  {
+    id: "sm-20", modulo: "missa", tema: "Ritos Finais", essencial: false,
+    pergunta: "O que significa a despedida final “Ite, missa est” e qual é seu sentido?",
+    opcoes: [
+      "É apenas uma fórmula de cortesia para encerrar a celebração e liberar os fiéis da obrigação dominical.",
+      "Significa “ide, é o envio”: a assembleia é enviada a viver no mundo o que ouviu e celebrou.",
+      "Indica que o sacerdote deve sair primeiro, em procissão, sem se dirigir à assembleia.",
+      "É uma oração penitencial final que substitui a bênção solene."
+    ],
+    resposta: 1,
+    explicacao: "Da fórmula latina missa est vem a palavra Missa, ligada a missão: a celebração termina e a missão começa (Sacramentum Caritatis 51).",
+    referencia: "Santa Missa — Ritos Finais"
+  },
+
+  /* ------------------- Magnifica Humanitas (Papa Leão XIV) ------------------- */
+
+  {
+    id: "mh-01", modulo: "magnifica", tema: "Babel e Jerusalém", essencial: true,
+    pergunta: "Quais duas imagens bíblicas o Papa Leão XIV usa como chaves para ler a inteligência artificial e a técnica?",
+    opcoes: [
+      "Sodoma e Gomorra (Gn 19) e o Egito do êxodo (Ex 14).",
+      "O Templo de Salomão (1Rs 6) e a Babilônia do exílio (Dn 1).",
+      "Babel (Gn 11) e Jerusalém reconstruída por Neemias (Ne 2-6).",
+      "Nínive (Jn 3) e Roma imperial (At 28)."
+    ],
+    resposta: 2,
+    explicacao: "Babel representa a construção orgulhosa que tenta chegar ao céu sem Deus; Jerusalém, a cidade reconstruída com oração, discernimento comunitário e cuidado com os pequenos.",
+    referencia: "Magnifica Humanitas — Babel e Jerusalém"
+  },
+
+  {
+    id: "mh-02", modulo: "magnifica", tema: "Babel e Jerusalém", essencial: false,
+    pergunta: "Qual característica corresponde à reconstrução de Jerusalém por Neemias, em contraste com Babel?",
+    opcoes: [
+      "Uniformidade imposta por um líder que concentra as decisões e busca glória para si.",
+      "Confiança ilusória de que a técnica sozinha dispensa Deus e protege a cidade.",
+      "Dispersão dos povos como castigo imediato por terem rezado antes de começar a obra.",
+      "Obra precedida e acompanhada pela oração, com decisões comunitárias e proteção dos pobres."
+    ],
+    resposta: 3,
+    explicacao: "Neemias ora antes e durante a reconstrução, partilha a responsabilidade e defende os vulneráveis (Ne 2,4-5; 4,9; 5).",
+    referencia: "Magnifica Humanitas — Babel e Jerusalém"
+  },
+
+  {
+    id: "mh-03", modulo: "magnifica", tema: "Babel e Jerusalém", essencial: false,
+    pergunta: "Qual afirmação expressa a avaliação da tecnologia feita em Magnifica Humanitas?",
+    opcoes: [
+      "A tecnologia é em si mesma má e deve ser rejeitada como obra do mal.",
+      "A tecnologia é sempre boa, pois o progresso técnico coincide com o Reino de Deus.",
+      "A mesma tecnologia pode servir à comunhão ou à opressão; a escolha é ética, política e espiritual, feita também no cotidiano.",
+      "A tecnologia não tem implicações morais, pois apenas executa aquilo que já estava nos dados."
+    ],
+    resposta: 2,
+    explicacao: "Não se demoniza nem se idolatra a IA: a mesma ferramenta pode conectar e curar ou vigiar e discriminar; a opção entre Babel e Jerusalém se renova cada dia.",
+    referencia: "Magnifica Humanitas — Babel e Jerusalém"
+  },
+
+  {
+    id: "mh-04", modulo: "magnifica", tema: "Método da Igreja", essencial: true,
+    pergunta: "Como Magnifica Humanitas apresenta a Doutrina Social da Igreja?",
+    opcoes: [
+      "Como um conjunto fixo de regras técnicas que já responde a todas as questões futuras.",
+      "Como um método e uma escola de discernimento que, fiéis aos princípios, os aplica às “coisas novas” de cada época.",
+      "Como uma ideologia política que a Igreja impõe aos Estados e aos trabalhadores.",
+      "Como um saber reservado aos especialistas em economia, sem relação com a vida dos leigos."
+    ],
+    resposta: 1,
+    explicacao: "A Doutrina Social nasceu com a Rerum Novarum (Leão XIII, 1891) e se desenvolve como discernimento comunitário da Igreja diante das res novae de cada tempo.",
+    referencia: "Magnifica Humanitas — Método da Igreja"
+  },
+
+  {
+    id: "mh-05", modulo: "magnifica", tema: "Método da Igreja", essencial: false,
+    pergunta: "Segundo o primeiro capítulo, qual é o método com que a Igreja se aproxima da inteligência artificial?",
+    opcoes: [
+      "Um método puramente técnico, que ignora a Sagrada Escritura e a Tradição.",
+      "Um método que rejeita a razão e as ciências humanas para não se contaminar com o mundo.",
+      "Um método eclesial e orante, que ouve a Palavra de Deus, dialoga com as ciências humanas e discerne os sinais dos tempos à luz da fé.",
+      "Um método que aceita sem exame tudo o que se apresenta como novidade tecnológica."
+    ],
+    resposta: 2,
+    explicacao: "A Igreja caminha na história como povo de Deus (Gaudium et Spes 1): estuda as “coisas novas” com a Escritura, a Tradição e um diálogo respeitoso com a psicologia, a sociologia e a antropologia.",
+    referencia: "Magnifica Humanitas — Método da Igreja"
+  },
+
+  {
+    id: "mh-06", modulo: "magnifica", tema: "Doutrina Social", essencial: true,
+    pergunta: "Qual princípio da Doutrina Social ilumina a questão de quem possui os dados e os algoritmos?",
+    opcoes: [
+      "A destinação universal dos bens: os bens foram criados por Deus para toda a humanidade, o que interpela a concentração de dados e recursos computacionais nas mãos de pouquíssimas empresas.",
+      "O princípio da uniformidade técnica, que concentra as decisões nas grandes plataformas.",
+      "O princípio da autonomia absoluta do mercado, que dispensa qualquer regulação.",
+      "O princípio da propriedade privada sem limites nem responsabilidade social."
+    ],
+    resposta: 0,
+    explicacao: "A destinação universal dos bens (cf. At 2,44-45; 1Jo 3,17) pergunta para quem servem os dados e a capacidade computacional, responsabilizando seus detentores diante da humanidade.",
+    referencia: "Magnifica Humanitas — Doutrina Social"
+  },
+
+  {
+    id: "mh-07", modulo: "magnifica", tema: "Doutrina Social", essencial: false,
+    pergunta: "O que afirma o princípio da subsidiariedade aplicado à inteligência artificial?",
+    opcoes: [
+      "Que o Estado deve substituir as famílias e as comunidades em todas as decisões sobre tecnologia.",
+      "Que cada instância deve assumir o que lhe é próprio e intervir somente quando os níveis inferiores não conseguem; o Estado regula a tecnologia e as famílias educam os filhos.",
+      "Que as decisões sobre tecnologia devem ser sempre tomadas por uma autoridade internacional central, sem participação local.",
+      "Que a comunidade local nada tem a oferecer e deve apenas cumprir diretrizes distantes."
+    ],
+    resposta: 1,
+    explicacao: "A subsidiariedade valoriza a iniciativa local e a responsabilidade dos níveis próximos, sem eximir o Estado do dever de regular a IA em vista do bem comum.",
+    referencia: "Magnifica Humanitas — Doutrina Social"
+  },
+
+  {
+    id: "mh-08", modulo: "magnifica", tema: "Doutrina Social", essencial: false,
+    pergunta: "O que caracteriza o verdadeiro desenvolvimento humano integral?",
+    opcoes: [
+      "O crescimento apenas econômico, medido pelo aumento do produto e do consumo.",
+      "A concentração de renda que permite aos mais capazes investirem em tecnologia.",
+      "O progresso técnico que dispensa a dimensão espiritual e moral da pessoa.",
+      "O crescimento de cada pessoa e de todas as pessoas nas dimensões material, intelectual, espiritual e moral."
+    ],
+    resposta: 3,
+    explicacao: "O desenvolvimento integral não se reduz ao econômico: a IA pode servi-lo quando conecta, cura, educa e serve os pobres, ou traí-lo quando isola, vicia e explora.",
+    referencia: "Magnifica Humanitas — Doutrina Social"
+  },
+
+  {
+    id: "mh-09", modulo: "magnifica", tema: "Inteligência Artificial", essencial: true,
+    pergunta: "Qual afirmação sobre a inteligência artificial está correta?",
+    opcoes: [
+      "A IA é uma ferramenta que processa dados, reconhece padrões e aprende com exemplos, mas não é consciente nem possui sentimentos, intenções ou valores.",
+      "A IA é uma forma de consciência artificial capaz de amar e de decidir moralmente como uma pessoa.",
+      "A IA percebe o mundo exatamente como os seres humanos, incluindo o sentido de amizade e de lealdade.",
+      "A IA é um ser espiritual dotado de vontade própria, que age independentemente dos programadores."
+    ],
+    resposta: 0,
+    explicacao: "A IA é uma técnica poderosa de tratamento de dados e reconhecimento de padrões; não é inteligência humana, não tem consciência e continua sendo instrumento.",
+    referencia: "Magnifica Humanitas — Inteligência Artificial"
+  },
+
+  {
+    id: "mh-10", modulo: "magnifica", tema: "Inteligência Artificial", essencial: false,
+    pergunta: "Por que a Igreja afirma que a IA não é imparcial nem neutra?",
+    opcoes: [
+      "Porque os programas têm sempre a mesma tendência política definida por seus usuários.",
+      "Porque ela reproduz os padrões e preconceitos presentes nos dados com que foi treinada, podendo discriminar se os dados discriminam.",
+      "Porque toda máquina é incapaz de processar quantidade grande de dados.",
+      "Porque a IA escolhe sozinha o bem ou o mal, sem relação com quem a desenvolve."
+    ],
+    resposta: 1,
+    explicacao: "O algoritmo aprende a partir dos dados: dados marcados por discriminação podem gerar decisões discriminatórias, o que exige transparência e responsabilidade.",
+    referencia: "Magnifica Humanitas — Inteligência Artificial"
+  },
+
+  {
+    id: "mh-11", modulo: "magnifica", tema: "Riscos da IA", essencial: true,
+    pergunta: "Qual das situações abaixo NÃO corresponde a um risco da IA apontado em Magnifica Humanitas?",
+    opcoes: [
+      "Coleta maciça de dados e vigilância sem precedentes sobre a vida das pessoas.",
+      "Produção de deepfakes e manipulação da opinião pública por impulsos emocionais.",
+      "Substituição do trabalho humano sem projetos para acolher os trabalhadores dispensados.",
+      "Distribuição espontânea da capacidade computacional e dos dados entre pequenas comunidades locais."
+    ],
+    resposta: 3,
+    explicacao: "A IA tende a concentrar poder em poucas empresas, e não a distribuí-lo espontaneamente; os demais itens são riscos reais apontados (privacidade, manipulação, trabalho, agência, superinteligência).",
+    referencia: "Magnifica Humanitas — Riscos da IA"
+  },
+
+  {
+    id: "mh-12", modulo: "magnifica", tema: "Riscos da IA", essencial: false,
+    pergunta: "Como a Encíclica descreve a coleta maciça de dados pelas corporações privadas?",
+    opcoes: [
+      "Uma vigilância sem precedentes sobre a vida das pessoas, tornada rotina por empresas e sistemas que coletam dados em massa.",
+      "Uma política pública que impede as empresas de tratar dados pessoais.",
+      "Um risco menor, pois os dados coletados são sempre anônimos e nunca usados para influenciar comportamentos.",
+      "Uma simples consequência técnica do armazenamento em nuvem, sem impacto moral ou político."
+    ],
+    resposta: 0,
+    explicacao: "A coleta maciça de dados ameaça a privacidade e alimenta manipulação, direcionamento de consumo e controle; por isso exige regras e transparência.",
+    referencia: "Magnifica Humanitas — Riscos da IA"
+  },
+
+  {
+    id: "mh-13", modulo: "magnifica", tema: "Riscos da IA", essencial: false,
+    pergunta: "O que o Papa entende por “perda de agência”?",
+    opcoes: [
+      "A perda da capacidade técnica das máquinas de executar tarefas simples.",
+      "A diminuição do número de empresas que desenvolvem algoritmos.",
+      "O risco de que, ao delegar escolhas aos algoritmos, a pessoa perca sua liberdade e se torne um autômato.",
+      "A redução da velocidade de processamento dos computadores em redes sociais."
+    ],
+    resposta: 2,
+    explicacao: "Quando algoritmos escolhem em lugar da pessoa em âmbito moral ou pessoal, ela deixa de exercer sua liberdade e responsabilidade; isso também alimenta a ilusão de transferir a culpa à máquina.",
+    referencia: "Magnifica Humanitas — Riscos da IA"
+  },
+
+  {
+    id: "mh-14", modulo: "magnifica", tema: "Dignidade Humana", essencial: true,
+    pergunta: "Qual princípio fundamenta a dignidade inviolável da pessoa humana na Encíclica?",
+    opcoes: [
+      "A utilidade econômica que cada pessoa oferece ao mercado de trabalho.",
+      "O desempenho e a produtividade individuais, que distribuem dignidade de forma desigual.",
+      "A decisão do Estado, que concede direitos apenas aos cidadãos úteis.",
+      "O fato de cada pessoa ser imagem de Deus, criada por amor; sua dignidade não depende de produzir, ser útil ou funcionar."
+    ],
+    resposta: 3,
+    explicacao: "A dignidade é igual para todos porque nasce da criação à imagem e semelhança de Deus (Gn 1,27); os direitos humanos são reconhecimento de algo anterior ao Estado, não privilégio concedido por ele.",
+    referencia: "Magnifica Humanitas — Dignidade Humana"
+  },
+
+  {
+    id: "mh-15", modulo: "magnifica", tema: "Dignidade Humana", essencial: false,
+    pergunta: "Diante dos riscos da IA, como a Encíclica distribui a responsabilidade pela salvaguarda da dignidade?",
+    opcoes: [
+      "Apenas os cientistas e engenheiros são responsáveis, pois só eles entendem a tecnologia.",
+      "A responsabilidade é compartilhada entre Estado, empresas, educadores, famílias, organismos internacionais e cada cristão em seu próprio papel.",
+      "Somente os consumidores são responsáveis, porque a ética depende apenas do uso individual.",
+      "Somente os organismos internacionais, porque a tecnologia não respeita fronteiras."
+    ],
+    resposta: 1,
+    explicacao: "O Estado regula e redistribui, as empresas devem transparência e justiça, famílias e escolas educam para o humano, e as comunidades cristãs são chamadas ao discernimento e à ação profética.",
+    referencia: "Magnifica Humanitas — Dignidade Humana"
+  },
+
+  {
+    id: "mh-16", modulo: "magnifica", tema: "Esperança Cristã", essencial: true,
+    pergunta: "Qual afirmação exprime a esperança cristã proposta ao final de Magnifica Humanitas?",
+    opcoes: [
+      "Deus não abandonou o mundo: o Espírito Santo continua agindo na história, e a fé sustenta a construção de uma civilização do amor, na qual o amor vale mais que qualquer algoritmo.",
+      "A técnica será capaz de resolver por si mesma todos os problemas humanos, desde que não seja regulada.",
+      "O cristão deve se retirar da vida social, pois o mundo digital está irremediavelmente perdido.",
+      "A esperança cristã é apenas uma consolação interior, sem consequências para a justiça e a política."
+    ],
+    resposta: 0,
+    explicacao: "A esperança não é fuga: a Encíclica termina propondo uma utopia realista, a civilização do amor, feita de estruturas que servem à dignidade de todos.",
+    referencia: "Magnifica Humanitas — Esperança Cristã"
   }
 ];

@@ -4,7 +4,7 @@
    Ao publicar mudanças nos arquivos, troque a VERSAO para atualizar o cache.
    ========================================================================== */
 
-const VERSAO = "quiz-rcc-v3";
+const VERSAO = "quiz-rcc-v4";
 const PREFIXO = "quiz-rcc-";
 
 const ARQUIVOS = [
@@ -33,7 +33,11 @@ const ARQUIVOS = [
   "apostilas/06-igreja.html",
   "apostilas/07-formacao-humana-1.html",
   "apostilas/08-formacao-humana-2.html",
-  "apostilas/09-encontros-formacao-humana.html"
+  "apostilas/09-encontros-formacao-humana.html",
+  "apostilas/10-processo-formativo.html",
+  "apostilas/11-sagrado-magisterio.html",
+  "apostilas/12-santa-missa.html",
+  "apostilas/13-magnifica-humanitas.html"
 ];
 
 self.addEventListener("install", function (event) {

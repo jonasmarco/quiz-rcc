@@ -98,6 +98,38 @@ const NOTAS = [
     chip: "Encontros de Formação Humana",
     titulo: "Retiros clássicos de Formação Humana",
     descricao: "Encontro com Deus, comigo mesmo e com os outros: necessidades, emoções, motivação e relações."
+  },
+  {
+    arquivo: "10-processo-formativo.md",
+    sigla: "PF",
+    mod: "processo",
+    chip: "Processo Formativo · Cartilha RCC",
+    titulo: "Processo Formativo (Cartilha RCC)",
+    descricao: "Fundamento, antes do Processo, três fases — querigmática, catequética e serviço —, Grupo de Perseverança e acompanhamento."
+  },
+  {
+    arquivo: "11-sagrado-magisterio.md",
+    sigla: "FF3",
+    mod: "ff3",
+    chip: "Formação de Formadores · FF3",
+    titulo: "O Sagrado Magistério da Igreja",
+    descricao: "Revelação, Tradição e Magistério, infalibilidade, Concílio Vaticano II e seus documentos, e o ensino dos Papas recentes."
+  },
+  {
+    arquivo: "12-santa-missa.md",
+    sigla: "SM",
+    mod: "missa",
+    chip: "Subsídio de Estudo",
+    titulo: "A Santa Missa",
+    descricao: "Sentido da Missa, Ritos Iniciais, Liturgia da Palavra, Liturgia Eucarística, Presença Real e milagres eucarísticos."
+  },
+  {
+    arquivo: "13-magnifica-humanitas.md",
+    sigla: "MH",
+    mod: "magnifica",
+    chip: "Subsídio de Estudo",
+    titulo: "Magnifica Humanitas (Papa Leão XIV)",
+    descricao: "Babel e Jerusalém, método da Igreja, Doutrina Social, inteligência artificial, riscos e dignidade humana."
   }
 ];
 
@@ -562,7 +594,7 @@ const corpoCapa =
   "    </section>\n\n" +
   '    <div class="secao-titulo">\n' +
   "      <h2>Trilhas de estudo</h2>\n" +
-  "      <span>10 notas · Módulo Básico, Formação Humana e Encontros</span>\n" +
+  "      <span>" + notasGeradas.length + " notas · Módulo Básico, Formação Humana, Encontros e Subsídios</span>\n" +
   "    </div>\n" +
   '    <div class="grade-notas">\n' +
   cardsHtml() +
@@ -595,6 +627,12 @@ const corpoCapa =
   "        </div>\n" +
   "      </div>\n" +
   "    </section>\n\n" +
+  '    <p class="estrutura-nota">\n' +
+  "      Parte das notas de Formação Humana 2, Processo Formativo, Sagrado Magistério, Santa Missa e\n" +
+  "      Magnifica Humanitas tem como referência complementar os subsídios de\n" +
+  '      <a href="https://agendaparoquial.com.br/alexandrecosta/" target="_blank" rel="noopener noreferrer">Alexandre Costa — Formação Continuada</a>,\n' +
+  "      sempre em síntese autoral e sem reprodução integral do material.\n" +
+  "    </p>\n\n" +
   '    <p class="estrutura-nota">\n' +
   "      Observação: o quiz é um instrumento de estudo e revisão. Não substitui a leitura das apostilas\n" +
   "      oficiais, o acompanhamento da equipe de formação da sua diocese nem o discernimento da Igreja.\n" +

@@ -18,7 +18,7 @@ O site é estático e autocontido: **não precisa de instalação, build nem ser
 ## O que o quiz faz
 
 - **Trilhas:** *Temas Essenciais para o Servo* (padrão), *Todos os temas*, cada módulo separadamente e, quando há erros registrados, a trilha dinâmica **Treinar meus erros**.
-- **Banco de 264 perguntas:** quando o ciclo chega à última pergunta, um novo ciclo embaralhado é acrescentado automaticamente, sem repetir a pergunta imediatamente anterior. Na correção entram apenas as perguntas que você chegou a ver (até a mais distante alcançada); o restante do ciclo não conta como "em branco".
+- **Banco de 384 perguntas:** quando o ciclo chega à última pergunta, um novo ciclo embaralhado é acrescentado automaticamente, sem repetir a pergunta imediatamente anterior. Na correção entram apenas as perguntas que você chegou a ver (até a mais distante alcançada); o restante do ciclo não conta como "em branco".
 - **Correção só no final:** durante o quiz nenhum acerto ou erro é revelado. Você só vê:
   - a pergunta atual;
   - quantas perguntas já foram respondidas;
@@ -49,17 +49,21 @@ O site é estático e autocontido: **não precisa de instalação, build nem ser
 
 | Trilha | Perguntas | Essenciais |
 |---|---:|---:|
-| ★ Temas Essenciais para o Servo | 95 | 95 |
-| ∞ Todos os temas | 264 | 95 |
+| ★ Temas Essenciais para o Servo | 146 | 146 |
+| ∞ Todos os temas | 384 | 146 |
 | MB1 — Identidade da RCC | 30 | 13 |
-| MB2 — Jesus, Senhor e Mestre | 24 | 9 |
+| MB2 — Jesus, Senhor e Mestre | 34 | 13 |
 | MB3 — Grupo de Oração | 28 | 8 |
-| MB4 — Vida de Oração | 26 | 8 |
-| MB5 — Carismas, Dons do Espírito | 32 | 11 |
+| MB4 — Vida de Oração | 36 | 12 |
+| MB5 — Carismas, Dons do Espírito | 44 | 16 |
 | MB6 — Igreja | 28 | 10 |
 | FH1 — Vida Cristã / Formação Humana 1 | 32 | 12 |
-| FH2 — Vida Cristã / Formação Humana 2 | 32 | 12 |
+| FH2 — Vida Cristã / Formação Humana 2 | 48 | 18 |
 | RET — Encontros de Formação Humana | 32 | 12 |
+| PF — Processo Formativo (Cartilha RCC) | 18 | 8 |
+| FF3 — Formação de Formadores 3 / Sagrado Magistério | 18 | 8 |
+| SM — A Santa Missa | 20 | 9 |
+| MH — Magnifica Humanitas (Papa Leão XIV) | 16 | 7 |
 
 Os temas marcados como **essenciais** (flag `essencial: true`) foram selecionados por serem considerados indispensáveis para quem serve na RCC: identidade e eclesialidade, Senhorio de Jesus, vida no Espírito, oração, carismas, Grupo de Oração, Igreja e vida fraterna.
 
@@ -71,7 +75,7 @@ quiz-rcc/
 ├── styles.css                 # visual (paleta quente de Pentecostes, responsivo, impressão)
 ├── acessibilidade.css         # widget de acessibilidade, alto contraste, leitura facilitada
 ├── acessibilidade.js          # lógica do widget de acessibilidade (quiz e biblioteca)
-├── perguntas.js               # MODULOS, TRILHAS e BANCO_PERGUNTAS (264 questões)
+├── perguntas.js               # MODULOS, TRILHAS e BANCO_PERGUNTAS (384 questões)
 ├── app.js                     # lógica: trilhas, ciclos, correção, progresso, grupo, sessão
 ├── manifest.webmanifest       # manifesto PWA
 ├── service-worker.js          # cache offline do quiz e da biblioteca
@@ -81,17 +85,21 @@ quiz-rcc/
 ├── README.md                  # este arquivo
 ├── scripts/
 │   └── gerar-apostilas.mjs    # gera as páginas HTML da biblioteca a partir dos .md
-└── apostilas/                 # notas de estudo originais e fontes
-    ├── README.md              # apresentação e links das apostilas oficiais
-    ├── 00-visao-geral.md … 09-encontros-formacao-humana.md   # fontes em Markdown
-    ├── notas.css              # visual das páginas da biblioteca
-    ├── index.html             # capa da Biblioteca de estudos
-    └── 00-visao-geral.html … 09-encontros-formacao-humana.html  # páginas geradas
+├── apostilas/                 # notas de estudo originais e fontes
+│   ├── README.md              # apresentação e links das apostilas oficiais
+│   ├── 00-visao-geral.md … 13-magnifica-humanitas.md   # fontes em Markdown
+│   ├── notas.css              # visual das páginas da biblioteca
+│   ├── index.html             # capa da Biblioteca de estudos
+│   └── 00-visao-geral.html … 13-magnifica-humanitas.html  # páginas geradas
+└── pesquisa/                  # base local de estudo (ignorada pelo Git, não redistribuída)
+    └── agendaparoquial/       # cópia e texto extraído dos subsídios usados como referência
 ```
 
 ## Biblioteca de estudos
 
-O link "Biblioteca de estudos e fontes" no rodapé do quiz abre `apostilas/index.html`, uma página no mesmo visual do quiz que apresenta as notas por trilha e leva a uma página formatada para cada nota (com sumário lateral, tempo de leitura e navegação anterior/próxima). As páginas da biblioteca também carregam o widget de acessibilidade e o suporte a PWA/offline, e cada resultado do quiz linka para a nota do módulo correspondente.
+O link "Biblioteca de estudos e fontes" no rodapé do quiz abre `apostilas/index.html`, uma página no mesmo visual do quiz que apresenta as **14 notas** por trilha e leva a uma página formatada para cada nota (com sumário lateral, tempo de leitura e navegação anterior/próxima). As páginas da biblioteca também carregam o widget de acessibilidade e o suporte a PWA/offline, e cada resultado do quiz linka para a nota do módulo correspondente.
+
+As notas de FH2, Processo Formativo, Sagrado Magistério, Santa Missa e Magnifica Humanitas têm como referência complementar os subsídios públicos de **Alexandre Costa — Formação Continuada** (<https://agendaparoquial.com.br/alexandrecosta/>). O material original foi usado apenas como base de estudo local (`pesquisa/`, fora do Git); as notas e perguntas do quiz são sínteses e formulações autorais, com atribuição ao site de referência.
 
 Os arquivos `.md` em `apostilas/` continuam sendo a fonte do conteúdo. Depois de editar qualquer um deles, regenere as páginas HTML com:
 
@@ -115,7 +123,7 @@ Abra `perguntas.js` e acrescente um objeto no final do array `window.BANCO_PERGU
 ```js
 {
   id: "gr-29",                  // único
-  modulo: "grupo",              // identidade | jesus | grupo | oracao | carismas | igreja | fh1 | fh2 | retiros
+  modulo: "grupo",              // identidade | jesus | grupo | oracao | carismas | igreja | fh1 | fh2 | retiros | processo | ff3 | missa | magnifica
   tema: "Grupo de Perseverança",
   essencial: false,             // true entra na trilha "Temas Essenciais para o Servo"
   pergunta: "Enunciado da pergunta?",
@@ -143,6 +151,7 @@ As apostilas oficiais do Módulo Básico e da Formação Humana são produtos co
 
 - páginas e materiais públicos da RCC Brasil (<https://rccbrasil.org.br/caminho-formativo/>);
 - apresentações e roteiros de ensino divulgados publicamente;
+- subsídios públicos de formação de **Alexandre Costa — Formação Continuada** (<https://agendaparoquial.com.br/alexandrecosta/>), usados como referência para as notas e perguntas de Processo Formativo, FH2, Sagrado Magistério, Santa Missa e Magnifica Humanitas (sempre em síntese autoral, sem reprodução integral);
 - documentos da Igreja Católica (Escritura, Catecismo, *Lumen Gentium*, *Christifideles Laici*, *Gaudium et Spes*, *Fides et Ratio*, *Fratelli Tutti*, entre outros).
 
 Na pasta [`apostilas/`](apostilas/README.md) estão **resumos de estudo originais** criados para este projeto, o mapa do Caminho Formativo e os links para adquirir as apostilas oficiais:
