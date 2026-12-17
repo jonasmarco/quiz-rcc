@@ -4,7 +4,7 @@
    Ao publicar mudanças nos arquivos, troque a VERSAO para atualizar o cache.
    ========================================================================== */
 
-const VERSAO = "quiz-rcc-v4";
+const VERSAO = "quiz-rcc-v5";
 const PREFIXO = "quiz-rcc-";
 
 const ARQUIVOS = [

@@ -49,12 +49,12 @@ O site é estático e autocontido: **não precisa de instalação, build nem ser
 
 | Trilha | Perguntas | Essenciais |
 |---|---:|---:|
-| ★ Temas Essenciais para o Servo | 146 | 146 |
-| ∞ Todos os temas | 384 | 146 |
+| ★ Temas Essenciais para o Servo | 145 | 145 |
+| ∞ Todos os temas | 384 | 145 |
 | MB1 — Identidade da RCC | 30 | 13 |
 | MB2 — Jesus, Senhor e Mestre | 34 | 13 |
 | MB3 — Grupo de Oração | 28 | 8 |
-| MB4 — Vida de Oração | 36 | 12 |
+| MB4 — Vida de Oração | 36 | 11 |
 | MB5 — Carismas, Dons do Espírito | 44 | 16 |
 | MB6 — Igreja | 28 | 10 |
 | FH1 — Vida Cristã / Formação Humana 1 | 32 | 12 |

@@ -1764,7 +1764,7 @@ window.BANCO_PERGUNTAS = [
   },
 
   {
-    id: "ca-04", modulo: "carismas", tema: "Dons infusos e efusos", essencial: false,
+    id: "ca-04", modulo: "carismas", tema: "Dons infusos e efusos", essencial: true,
     pergunta: "Qual a diferença entre dons infusos e dons efusos?",
     opcoes: [
       "Os infusos são dons naturais; os efusos são os mandamentos da Igreja.",
@@ -3915,7 +3915,7 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "je-25", modulo: "jesus", tema: "Senhorio de Jesus", essencial: true,
-    pergunta: "Segundo o Módulo Básico 2 e o Credo de Niceia (325), como se professa a identidade de Jesus Cristo?",
+    pergunta: "Como o Módulo Básico 2 professa a identidade de Jesus Cristo?",
     opcoes: [
       "Um profeta enviado por Deus, adotado como Filho na ressurreição e inferior ao Pai em natureza.",
       "Uma criatura excelsa, gerada pelo Pai antes de todos os séculos, mas não igual a Ele em divindade.",
@@ -3928,17 +3928,17 @@ window.BANCO_PERGUNTAS = [
   },
 
   {
-    id: "je-26", modulo: "jesus", tema: "Senhorio de Jesus", essencial: false,
-    pergunta: "O que o uso do título \"Senhor\" (Kyrios) no Antigo e no Novo Testamento revela sobre Jesus?",
+    id: "je-26", modulo: "jesus", tema: "Ressurreição e Julgamento", essencial: false,
+    pergunta: "O que o Módulo Básico 2 professa sobre Jesus como juiz dos vivos e dos mortos?",
     opcoes: [
-      "No Antigo Testamento, Kyrios traduz o nome divino YHWH; no Novo, chamar tanto o Pai quanto o Filho de Senhor evidencia a divindade de Jesus.",
-      "O título era apenas uma forma cortês de tratar mestres judeus, sem relação com a divindade.",
-      "No Novo Testamento, \"Senhor\" designa somente o Pai; Jesus é chamado apenas de Mestre e Profeta.",
-      "O termo pertencia exclusivamente à linguagem jurídica do Império Romano, aplicada a César."
+      "Que Jesus julgará apenas os que não foram batizados, enquanto os cristãos não passam por julgamento.",
+      "Que o Pai entregou todo julgamento ao Filho, que é o Senhor da vida eterna (Jo 5,22).",
+      "Que o julgamento pertence exclusivamente aos apóstolos e à hierarquia da Igreja.",
+      "Que Jesus não julgará ninguém, pois o juízo é apenas uma metáfora literária."
     ],
-    resposta: 0,
-    explicacao: "No Antigo Testamento, Kyrios corresponde a YHWH, o Senhor; no Novo, o mesmo título é dado ao Pai e ao Filho, manifestando a divindade de Jesus, a quem os discípulos chamam e pregam como Senhor.",
-    referencia: "MB2 — Senhorio de Jesus"
+    resposta: 1,
+    explicacao: "A fé cristã professa que Cristo morreu e reviveu para ser o Senhor dos vivos e dos mortos; o Pai entregou todo julgamento ao Filho (Jo 5,22).",
+    referencia: "MB2 — Jesus, juiz dos vivos e dos mortos"
   },
 
   {
@@ -3998,31 +3998,31 @@ window.BANCO_PERGUNTAS = [
   },
 
   {
-    id: "je-31", modulo: "jesus", tema: "Discipulado", essencial: true,
-    pergunta: "O que significa, segundo o Módulo Básico 2, assumir Jesus como Mestre?",
+    id: "je-31", modulo: "jesus", tema: "Paixão de Jesus", essencial: true,
+    pergunta: "Como São Paulo descreve, em Fl 2,6-11, a atitude de Jesus na Paixão?",
     opcoes: [
-      "Apenas admirar seus ensinamentos e repetir suas palavras sem transformar a própria vida.",
-      "Escutar suas lições e depois escolher livremente quais mandamentos praticar.",
-      "Frequentar a comunidade e receber os sacramentos, sem relação com o modo de agir.",
-      "Acolhê-lo como Mestre, imitá-lo em seu modo de agir e segui-lo, pois seguir Jesus é a primeira vocação do cristão (CIC 2232)."
+      "Sendo de condição divina, não se prevaleceu da igualdade com Deus, mas se esvaziou assumindo a condição de servo e foi obediente até a morte de cruz.",
+      "Manteve-se distante do sofrimento humano para preservar sua dignidade divina.",
+      "Buscou a honra e o reconhecimento dos homens como prova de sua missão.",
+      "Abandonou temporariamente sua humanidade para não sentir dor."
     ],
-    resposta: 3,
-    explicacao: "Assumir Jesus como Mestre implica tornar-se discípulo, fazer o que Ele faz e segui-lo; o discipulado se vive na oração, no serviço, no anúncio e no amor ao próximo.",
-    referencia: "MB2 — Jesus, o Mestre"
+    resposta: 0,
+    explicacao: "O hino de Fl 2,6-11 apresenta o abaixamento de Cristo: sendo de condição divina, assumiu a condição de servo e obedeceu até a morte de cruz; por isso Deus o exaltou e lhe deu o nome acima de todo nome.",
+    referencia: "MB2 — A Paixão de Jesus"
   },
 
   {
     id: "je-32", modulo: "jesus", tema: "Pecado e Perdão", essencial: true,
-    pergunta: "Sobre o pecado e a restauração da amizade com Cristo, qual afirmação corresponde ao módulo?",
+    pergunta: "Qual atitude o Módulo Básico 2 propõe diante da concupiscência, isto é, da propensão ao pecado?",
     opcoes: [
-      "Quem pecou perde para sempre a intimidade com Cristo, pois o perdão não restaura a graça.",
-      "O pecado ofende a Deus e nos afasta d'Ele; resistindo-o pela graça de Cristo, o cristão não é vencido pela concupiscência, e o sacramento da Penitência nos reconduz à graça e à amizade com Ele (CIC 1468).",
-      "Somente os leigos pecam; os ministros ordenados e os santos são preservados de todo pecado na terra.",
-      "A concupiscência é uma força invencível, diante da qual nada pode a graça de Deus."
+      "Ceder a ela, pois seria impossível resistir e a graça não ajuda nesse combate.",
+      "Não consentir nela e resistir corajosamente pela graça de Cristo, pois quem combate segundo as regras será coroado (2Tm 2,5).",
+      "Ignorar a existência do pecado, já que o cristão não pode mais pecar.",
+      "Confiar apenas nas próprias forças, sem necessidade da graça de Deus."
     ],
     resposta: 1,
-    explicacao: "O pecado é sempre ofensa a Deus e entrou no mundo pelo diabo (CIC 2852); todos os membros da Igreja, inclusive os ministros, reconhecem-se pecadores (CIC 827), mas resistem pela graça e são restaurados no sacramento da Penitência.",
-    referencia: "MB2 — Pecado e Perdão"
+    explicacao: "A concupiscência continua presente como combate, mas não faz mal aos que não consentem nela e resistem pela graça de Cristo; a Penitência nos restitui à graça e à amizade com Deus (CIC 1468).",
+    referencia: "MB2 — Resistir ao pecado"
   },
 
   {
@@ -4057,15 +4057,15 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "or-27", modulo: "oracao", tema: "Oração como dom e comunhão", essencial: true,
-    pergunta: "O que o Módulo Básico 4 ensina sobre a oração como dom e como comunhão?",
+    pergunta: "O que significa dizer que a oração é um dom gratuito de Deus?",
     opcoes: [
-      "É um dever jurídico que o cristão cumpre para merecer a graça de Deus.",
-      "É um dom gratuito — encontro entre a sede de Deus e a nossa (Jo 4,10) — e um hábito de comunhão que nos mantém na presença do Senhor e cultiva a amizade com Ele.",
-      "É uma técnica psicológica de relaxamento que dispensa a graça e a vida sacramental.",
-      "É uma conversa apenas da comunidade reunida, sem dimensão pessoal de intimidade com Deus."
+      "Que a oração é um encontro entre a sede de Deus e a nossa: Deus toma a iniciativa de vir ao nosso encontro (Jo 4,10), e nós respondemos.",
+      "Que a oração depende apenas do nosso esforço e de uma técnica para convencer Deus.",
+      "Que Deus só atende às orações de quem merece.",
+      "Que a oração é um sentimento passageiro sem relação com a vida."
     ],
-    resposta: 1,
-    explicacao: "A oração é presente de Deus e encontro entre a sede divina e a sede humana; pela oração falamos com Deus e escutamos o que sacia nossa sede. Como comunhão, é estar sempre na presença de Deus, criar hábito e cultivar amizade com Ele.",
+    resposta: 0,
+    explicacao: "A oração é dom gratuito: Deus toma a iniciativa de vir ao nosso encontro, como Jesus mostrou à samaritana (Jo 4,10). Por isso a oração é um encontro entre a sede de Deus e a nossa e um hábito de comunhão que cultiva a amizade com Ele.",
     referencia: "MB4 — Oração como dom e comunhão"
   },
 
@@ -4127,15 +4127,15 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "or-32", modulo: "oracao", tema: "Vida de oração", essencial: false,
-    pergunta: "Qual conjunto reúne dificuldades na oração apontadas pelo subsídio?",
+    pergunta: "Além da distração e da aridez, quais causas de dificuldade na oração são apontadas pelo módulo?",
     opcoes: [
-      "Pecado, falta de perdão, necessidade de reconciliação, incredulidade, distrações, apegos desordenados, aridez e incoerência.",
-      "Excesso de silêncio, falta de palavras, cansaço físico e falta de ambiente adequado apenas.",
-      "Somente a fraqueza dos principiantes, pois os cristãos maduros não enfrentam dificuldades.",
-      "Apenas causas externas, como barulho, falta de tempo e perseguição, sem raízes no coração."
+      "Pecado, falta de perdão, necessidade de reconciliação, incredulidade, apegos desordenados e incoerência.",
+      "Excesso de estudo da Bíblia e de participação nos sacramentos.",
+      "Oração em línguas e silêncio prolongado na oração.",
+      "Apenas cansaço físico e falta de tempo."
     ],
     resposta: 0,
-    explicacao: "As dificuldades listadas vão de obstáculos espirituais e morais — pecado, falta de perdão, incredulidade, apegos — a desafios concretos como distração, aridez e incoerência, que pedem perseverança e retidão de coração.",
+    explicacao: "O módulo aponta entre as dificuldades e suas causas o pecado, a falta de perdão, a necessidade de reconciliação, a incredulidade, as distrações, os apegos desordenados, a aridez e a incoerência; por isso a oração pede humildade, perseverança e conversão.",
     referencia: "MB4 — Dificuldades na oração"
   },
 
@@ -4182,38 +4182,38 @@ window.BANCO_PERGUNTAS = [
   },
 
   {
-    id: "or-36", modulo: "oracao", tema: "Oração do Senhor", essencial: true,
-    pergunta: "Quais são os sete pedidos do Pai-Nosso apresentados no subsídio?",
+    id: "or-36", modulo: "oracao", tema: "Rosário", essencial: false,
+    pergunta: "Qual afirmação sobre o Rosário está de acordo com o módulo?",
     opcoes: [
-      "Santificado seja o vosso nome; venha a nós o vosso reino; seja feita a vossa vontade; o pão nosso de cada dia nos dai hoje; perdoai-nos as nossas ofensas; não nos deixeis cair em tentação; livrai-nos do mal.",
-      "Santificado seja o vosso nome; venha a nós o vosso reino; dai-nos força; curai os enfermos; abençoai os nossos projetos; afastai os inimigos; concedei-nos riquezas.",
-      "Pai, revelai-nos o vosso rosto; ensinai-nos a amar; aumentai nossa fé; dai-nos saúde; protegei nossas famílias; guiai a Igreja; apressai o fim dos tempos.",
-      "Santo é o Senhor; adorai o Altíssimo; guardai os mandamentos; buscai a sabedoria; honrai os pais; amai os vizinhos; temei o juízo."
+      "É uma oração exclusivamente mariana, sem relação com a vida de Cristo.",
+      "Ainda que tenha fisionomia mariana, no seu âmago é oração cristológica e quase um compêndio de toda a mensagem evangélica (RVM 1).",
+      "Substitui a participação na Eucaristia e nos sacramentos.",
+      "É apenas uma técnica de relaxamento sem conteúdo bíblico."
     ],
-    resposta: 0,
-    explicacao: "Jesus responde ao pedido dos discípulos ensinando o Pai-Nosso, que contém sete pedidos: os três primeiros voltados à glória do Pai e os quatro seguintes às necessidades humanas de pão, perdão e proteção.",
-    referencia: "MB4 — Oração do Senhor"
+    resposta: 1,
+    explicacao: "O Rosário, embora mariano em sua fisionomia, é oração cristológica: percorre os mistérios da vida de Cristo e concentra a profundidade da mensagem evangélica (Rosarium Virginis Mariae, 1).",
+    referencia: "MB4 — Rosário"
   },
 
   /* ------------------- Ampliação: Carismas (MB5) ------------------- */
 
   {
     id: "ca-33", modulo: "carismas", tema: "Carismas: conceito", essencial: false,
-    pergunta: "Segundo o Catecismo citado no módulo, qual é a característica essencial dos carismas?",
+    pergunta: "Como os carismas são distribuídos entre os fiéis, segundo o módulo?",
     opcoes: [
-      "São recompensas dadas aos cristãos mais fervorosos em troca de seus méritos pessoais.",
-      "São graças do Espírito Santo com utilidade eclesial: ordenam-se à edificação da Igreja, ao bem dos homens e às necessidades do mundo (CIC 799).",
-      "São dons restritos à hierarquia da Igreja e destinados apenas ao culto público.",
-      "São capacidades naturais que cada pessoa desenvolve pelo estudo e pelo treino."
+      "São distribuídos pelo Espírito Santo a cada um conforme a sua livre vontade (1 Cor 12,11), como graças gratuitas e não como recompensa por méritos pessoais.",
+      "São conquistados pelo estudo, pela cultura e pelo esforço pessoal de cada cristão.",
+      "São privilégios restritos à hierarquia da Igreja e destinados apenas ao culto público.",
+      "São dados em troca de méritos e do fervor de quem os recebe."
     ],
-    resposta: 1,
-    explicacao: "O módulo define os carismas como graças do Espírito Santo que, direta ou indiretamente, servem à edificação da Igreja, ao bem das pessoas e às necessidades do mundo, distribuídas conforme a livre vontade do Espírito (1 Cor 12,11).",
+    resposta: 0,
+    explicacao: "Os carismas são graças do Espírito Santo que Ele distribui a cada um como quer (1 Cor 12,11), para utilidade e edificação da Igreja, e não recompensas por méritos pessoais (cf. CIC 799-801).",
     referencia: "MB5 — Definição de carisma"
   },
 
   {
     id: "ca-34", modulo: "carismas", tema: "Dons infusos e efusos", essencial: true,
-    pergunta: "Qual é a diferença entre dons infusos e dons efusos, conforme o módulo?",
+    pergunta: "Como os dons infusos e os dons efusos são recebidos e se manifestam na vida cristã?",
     opcoes: [
       "Os infusos só aparecem em ocasiões extraordinárias; os efusos permanecem sempre ativos na alma.",
       "Os infusos são recebidos apenas na Confirmação; os efusos, somente no sacramento da Ordem.",
@@ -4226,16 +4226,16 @@ window.BANCO_PERGUNTAS = [
   },
 
   {
-    id: "ca-35", modulo: "carismas", tema: "Sete dons do Espírito Santo", essencial: true,
-    pergunta: "Quais são os sete dons infusos do Espírito Santo estudados no módulo?",
+    id: "ca-35", modulo: "carismas", tema: "Sete dons do Espírito Santo", essencial: false,
+    pergunta: "Qual dom infuso desperta em nós uma afeição sobrenatural para com Deus e é também chamado dom da oração ou espiritualidade cristã?",
     opcoes: [
-      "Línguas, profecia, interpretação, ciência, sabedoria, discernimento e cura.",
-      "Fé, cura, milagres, profecia, línguas, interpretação e discernimento dos espíritos.",
-      "Sabedoria, entendimento, conselho, fortaleza, ciência, piedade e temor de Deus.",
-      "Amor, alegria, paz, paciência, bondade, fidelidade e domínio próprio."
+      "Conselho.",
+      "Ciência.",
+      "Piedade.",
+      "Fortaleza."
     ],
     resposta: 2,
-    explicacao: "Os dons infusos são sete: sabedoria, entendimento, conselho, fortaleza, ciência, piedade e temor de Deus; os dons efusos (carismas) formam outra lista, e os frutos do Espírito também não se confundem com eles.",
+    explicacao: "A piedade produz em nós uma afeição para com Deus, adorando-O com amor sobrenatural, e uma terna afeição para com as pessoas e as coisas divinas; por isso é também chamada dom da oração ou espiritualidade cristã.",
     referencia: "MB5 — Sete dons do Espírito Santo"
   },
 
@@ -4268,17 +4268,17 @@ window.BANCO_PERGUNTAS = [
   },
 
   {
-    id: "ca-38", modulo: "carismas", tema: "Ciclo carismático", essencial: false,
-    pergunta: "Qual roteiro corresponde ao ciclo carismático descrito no módulo de Carismas?",
+    id: "ca-38", modulo: "carismas", tema: "Profecia", essencial: false,
+    pergunta: "Alguns sinais físicos podem acompanhar a palavra de profecia, como calor, formigamento ou batimentos acelerados. O que o módulo ensina sobre eles?",
     opcoes: [
-      "Silêncio, pregação, canto, coleta de intenções, oração final e bênção.",
-      "Louvor, oração vocal apenas, leitura da Palavra, homilia e despedida.",
-      "Oração em vernáculo e louvor; oração em línguas e carismas; silêncio e escuta; profecia, visualização ou palavra de ciência/sabedoria; resposta ao Senhor; efusão do Espírito Santo ou Batismo no Espírito.",
-      "Confissão, penitência, jejum, procissão, adoração e canto mariano."
+      "São provas infalíveis de que a profecia vem de Deus.",
+      "Devem ser buscados com insistência antes de qualquer palavra profética.",
+      "Nenhum deles, por si só, prova a autenticidade da profecia; não se deve esperar apenas por sensações físicas para pronunciar uma palavra.",
+      "Indicam que toda profecia deve ser rejeitada como pura emoção."
     ],
     resposta: 2,
-    explicacao: "O ciclo carismático organiza a oração comunitária conduzindo do louvor à escuta, à manifestação dos carismas e à resposta confiada a Deus, podendo culminar na efusão do Espírito Santo.",
-    referencia: "MB5 — Ciclo carismático"
+    explicacao: "A unção da profecia costuma vir de modo insistente, mas nenhuma sensação física prova por si mesma a autenticidade da profecia; é preciso discernimento, docilidade ao Espírito e atenção à Palavra de Deus.",
+    referencia: "MB5 — Profecia"
   },
 
   {
@@ -4311,15 +4311,15 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "ca-41", modulo: "carismas", tema: "Fé carismática", essencial: false,
-    pergunta: "Quais são as três formas de fé apresentadas no módulo, e o que caracteriza a fé carismática?",
+    pergunta: "Além da fé teologal e da fé carismática, qual é a terceira forma de fé apresentada no módulo?",
     opcoes: [
-      "Fé inicial, fé madura e fé perfeita; a carismática é a que se vive apenas no céu.",
-      "Fé infantil, fé racional e fé mística; a carismática dispensa a oração e os sacramentos.",
-      "Fé natural, fé filosófica e fé científica; a carismática é adquirida pelo estudo das leis da natureza.",
-      "Fé teologal/doutrinal (acredita nas verdades reveladas), fé virtude/fruto do Espírito (confia na providência) e fé carismática (expectante), que é a confiança íntima de que Deus age aqui e agora, levando a orar e agir conforme essa certeza."
+      "A fé natural, que depende apenas da razão humana.",
+      "A fé virtude ou fruto do Espírito, que confia na providência de Deus no dia a dia.",
+      "A fé mágica, que tenta obrigar Deus a realizar o que pedimos.",
+      "A fé política, que busca apenas transformar a sociedade."
     ],
-    resposta: 3,
-    explicacao: "A fé carismática é um dom gratuito que suscita confiança atual na ação de Deus, produzindo oração convicta, decisões e atos que liberam sua bênção; as três formas se complementam na vida cristã.",
+    resposta: 1,
+    explicacao: "O módulo distingue três formas de fé: a teologal ou doutrinal (acredita nas verdades reveladas), a fé virtude ou fruto do Espírito (confia na providência) e a carismática ou expectante (certeza íntima de que Deus age aqui e agora).",
     referencia: "MB5 — Fé carismática"
   },
 
@@ -4339,15 +4339,15 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "ca-43", modulo: "carismas", tema: "Palavra de ciência", essencial: false,
-    pergunta: "Qual afirmação sobre a palavra de ciência está de acordo com o módulo?",
+    pergunta: "Em quais contextos a palavra de ciência pode se manifestar e qual é a sua finalidade primeira?",
     opcoes: [
-      "É uma revelação que depende do conhecimento teológico, da cultura ou da capacidade de raciocínio de quem a recebe.",
-      "É idêntica ao dom infuso da ciência e serve principalmente para decidir questões doutrinais.",
-      "É uma revelação particular e momentânea — uma espécie de diagnóstico de Deus — que pode manifestar-se na oração pessoal, na imposição de mãos e na reunião de oração, tendo por finalidade primeira a cura de lembranças dolorosas.",
-      "É uma previsão matemática do futuro, obtida pelo estudo e pela observação dos acontecimentos."
+      "Apenas durante a homilia dominical, para explicar as leituras bíblicas.",
+      "Somente em estudos teológicos, para decidir questões doutrinais.",
+      "Na oração pessoal, na imposição de mãos e na reunião de oração; sua finalidade primeira é a cura de lembranças dolorosas.",
+      "Somente em profecias públicas, para prever acontecimentos futuros com exatidão matemática."
     ],
     resposta: 2,
-    explicacao: "A palavra de ciência revela algo que Deus conhece e que é necessário saber naquele momento, sem depender de preparo ou bagagem cultural; deve ser usada com sigilo, prudência e discernimento, servindo a outros dons.",
+    explicacao: "A palavra de ciência é uma revelação particular e momentânea — uma espécie de diagnóstico de Deus — que pode manifestar-se na oração pessoal, na imposição de mãos e na reunião de oração, tendo por finalidade primeira a cura de lembranças dolorosas.",
     referencia: "MB5 — Palavra de ciência"
   },
 
@@ -4453,15 +4453,15 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "fh2-39", modulo: "fh2", tema: "Sexualidade", essencial: false,
-    pergunta: "Qual alternativa apresenta corretamente o que é a castidade e o que a ofende, segundo a Vivência 2B?",
+    pergunta: "Segundo a Vivência 2B, o que ofende a castidade e qual é a atitude da Igreja diante das pessoas com atração homossexual?",
     opcoes: [
-      "A castidade integra a sexualidade e liberta para o dom de si; ofendem-na, entre outros, luxúria, masturbação, fornicação, pornografia, prostituição e estupro.",
-      "A castidade é a repressão de toda a sexualidade; ofende-a qualquer manifestação de afeto, inclusive o abraço.",
-      "A castidade diz respeito apenas aos celibatários; aos casados é permitido qualquer ato que lhes dê prazer, sem limites.",
-      "A castidade se resume à abstinência sexual; ofende-a somente o estupro, enquanto os demais comportamentos são indiferentes."
+      "Ofendem a castidade, entre outros, a luxúria, a masturbação, a fornicação, a pornografia, a prostituição e o estupro; a Igreja pede acolher com respeito, compaixão e delicadeza, sem discriminação, e viver a castidade pelo autodomínio, a oração e a graça sacramental.",
+      "Ofende a castidade apenas o estupro; os demais comportamentos são indiferentes, e a Igreja não tem orientação sobre a acolhida.",
+      "Ofende a castidade qualquer manifestação de afeto, inclusive o abraço, e a Igreja recomenda o afastamento das pessoas.",
+      "Ofende a castidade somente o que é feito por pessoas casadas; aos solteiros tudo é permitido, sem necessidade de acolhida."
     ],
     resposta: 0,
-    explicacao: "A castidade não reprime: integra a sexualidade com dignidade e ensina o domínio de si. É vivida por todos os estados de vida, e a Igreja chama também à acolhida respeitosa e à castidade as pessoas com atração homossexual.",
+    explicacao: "A castidade integra a sexualidade e liberta para o dom de si; ofendem-na, entre outros, luxúria, masturbação, fornicação, pornografia, prostituição e estupro. A Igreja reconhece a dignidade de todas as pessoas e pede acolhida respeitosa, sem discriminação, para as pessoas com atração homossexual, vivendo a castidade com autodomínio, oração e graça sacramental.",
     referencia: "FH2 — Sexualidade"
   },
 
@@ -4804,17 +4804,17 @@ window.BANCO_PERGUNTAS = [
   },
 
   {
-    id: "pf-16", modulo: "processo", tema: "Grupo de Perseverança", essencial: true,
-    pergunta: "Quais são os três momentos de cada encontro do Grupo de Perseverança?",
+    id: "pf-16", modulo: "processo", tema: "Acompanhamento", essencial: true,
+    pergunta: "Segundo os lembretes ao coordenador, o Processo Formativo pode ser substituído por encontros apenas à distância?",
     opcoes: [
-      "Louvor, pregação e encerramento com bênção.",
-      "Oração (ciclo carismático), formação (ensino) e partilha de vida.",
-      "Leitura de documentos, avaliação e votação de metas.",
-      "Estudo individual, prova escrita e correção."
+      "Sim: o formato online substitui integralmente os encontros presenciais.",
+      "Não: o Processo acontece de forma presencial, pois o encontro pessoal é insubstituível.",
+      "Sim, desde que os conteúdos sejam enviados por escrito.",
+      "Não, mas os encontros presenciais podem ser pulados se o grupo tiver pressa."
     ],
     resposta: 1,
-    explicacao: "O Grupo de Perseverança caminha junto com o Processo Formativo sem substituí-lo; seus encontros, realizados semanalmente ou a cada quinze dias em dia e horário diferentes do Grupo de Oração, unem oração carismática, ensino e partilha.",
-    referencia: "Processo Formativo — Grupo de Perseverança"
+    explicacao: "A Cartilha lembra que o Processo acontece de forma presencial: o encontro pessoal é insubstituível; por isso também não se deve pular etapas nem deixar grandes intervalos entre elas.",
+    referencia: "Processo Formativo — Lembretes para o Coordenador"
   },
 
   {
@@ -4905,15 +4905,15 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "ff3-05", modulo: "ff3", tema: "Infalibilidade", essencial: true,
-    pergunta: "Em que situação o Magistério é exercido de forma extraordinária e infalível?",
+    pergunta: "Quando os bispos reunidos em Concílio Ecumênico definem uma doutrina de fé e moral, como a Igreja entende esse pronunciamento?",
     opcoes: [
-      "Sempre que o Papa publica uma encíclica destinada a toda a Igreja.",
-      "Em um Concílio Ecumênico ou quando o Papa define uma doutrina ex cathedra em matéria de fé e costumes.",
-      "Quando uma conferência episcopal publica uma nota pastoral sobre questões sociais.",
-      "Quando o Papa concede uma entrevista ou escreve um artigo pessoal."
+      "É uma opinião teológica que pode ser alterada conforme a época.",
+      "É Magistério ordinário, que não exige assentimento dos fiéis.",
+      "É Magistério extraordinário e infalível, assistido pelo Espírito Santo.",
+      "Vale apenas para os bispos presentes, não para toda a Igreja."
     ],
-    resposta: 1,
-    explicacao: "O Magistério ordinário se dá no exercício contínuo do Papa e dos bispos; o extraordinário ocorre em definições solenes, como nos concílios ecumênicos ou em pronunciamentos ex cathedra, que são infalíveis em fé e moral (cf. LG 25).",
+    resposta: 2,
+    explicacao: "O Magistério extraordinário e infalível é exercido em Concílio Ecumênico ou quando o Papa define ex cathedra uma doutrina de fé e moral; nesses casos, a assistência do Espírito Santo preserva a Igreja do erro.",
     referencia: "Sagrado Magistério — Infalibilidade"
   },
 
@@ -5030,17 +5030,17 @@ window.BANCO_PERGUNTAS = [
   },
 
   {
-    id: "ff3-14", modulo: "ff3", tema: "Paulo VI e João Paulo II", essencial: false,
-    pergunta: "Como São João Paulo II descreve a fé e a razão na encíclica Fides et Ratio?",
+    id: "ff3-14", modulo: "ff3", tema: "João Paulo II", essencial: false,
+    pergunta: "Quais são as três situações de missão descritas por São João Paulo II na Redemptoris Missio (RM 33)?",
     opcoes: [
-      "Como caminhos opostos que nunca podem dialogar.",
-      "Como realidades em que a razão deve substituir a fé no mundo atual.",
-      "Como duas dimensões independentes, cada uma suficiente para alcançar a verdade plena.",
-      "Como duas asas que elevam o espírito humano à contemplação da verdade."
+      "Apenas países comunistas, universidades e meios de comunicação.",
+      "Povos e grupos onde Cristo não é conhecido (missão ad gentes); comunidades sólidas (cuidado pastoral); e batizados que perderam o sentido vivo da fé (nova evangelização).",
+      "Somente a celebração da liturgia, a administração dos sacramentos e a catequese infantil.",
+      "Apenas a ajuda humanitária, a política e a luta por justiça social."
     ],
-    resposta: 3,
-    explicacao: "A Fides et Ratio defende que fé e razão se apoiam e se iluminam mutuamente, respondendo ao relativismo, ao agnosticismo e ao ceticismo; a cruz de Cristo oferece à razão a resposta que ela busca.",
-    referencia: "Sagrado Magistério — Paulo VI e João Paulo II"
+    resposta: 1,
+    explicacao: "João Paulo II recorda a validade permanente do mandato missionário e distingue três situações: missão ad gentes, cuidado pastoral das comunidades cristãs e nova evangelização dos batizados que se afastaram da fé (RM 33).",
+    referencia: "Sagrado Magistério — João Paulo II"
   },
 
   {
@@ -5369,15 +5369,15 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "sm-20", modulo: "missa", tema: "Ritos Finais", essencial: false,
-    pergunta: "O que significa a despedida final “Ite, missa est” e qual é seu sentido?",
+    pergunta: "Quais são os três elementos fundamentais dos Ritos Finais da Missa, segundo a IGMR 90?",
     opcoes: [
-      "É apenas uma fórmula de cortesia para encerrar a celebração e liberar os fiéis da obrigação dominical.",
-      "Significa “ide, é o envio”: a assembleia é enviada a viver no mundo o que ouviu e celebrou.",
-      "Indica que o sacerdote deve sair primeiro, em procissão, sem se dirigir à assembleia.",
-      "É uma oração penitencial final que substitui a bênção solene."
+      "Saudação do sacerdote, bênção e despedida que envia a assembleia.",
+      "Leitura do Evangelho, homilia e profissão de fé.",
+      "Lavabo, ofertório e oração eucarística.",
+      "Ato penitencial, Glória e oração do dia."
     ],
-    resposta: 1,
-    explicacao: "Da fórmula latina missa est vem a palavra Missa, ligada a missão: a celebração termina e a missão começa (Sacramentum Caritatis 51).",
+    resposta: 0,
+    explicacao: "A IGMR 90 descreve o rito de encerramento em três elementos: a saudação do sacerdote, a bênção (simples ou solene, às vezes com oração sobre o povo) e a despedida, pela qual a assembleia é enviada a viver o que celebrou.",
     referencia: "Santa Missa — Ritos Finais"
   },
 
@@ -5567,15 +5567,15 @@ window.BANCO_PERGUNTAS = [
 
   {
     id: "mh-14", modulo: "magnifica", tema: "Dignidade Humana", essencial: true,
-    pergunta: "Qual princípio fundamenta a dignidade inviolável da pessoa humana na Encíclica?",
+    pergunta: "Por que, segundo a Magnifica Humanitas, a dignidade humana não pode depender da produtividade ou da utilidade no mundo da inteligência artificial?",
     opcoes: [
-      "A utilidade econômica que cada pessoa oferece ao mercado de trabalho.",
-      "O desempenho e a produtividade individuais, que distribuem dignidade de forma desigual.",
-      "A decisão do Estado, que concede direitos apenas aos cidadãos úteis.",
-      "O fato de cada pessoa ser imagem de Deus, criada por amor; sua dignidade não depende de produzir, ser útil ou funcionar."
+      "Porque cada pessoa é imagem de Deus, criada por amor; sua dignidade é anterior ao Estado e não depende de produzir, ser útil ou funcionar.",
+      "Porque o Estado concede dignidade apenas aos cidadãos que contribuem para a economia.",
+      "Porque o mercado de trabalho distribui a dignidade conforme o desempenho de cada um.",
+      "Porque apenas quem domina as ferramentas de inteligência artificial possui direitos."
     ],
-    resposta: 3,
-    explicacao: "A dignidade é igual para todos porque nasce da criação à imagem e semelhança de Deus (Gn 1,27); os direitos humanos são reconhecimento de algo anterior ao Estado, não privilégio concedido por ele.",
+    resposta: 0,
+    explicacao: "A dignidade é igual para todos porque nasce da criação à imagem e semelhança de Deus (Gn 1,27); os direitos humanos são reconhecimento de algo anterior ao Estado, não privilégio concedido por ele nem recompensa pela produtividade.",
     referencia: "Magnifica Humanitas — Dignidade Humana"
   },
 
